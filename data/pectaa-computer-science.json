@@ -1,0 +1,2878 @@
+{
+ "subject": "Computer Science",
+ "class": "10th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter # 01",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is NOT an operating system?",
+     "opts": [
+      "Linux",
+      "Android",
+      "Windows",
+      "Microsoft Excel"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The organization of an operating system is similar to the working of a",
+     "opts": [
+      "Traffic controller",
+      "School",
+      "Market",
+      "Hospital"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a command-line shell?",
+     "opts": [
+      "Windows desktop",
+      "Command prompt",
+      "Paint",
+      "Media player"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Process creation occurs when..........",
+     "opts": [
+      "A program starts",
+      "A computer shuts down",
+      "Internet connects",
+      "Memory is deleted"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Memory stores........... needed for processing.",
+     "opts": [
+      "Files only",
+      "Data and instructions",
+      "Pictures only",
+      "Hardware parts"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Threads in the same process share the same...........",
+     "opts": [
+      "Memory",
+      "Resources",
+      "Data",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The interface between applications and the kernel is called ____.",
+     "opts": [
+      "Device driver",
+      "System call interface",
+      "Thread manager",
+      "Schedule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "RTOS stands for:",
+     "opts": [
+      "Real-Time operating system",
+      "Rapid task operating system",
+      "Remote task operating system",
+      "Real task output system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define operating system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define one way to create a new user account in windows.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw a diagram that illustrates the relationship between user, shell and kernel in the operating system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is virtual memory slower than RAM?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is thread?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Folder?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you know about first personal computer and its storage capacity?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on architecture of an operating system.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define operating system. Explain the types of operating systems",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter # 03",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Python is famous for its ________.",
+     "opts": [
+      "Complexity",
+      "Speed only",
+      "Simplicity and readability",
+      "Hardware control"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "PyCharm has ________ editions.",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which function is used to display output in python?",
+     "opts": [
+      "Show()",
+      "Display()",
+      "print()",
+      "Output ()"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Variables are used to ________.",
+     "opts": [
+      "Store data",
+      "Delete files",
+      "Run programs",
+      "Close programs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Example of a string variable is ________.",
+     "opts": [
+      "name = “Ali”",
+      "age = 17",
+      "price = 10.5",
+      "is_student = False"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The exponentiation operator in Python is _______.",
+     "opts": [
+      "^",
+      "**",
+      "//",
+      "%"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The operator /= means _______. /=",
+     "opts": [
+      "Divide and assign",
+      "Multiply and assign",
+      "Add and assign",
+      "Subtract and assign"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The expression 11%3 gives _______. %",
+     "opts": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What steps can be followed to complete the installation of python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write any three main rules for naming variables in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are logical operators and name all three?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you handle integer and float inputs in python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the types of variables.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is purpose of arithmetic operators?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between operator and expression.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a program in python that takes two numbers from user and display their sum.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define operators. Explain types of operators used in Python programming language.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter # 04",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Python provides decision making through:",
+     "opts": [
+      "Conditional statements",
+      "Comments",
+      "Libraries",
+      "Modules"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Nested conditions mean:",
+     "opts": [
+      "Repeating the same code",
+      "Placing one condition inside another",
+      "Running multiple programs",
+      "Using loops"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The keyword used to start a while loop is:",
+     "opts": [
+      "repeat",
+      "loop",
+      "while",
+      "for"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "By default, print() ends with:",
+     "opts": [
+      "space",
+      "tab",
+      "newline",
+      "comma"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In Python, libraries are like:",
+     "opts": [
+      "Computers",
+      "Toolboxes",
+      "Keyboards",
+      "Monitors"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A list can contain:",
+     "opts": [
+      "Numbers only",
+      "Strings only",
+      "Different data types",
+      "Boolean values only"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does the range () function do in Python?",
+     "opts": [
+      "Creates a sequence of numbers",
+      "Adds all the numbers",
+      "Sorts a list",
+      "Imports a library"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The main purpose of debugging is to:",
+     "opts": [
+      "Detect and fix bugs",
+      "Delete code",
+      "Remove loops",
+      "Stop programs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is if-else statement? if-else statement",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can we access an element from the list?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do you import a library in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the end statement?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the use of libraries in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Discuss some of the operations on lists.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are common debugging techniques?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a Python program using a loop that prints all the odd numbers between 1 and 20.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on testing and debugging in Python.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter # 05",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "We are living in a world full of ______",
+     "opts": [
+      "Machines",
+      "Data",
+      "Books",
+      "Electricity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Raw data may contain _______.",
+     "opts": [
+      "Errors",
+      "Missing values",
+      "Wrong entries",
+      "All of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Line charts are commonly used to show _______ over time.",
+     "opts": [
+      "Trends",
+      "Colors",
+      "Pictures",
+      "Hardware"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A well-defined problem should use _______ words.",
+     "opts": [
+      "Difficult",
+      "Technical",
+      "Clear and simple",
+      "Long"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "While creating a chart, we must choose a ________.",
+     "opts": [
+      "Chart type",
+      "Font type",
+      "File type",
+      "Image type"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "SQL makes database management more _______.",
+     "opts": [
+      "Efficient",
+      "Difficult",
+      "Slow",
+      "Random"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "DBMS stands for _______.",
+     "opts": [
+      "Database Management System",
+      "Data Backup Management System",
+      "Data Business Management System",
+      "Digital Binary Management System"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "After cleaning data, it should be stored in a proper ___.",
+     "opts": [
+      "Format",
+      "Picture",
+      "Video",
+      "Sound"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Name any two methods of collecting data and give one example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does bias in data affect results?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you know about analyzing data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is collecting data step in DSLC?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is understanding the problem in DSLC?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name ways to organize data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List some of the SQL commands examples used to store and managing data.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a Query in SQL to get all data of a student who’s roll-number is 15 from student table.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on database and database management system (DBMS).",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter # 06",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does AI stand for?",
+     "opts": [
+      "Automatic Intelligence",
+      "Artificial Intelligence",
+      "Advanced Instruction",
+      "Applied Information"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does ML stand for?",
+     "opts": [
+      "Modern Learning",
+      "Machine Learning",
+      "Managed Logic",
+      "Macro Language"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In unsupervised learning, the machine is given:",
+     "opts": [
+      "Labeled data",
+      "Data without labels",
+      "Only a few correct answers",
+      "Rules to follow"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a smart assistant?",
+     "opts": [
+      "Google assistant",
+      "Daraz",
+      "YouTube",
+      "Cheetay"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which AI technology is used in banks to answer questions without human agents?",
+     "opts": [
+      "Chatbots",
+      "Recommendation systems",
+      "Smart assistants",
+      "Image recognition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Supervised learning algorithms require:",
+     "opts": [
+      "Labeled data",
+      "Unlabeled data",
+      "Random data",
+      "No data"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a classification performance metric?",
+     "opts": [
+      "Confusion Matrix",
+      "Decision Trees",
+      "K-Means",
+      "Random Forest"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is not a component of confusion matrix?",
+     "opts": [
+      "True Positive",
+      "True Negative",
+      "False Positive",
+      "Accuracy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define confusion matrix.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What kind of data is used in unsupervised learning?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between AI and ML.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is unsupervised learning?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is smart assistants and recommendations?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are unsupervised algorithms?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of a smart assistant and a recommendation system.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on Artificial Intelligence (AI) and Machine Learning (ML).",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "How can you evaluate the model performance?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter # 07",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which tool uses AI to understand human voice?",
+     "opts": [
+      "Video player",
+      "Translator",
+      "Speech recognition",
+      "Mouse"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Online websites collect user data such as:",
+     "opts": [
+      "Clicks and views",
+      "Preferences",
+      "Search history",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "AI is used in which areas of daily life?",
+     "opts": [
+      "Businesses and schools",
+      "Hospitals and homes",
+      "A B Both A and B",
+      "None of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Autonomous vehicles use AI along with:",
+     "opts": [
+      "Smart sensors",
+      "Cameras",
+      "GPS and radars",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "AI improves efficiency in which fields?",
+     "opts": [
+      "Agriculture",
+      "Banking",
+      "Transport",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Fairness is especially important in AI systems that make decisions about:",
+     "opts": [
+      "School admissions",
+      "Job interviews",
+      "Legal cases",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The responsibility of AI designers is:",
+     "opts": [
+      "Only technical",
+      "Both technical and moral",
+      "Only legal",
+      "Optional"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Being ethical in AI design includes:",
+     "opts": [
+      "Transparency",
+      "Fairness",
+      "Safety",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write some of the key features of AI.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do recommendation systems work? recommendation systems",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the relationship between data and AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How robotics is collaborating with AI to improve our daily life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the limitations and challenges of AI applications?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is privacy and data security in AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is ethics in the context of AI?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Discuss challenges that can be faced because of autonomous vehicles.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write a note on the responsibility of AI designers.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter # 08",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a CRM tool?",
+     "opts": [
+      "Photoshop",
+      "Zoho",
+      "Google Maps",
+      "Canva"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Understanding the main cause of a problem helps in:",
+     "opts": [
+      "Ignoring it",
+      "Solving it effectively",
+      "Delaying work",
+      "Increasing costs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "SWOT analysis helps businesses:",
+     "opts": [
+      "Ignore problems",
+      "Understand their situation",
+      "Reduce marketing",
+      "Avoid planning"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In marketing, RoI means:",
+     "opts": [
+      "Return on Investment",
+      "Rate of Information",
+      "Revenue on Ideas",
+      "Reach of Internet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "An example of intellectual property is: intellectual property",
+     "opts": [
+      "Shop furniture",
+      "Brand logo",
+      "Raw materials",
+      "Office rent"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The document required to register a trademark is:",
+     "opts": [
+      "A bank statement",
+      "Proof of product purchase",
+      "A copy of the logo and business name",
+      "Social media profile link"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the digital age, businesses use ______ to design better marketing strategies.",
+     "opts": [
+      "Data",
+      "Technology",
+      "Customer insights",
+      "All of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Automation reduces:",
+     "opts": [
+      "Profit",
+      "Costs",
+      "Customers",
+      "Marketing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Explain the purpose of setting KPIs in marketing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does copyright protect creators in the digital world?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How should a business respond to change in market or technology?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does SWOT analysis help identify?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a patent and a trademark.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the purpose of data-driven marketing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is marketing automation?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on problem solving and adaptability in entrepreneurship.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write the benefits of marketing automation.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter # 1,2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The Operating System acts as a ______ between the user and hardware.",
+     "opts": [
+      "Translator",
+      "Monitor",
+      "Browser",
+      "Virus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Process management ensures that each process gets the required..........",
+     "opts": [
+      "Resources",
+      "Keyboard",
+      "Mouse",
+      "Monitor"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which storage devices can be used for virtual memory?",
+     "opts": [
+      "Hard drives Hard drives",
+      "SSD SSD",
+      "NVMe NVMe",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A file may contain:",
+     "opts": [
+      "Only text",
+      "Only images",
+      "Only programs",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which OS type is used in critical systems like air traffic control OS",
+     "opts": [
+      "RTOS",
+      "Mobile OS",
+      "Network OS",
+      "Embedded OS"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which system call is used to create a new process?",
+     "opts": [
+      "Open",
+      "Read",
+      "Write",
+      "fork"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Threads in the same process share the same:",
+     "opts": [
+      "Separate memory spaces",
+      "Memory and resources",
+      "Different operating systems",
+      "Nothing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A graphical shell allows the user to:",
+     "opts": [
+      "Type commands only",
+      "Click icons and use menus",
+      "Access only the BIOS BIOS",
+      "Write system calls"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is kernel in operating system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Primary Memory (RAM)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is File System?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a system call.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a shell in an operating system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a process.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define multitasking in computer system.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on file and file systems in Operating System.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe system calls, their purpose, and give examples of at least three types.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter # 3,4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The free version of PyCharm is called ________.",
+     "opts": [
+      "Basic Edition",
+      "Community Edition",
+      "Free Edition",
+      "Student Edition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a valid variable name?",
+     "opts": [
+      "2age",
+      "age-2",
+      "@age",
+      "age"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The exponentiation operator in Python is _______.",
+     "opts": [
+      "^",
+      "**",
+      "//",
+      "%"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the expression (3 + 2) * 4, parentheses are evaluated. + *) parentheses",
+     "opts": [
+      "Last",
+      "First",
+      "Second",
+      "Third"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The keyword used for the alternative condition is:",
+     "opts": [
+      "otherwise",
+      "else",
+      "then",
+      "next"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The syntax range(start, stop, step) includes: range(start, stop, step",
+     "opts": [
+      "starting value",
+      "ending value",
+      "stop value",
+      "All of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A list in python is a:",
+     "opts": [
+      "Loop",
+      "Data structure",
+      "Operator",
+      "Function"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The main purpose of debugging is to:",
+     "opts": [
+      "Detect and fix bugs",
+      "Delete code",
+      "Remove loops",
+      "Stop programs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is operator precedence? Give an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List rules for naming variables in python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are operators and expressions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define debugging.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the use of the range() function in for loop?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is lists in python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are common debugging techniques?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a Python program using a loop that prints all the odd numbers between 1 and 20.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write a detailed note on testing and debugging in Python.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter # 5,6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "DSLC stands for ______",
+     "opts": [
+      "Data system learning cycle",
+      "Data science life cycle",
+      "Data storage learning cycle",
+      "Data software logic cycle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Removing repeated entries is called _______.",
+     "opts": [
+      "Standardizing",
+      "Removing duplicates",
+      "Formatting",
+      "Sorting"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of unsupervised learning?",
+     "opts": [
+      "Predicting student marks",
+      "Identifying spam emails",
+      "Marking quizzes",
+      "Grouping students by interest without labels"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "SQL stands for _______.",
+     "opts": [
+      "Structured Query Language",
+      "Standard Question Language",
+      "Structured Question Logic",
+      "System Query Language"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "AI can perform tasks such as:",
+     "opts": [
+      "Recognizing speech",
+      "Image recognition",
+      "Making decisions",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Supervised learning is mainly used for:",
+     "opts": [
+      "Prediction and classification",
+      "Finding hidden patterns",
+      "Random grouping",
+      "Data storage"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "AI-powered chatbots use:",
+     "opts": [
+      "Natural language processing",
+      "Data storage only",
+      "Random guessing",
+      "Manual calculation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Unsupervised learning examples in evaluation include:",
+     "opts": [
+      "Predicting exam results",
+      "Grouping people by behavior",
+      "Predicting sales",
+      "Predicting student scores"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What do we mean by \"cleaning\" data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are data validation techniques?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is included in data science life cycle (DSLC)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List some examples of SQL commands used to store and manage data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of a smart assistant and a recommendation system. recommendation system",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is AI helping the business?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does Accuracy tell us about predictions?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write detailed note on database and database management system (DBMS).",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "How can you evaluate the model performance?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapter # 7,8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What kind of data do mobile phones collect automatically?",
+     "opts": [
+      "Location",
+      "Usage and search history",
+      "Voice data",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Autonomous vehicles use AI along with:",
+     "opts": [
+      "Smart sensors",
+      "Cameras",
+      "GPS and radars",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Removing bias in AI is important to:",
+     "opts": [
+      "Make AI more fair and helpful for all AI",
+      "Make AI fasterAI",
+      "Reduce data storage",
+      "Eliminate transparency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following technologies helps computers understand and process human language?",
+     "opts": [
+      "Natural Language Processing",
+      "Robotics",
+      "Recommendation Systems",
+      "Autonomous Vehicles"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The main reason behind a problem is called:",
+     "opts": [
+      "Surface cause",
+      "Root cause",
+      "Minor cause",
+      "External cause"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the role of robots in factories?",
+     "opts": [
+      "Watching videos",
+      "Making websites",
+      "Doing repeated or dangerous tasks",
+      "Writing stories"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In marketing, RoI means:",
+     "opts": [
+      "Return on Investment",
+      "Rate of Information",
+      "Revenue on Ideas",
+      "Reach of Internet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Automation reduces:",
+     "opts": [
+      "Profit",
+      "Costs",
+      "Customers",
+      "Marketing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Discuss importance of AI in modern computing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Discuss some challenges that can be faced by AI applications.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the purpose of setting KPIs in marketing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does copyright protect creators in the digital world?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is SWOT analysis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you know about Trademarks?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is marketing automation?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a note on the responsibility of AI designers.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write the benefits of the marketing automation.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "1st Half Chapter # 1 to 4",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "When you open a file, who manages the process of reading it from the hard drive?",
+     "opts": [
+      "Shell Shell",
+      "Kernel Kernel",
+      "Browser",
+      "Application"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Virtual memory is managed by the.........",
+     "opts": [
+      "User",
+      "Operating system",
+      "Printer",
+      "Monitor"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "RTOS stands for:",
+     "opts": [
+      "Real-Time operating system",
+      "Rapid task operating system",
+      "Remote task operating system",
+      "Real task output system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which shortcut key helps open the Run dialog box?",
+     "opts": [
+      "Windows + R",
+      "Ctrl + R",
+      "Alt + R",
+      "Shift + R"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which system call is used to create a new process?",
+     "opts": [
+      "open Recycle Bin",
+      "read File History",
+      "write",
+      "fork"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Example of an integer variable is ________.",
+     "opts": [
+      "age = 17",
+      "name = “Ali”",
+      "price = 19.99",
+      "is_student = True"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The expression 11%3 gives _______. %",
+     "opts": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The keyword used to start a while loop is:",
+     "opts": [
+      "repeat",
+      "loop",
+      "while",
+      "for"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "List elements are accessed using:",
+     "opts": [
+      "Keys Keys",
+      "Index numbers",
+      "Functions",
+      "Operators"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The main purpose of debugging is to:",
+     "opts": [
+      "Detect and fix bugs",
+      "Delete code",
+      "Remove loops",
+      "Stop programs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is the role of a file system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is shell in operating system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Concurrency?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is thread?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Metadata?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example of a system library and its purpose.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write any three main rules for naming variables in Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of the print() statement in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between the append and remove methods in Python lists?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of the end parameter in print()?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is operator precedence? Give an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do you get user input in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the types of variables.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why logical operators are used?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is unit testing and why is it important?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down purpose and syntax of while loop.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you create lists in python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are common debugging techniques?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the architecture of an operating system.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write a program in Python that prints even numbers from 1 to 10.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write a program in Python that prints the multiplication table of a number.",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "2nd Half Chapter # 5 to 8",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Removing repeated entries is called _______.",
+     "opts": [
+      "Standardizing",
+      "Removing duplicates",
+      "Formatting",
+      "Sorting"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "SQL stands for _______.",
+     "opts": [
+      "Structured Query Language",
+      "Standard Question Language",
+      "Structured Question Logic",
+      "System Query Language"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Supervised learning is mainly used for:",
+     "opts": [
+      "Prediction and classification",
+      "Finding hidden patterns",
+      "Random grouping",
+      "Data storage"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a classification performance metric?",
+     "opts": [
+      "Confusion Matrix",
+      "Decision Trees |",
+      "K-Means",
+      "Random Forest"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the most important part of AI?",
+     "opts": [
+      "Algorithms",
+      "Data",
+      "Hardware",
+      "Programming language"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is another name for autonomous vehicles?",
+     "opts": [
+      "Manual vehicles",
+      "Self-driving vehicles",
+      "Electric scooters",
+      "Delivery drones"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "AI designers must ensure their systems do NOT:",
+     "opts": [
+      "Hurt people",
+      "Spread false information",
+      "Treat anyone unfairly",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Structured problem-solving helps to:",
+     "opts": [
+      "Increase confusion",
+      "Avoid guesswork",
+      "Delay decisions",
+      "Reduce planning"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a CRM tool?",
+     "opts": [
+      "Photoshop",
+      "Zoho",
+      "Google Maps",
+      "Canva"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Automation reduces:",
+     "opts": [
+      "Profit",
+      "Costs",
+      "Customers",
+      "Marketing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What do we mean by 'cleaning' data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example to describe setting objectives in the understanding step of DSLC.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by visualizing and communicating results?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List some examples of SQL commands used to store and manage data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How AI is helping the business?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does Accuracy tell us about predictions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by bias in AI systems?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is automatic data collection in AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the limitations and challenges of AI applications?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is privacy and data security in AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the purpose of data-driven marketing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is SWOT analysis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does copyright protect creators in the digital world?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the purpose of setting KPIs in marketing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a patent and a trademark.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Copyright?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is marketing automation?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "What is ML? Explain types of ML.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between AI and ML.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Describe supervised and unsupervised algorithms.",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "Full Book Test",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Multiple threads can exist within a single.........",
+     "opts": [
+      "File",
+      "Folder",
+      "Process",
+      "Device"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol is used for comments in Python?",
+     "opts": [
+      "//",
+      "/*",
+      "#",
+      "--"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "To configure Python in PyCharm, open ________.",
+     "opts": [
+      "Project Interpreter",
+      "File Menu",
+      "Run Menu",
+      "Help Menu"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Python provides decision making through:",
+     "opts": [
+      "Conditional statements",
+      "Comments",
+      "Libraries",
+      "Modules"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Testing and debugging help make code:",
+     "opts": [
+      "Slower",
+      "Incorrect",
+      "Reliable and efficient",
+      "Unreadable"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A database is a/an _______ collection of data.",
+     "opts": [
+      "Random",
+      "Organized",
+      "Unclear",
+      "Temporary"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a classification performance metric?",
+     "opts": [
+      "Confusion Matrix",
+      "Decision Trees |",
+      "K-Means",
+      "Random Forest"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "AI improves efficiency in which fields?",
+     "opts": [
+      "Agriculture",
+      "Banking",
+      "Transport",
+      "All of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Root cause analysis helps to:",
+     "opts": [
+      "Ignore problems",
+      "Find the real cause",
+      "Increase problems",
+      "Delay solutions"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Businesses collect information for data-driven marketing from:",
+     "opts": [
+      "Customers",
+      "Websites",
+      "Sales records",
+      "All of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How does an operating system create and manage user accounts?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a system call.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the types of system calls.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it important to validate data before using it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does supervised learning work?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of Natural Language Processing (NLP)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does SWOT analysis help identify?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is purpose of print()?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are loop constructs?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is testing in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are data validation techniques?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is confusion matrix?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is speech technology and voice control in AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Discuss AI and social equity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by responding to change in market or technology?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a patent and a trademark.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is marketing automation?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define memory and describe its types.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write a program in Python that prints the numbers from 1 to 10.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write a program in Python that prints the name of your city ten times.",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "1st Half Chapter # 1 to 4 (ALP)",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is not an OS.",
+     "opts": [
+      "Linux",
+      "Windows",
+      "Photoshop",
+      "MacOS"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The basic part of OS which directly deals with hardware.",
+     "opts": [
+      "Task Manager",
+      "Control Pannel",
+      "Disk Management",
+      "BIOS Settings"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which system call is used to create new process.",
+     "opts": [
+      "Read",
+      "Open",
+      "Write",
+      "Fork"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the output of code. Print(10//3)",
+     "opts": [
+      "3.333",
+      "3",
+      "1",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "age = 25; print (\"Age:\", age)",
+     "opts": [
+      "Age: 25",
+      "25",
+      "Age",
+      "age"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which operator has a higher precedence in Python.",
+     "opts": [
+      "+",
+      "*",
+      "**",
+      "()"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which method is used to add item in Python list.",
+     "opts": [
+      "insert( )",
+      "append( )",
+      "add( )",
+      "extend( )"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement is used for code execution when the condition is wrong",
+     "opts": [
+      "if",
+      "elif",
+      "else",
+      "while"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which library is used to show random numbers.",
+     "opts": [
+      "datetime",
+      "statistics",
+      "random",
+      "math"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the output of code: count = 0; for i in range (2): for j in range (3): count += 1; print (count)",
+     "opts": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is the role of a file system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is shell in operating system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Concurrency?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is thread?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Metadata?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define comments. How comments are written in python",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Variable.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write rules for naming variable name in Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which data types are used in Python for variable.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Input and Output function in Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define operator precedence in Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define control structure.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write syntax of if statement with one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of range function, also write its syntax iii range()",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which operations are performed on list in Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define types of testing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are common debugging techniques?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the architecture of an operating system.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write a program in Python that prints even numbers from 1 to 20.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write a program in Python that prints numbers from 1 to 10. 7",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 17",
+   "syllabus": "2nd Half Chapter # 5 to 8 (ALP)",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which method is used to collect multiple opinions.",
+     "opts": [
+      "IoT",
+      "Sarvey",
+      "Web scraping",
+      "Data base"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Database store information in the form of",
+     "opts": [
+      "Slides",
+      "Tables",
+      "Blocks",
+      "Layers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is an example of data source.",
+     "opts": [
+      "Youtube",
+      "Sarvey Form",
+      "White Board",
+      "Slide Show"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is an example of Google assistant.",
+     "opts": [
+      "Game App",
+      "Word Processor",
+      "AI Assistant",
+      "Calculator"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Data is placed in supervised learning.",
+     "opts": [
+      "Unorganized",
+      "Without answers",
+      "Labeled with correct answer",
+      "Only Text"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the meaning of AI.",
+     "opts": [
+      "Self Intelligence",
+      "Artificial Intelligence",
+      "Active Interface",
+      "Application Information"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which AI tool is used for understanding human voice",
+     "opts": [
+      "Video Player",
+      "Translator",
+      "Voice Recognition",
+      "Mouse"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is not AI tool.",
+     "opts": [
+      "Chat boot",
+      "Face Recognition",
+      "Spell Recognition",
+      "Paper Notebook"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is CRM Tool.",
+     "opts": [
+      "Photoshop",
+      "Zoho",
+      "Google Maps",
+      "Paints"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is RoI in marketing.",
+     "opts": [
+      "Returning of Investment",
+      "Information Rate",
+      "MS Word",
+      "Paint"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define Data Science.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is importance of Data in Decision Making.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Data Life Cycle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write names of methods for Data Collection.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Baise data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Data Base.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between AI and ML.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Supervised Learning.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Recommendation System.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Decision Tree. (Decision Tree)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Confusion Matrix.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Smart Assistant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Qualitative Data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Natural Language Processing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is SWOT analysis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between adaptability and resilience.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define self-driving vehicles.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is ethics in AI?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between AI and ML.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Write about supervised and unsupervised algorithms.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Explain the process of problem solving and adaptability?",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 18",
+   "syllabus": "Full Book Test",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is not an OS.",
+     "opts": [
+      "Linux",
+      "Windows",
+      "Photoshop",
+      "MacOS"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the output of code. Print(10//3)",
+     "opts": [
+      "3.333",
+      "3",
+      "1",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "age = 25; print (\"Age:\", age)",
+     "opts": [
+      "Age: 25",
+      "25",
+      "Age",
+      "age"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the output of code: count = 0; for i in range (2): for j in range (3): count += 1; print (count)",
+     "opts": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which method is used to collect multiple opinions.",
+     "opts": [
+      "IoT",
+      "Sarvey",
+      "Web scraping",
+      "Data base"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Database store information in the form of",
+     "opts": [
+      "Slides",
+      "Tables",
+      "Blocks",
+      "Layers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is an example of data source.",
+     "opts": [
+      "Youtube",
+      "Sarvey Form",
+      "White Board",
+      "Slide Show"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the meaning of AI.",
+     "opts": [
+      "Self Intelligence",
+      "Artificial Intelligence",
+      "Active Interface",
+      "Application Information"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is not AI tool.",
+     "opts": [
+      "Chat boot",
+      "Face Recognition",
+      "Spell Recognition",
+      "Paper Notebook"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is CRM Tool.",
+     "opts": [
+      "Photoshop",
+      "Zoho",
+      "Google Maps",
+      "Paints"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Give one example of a system library and its purpose.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is kernel different from shell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of print () statement inPython?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are arithmetic operators in Python?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define comments. How comments are written in python",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define operator precedence in Python.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the use of the range () function in for loop? range ()",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define debugging.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Data Science.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Data Life Cycle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do we meant by cleaning data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it important to validate data before using it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does supervised learning work?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Confusion Matrix.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Qualitative Data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Natural Language Processing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is SWOT analysis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a patent and a trademark?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define memory and describe its types.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "6: Write a program in Python that prints the name of your city five times using a `for` loop.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "7: Explain the difference between AI and ML.",
+     "marks": 8
+    }
+   ]
+  }
+ ]
+}

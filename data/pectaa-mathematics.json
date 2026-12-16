@@ -1,0 +1,3385 @@
+{
+ "subject": "Mathematics",
+ "class": "10th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter 1",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "i^2 + i^4 =?",
+     "opts": [
+      "-1",
+      "0",
+      "1",
+      "2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When is x + iy a nonzero purely imaginary number?",
+     "opts": [
+      "y = 0",
+      "x = 0, y ≠ 0",
+      "x ≠ 0, y = 0",
+      "x = 0, y = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the additive inverse of 5 - 2i?",
+     "opts": [
+      "-5 - 2i",
+      "-5 + 2i",
+      "5 + 2i",
+      "5 - 2i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the multiplicative inverse of z = 1 + i?",
+     "opts": [
+      "1 + i",
+      "1",
+      "1/2 - 1/2 i",
+      "- 1/√2 + 1/√2 i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the conjugate of 9 - 4i?",
+     "opts": [
+      "-9 - 4i",
+      "9 + 4i",
+      "9 + 9i",
+      "4 - 9i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "if z = 5 + 4i, then |z| =?",
+     "opts": [
+      "9",
+      "25",
+      "41",
+      "√41"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Express 3 - √-7 in the form a + bi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: (-i)^-19",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the multiplicative inverse of the following complex number: 4 + 5i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify (5 + 2i) ÷ (6 - 3i) and write the result in the form a + bi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify (16 - 3i) + (9 + 2i) and write the result in the form a + bi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the modulus of the following complex number: 5 - 5 i [math lines: 3 4 / 5]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the real and imaginary parts of the following number: (4 - 5i)^-1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If z1 = 5 + 4i and z2 = 3 + 2i, then find: z1 z2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the additive and multiplicative inverses of z = 8 + 9i.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: i^37",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Find the values of x and y: (2x + 5) + (y - 3)i = 1 + 2i",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Find the values of a and b if (a + bi)(1 + 3i) = 8 + 11i",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Find the real and imaginary parts of the following complex number. (3 + 2i)^-1",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Chapter 2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "If b^2 - 4ac = 0, what can be said about the roots of ax 2 + bx + c = 0, a ≠ 0?",
+     "opts": [
+      "Unequal",
+      "Irrational",
+      "Imaginary",
+      "Equal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The product of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "opts": [
+      "- 4",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The sum of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "opts": [
+      "5/3",
+      "- 5/ 3",
+      "12/3",
+      "3/5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The solution set of 3x^2 - 9 = 0 is:",
+     "opts": [
+      "{3}",
+      "{±3}",
+      "{±√3}",
+      "{√3}"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the discriminant of x^2 + 5x - 5 = 0?",
+     "opts": [
+      "- 20",
+      "20",
+      "25",
+      "45"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What are the roots of (x - 3)(x + 3) = 0?",
+     "opts": [
+      "3, -3",
+      "3, 3",
+      "-3, -3",
+      "9, 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Solve by factorization. x^2 + 3x - 28 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve by completing the square. (1 + x) - (3 - x) = 35, x ≠ -1, 3 [math lines: 1 1 6 / (1 + x)]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following quadratic equation by factorization: x^2 - x - 6 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following quadratic equation by completing the square: 12x^2 + 7x = 12",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the points of intersection of the following linear equation with coordinate axes graphically: 5x - 5y = 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the condition for the roots of ax 2 + bx + c = 0 to be reciprocals of each other.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find a quadratic equation whose roots are twice the corresponding roots of x^2 - px + q = 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Form a quadratic equation with the following roots: -4, 9.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Examine the nature of roots of the following quadratic equation: 2x^2 + 4x + 5 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Make \"a\" the subject of the formula S = 2a + (n - 1)d.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Find the value of m for which the quadratic equation mx 2 - 8x + 1 = 0 has real and equal roots.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Use the quadratic formula to solve the following equation. (x - 4) + (x - 3) = 3, x ≠ 4, 3 + = [math lines: (x + 4) (x - 2) 19 / (x - 4) (x - 3)^3]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "If the equation x^2 + 2(1 + k)x + k^2 = 0 has equal roots, then find the value of k. [math lines: (x + 4) (x - 2) 19]",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter 3",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "if [a+2 7; 3 3] = [a+2 7; 3 3] then a =?",
+     "opts": [
+      "3",
+      "5",
+      "6",
+      "3/3/7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "B = [ ] is a............. matrix. [2 / denominator in stem]",
+     "opts": [
+      "Identity",
+      "Square",
+      "Row",
+      "3/Column"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If A^T = -A, then A is a... matrix.",
+     "opts": [
+      "Symmetric",
+      "Row",
+      "Rectangular",
+      "Skew-symmetric"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "if A = [3 4], B = [7 8], then B - A =?",
+     "opts": [
+      "[10 12 ]",
+      "[11 11]",
+      "[4 4]",
+      "[-4 - 4]"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If A = [3 1 3; 2 0 2] then order of AT is:",
+     "opts": [
+      "3 -by-2",
+      "2 -by-3",
+      "3 -by-3",
+      "2/ 0/ 2/2 -by-2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "|3 1; 0 4|=?",
+     "opts": [
+      "11",
+      "12",
+      "13",
+      "4/0/-11"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write the order of the following matrix: C = [matrix rows: 3 5 / 5 6 / 6 1]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the order of the following matrix.E = [4 2] [matrix rows: 8 3 / 6 1 / 6]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Identify the type of the following matrix.E = [0] [matrix rows: 8 / 6 / 3 0 1]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Classify the following matrix as a row, column, square or rectangular matrix: G = [1 3 4 ]. [matrix rows: 5 2 -3 / 3 0 1 / 3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the transpose of the following matrix: B = [7] [matrix rows: 6 / 3 / 11 7]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Is the following matrix conformable for addition with a^2 × 3 matrix? Give a reason.D = [matrix rows: 2 5 / 11 7 / 1 2 3 0]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If Y = and Z = then find: Y + 7Z [math lines: 3 4 0 -2 / 3 0 1 2 / 0 -2 3 4]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the additive inverse of the following matrix: S = [matrix rows: 1 0 / 0 1 / 7 21]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find whether the following matrix are singular or non-singular: B = 4 2 5 5 [matrix rows: 2 6 / 7 21]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "if A =,B = then find: 2A + 3B^7 6 8 8 [math lines: 5 5 4 2 / 8 8 7 6]",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Solve by matrix inversion method, if possible: [matrix rows: X - 2y = 9 / 2X + 7y = -4]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible: [math lines: X + 4y = 4 / 2X - y = 5]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible: [math lines: 3x + 2y = -1 / 5x + 6y = 5]",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter 4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A function f from X to Y is represented by:",
+     "opts": [
+      "f: XY",
+      "f: Y → X",
+      "f: X → Y X",
+      "f: Y"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = 2x + 3, g(x) = x + 1, then f(x) + g(x) =",
+     "opts": [
+      "3x",
+      "3x + 4",
+      "4",
+      "2x^2 + 3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =?",
+     "opts": [
+      "3x",
+      "5x^2 - 4",
+      "3x + 4",
+      "-3x - 4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =?",
+     "opts": [
+      "6x + 2x",
+      "5x^2 + 1",
+      "x + 1",
+      "6x^2 + 2x"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the shape of the graph of f(x) = |x|?",
+     "opts": [
+      "U -shaped",
+      "V -shaped",
+      "L -shaped",
+      "M -shaped"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = x^3, then f(-2) =?",
+     "opts": [
+      "-8",
+      "8",
+      "4",
+      "-6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = x + 2, g(x) = 2x + 4, then find: g(x). f(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = 2 + x and g(x) = 2x^2 - 1, find (f ∘ g)(x), (g ∘ f)(x), (f ∘ f)(x) and (g ∘ g)(x).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Given that f(x) = 3x + 2 and g(x) = 2x + 3. Find: f(g(3))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find f -1 (x) of the following: f(x) = √x - 1, x ≥ 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Verify that f(f -1 (x)) = f -1 (f(x)) = x: f(x) = x - 6",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Without finding f -1 (x), find domain and range of f -1 (x): f(x) = 12x - 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Plot graph for the following absolute valued function: f(x) = |x - 2|",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve and express the solution on number line: |x - 2| = 6",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = 25 - x^2 and g(x) = 5 + x, then find: f(x). g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = x^3 and g(x) = 14 + 2x, find (f ∘ g)(x).",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Solve and express the solution on number line: 1 - 2 |2 x - 5| > -3 [math lines: 3]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Find f -1 (x), if: f(x) = 2 [math lines: 3-x / 2]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Solve |x - 1| ≥ 5 and express the solution on a number line.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter 5",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The expression x^2 +4 (2x-1)/(2x-1) is:",
+     "opts": [
+      "A polynomial",
+      "An algebraic fraction",
+      "A numerical fraction",
+      "An equation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Lowest form of (15xyz)/(10) is:",
+     "opts": [
+      "3xyz/2",
+      "3/2",
+      "xyz",
+      "xyz/2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "(x^3 - y^3) ÷ (x - y) in simplified form is:",
+     "opts": [
+      "x^2 - xy + y^2",
+      "x^2 + xy + y^2",
+      "x^2 - y^2",
+      "x^2 + y^2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which equation is biquadratic?",
+     "opts": [
+      "5x^4 - 19x^2 + 12 = 0",
+      "x^2 - 4 = 0",
+      "x^3 - 8 = 0",
+      "2x + 1 = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Roots of y^2 - 24y + 128 = 0 are:",
+     "opts": [
+      "8, -16",
+      "8, 16",
+      "-8,16",
+      "-8, -16"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Linear factors of 3x^2 + 10x + 3 = 0 are:",
+     "opts": [
+      "(x + 3), (3x + 1)",
+      "(x + 3), (3x - 1)",
+      "(x - 3), (3x + 1)",
+      "(x - 3), (3x - 1)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Reduce the following rational expression to lowest form: 100(a^2 -a^2 b) [math lines: 15a^2 b^2 c]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Reduce the following rational expression to lowest form: x^2 -4x-5 [math lines: x^2 -5x]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: X-y + y-X X-y [math lines: 3 1]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: X+1 - x+2 - x^2 +3x+2 [math lines: 1 1 2x+3 / X+1]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: x^2 -x-12 - x^2 +3x+2 [math lines: x+2 x / x^2 -x-12]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: (a+c)^2 - b^2 × (a+c)^2 - c^2 [math lines: (a+b)^2 - c^2 a^2 - (b-c)^2 / (a+c)^2 - b^2]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation: 5x^4 - 22x^2 + 8 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Reduce the following to the lowest form: x^2 -6x+9 [math lines: x^2 -7x+12 / x^2 -6x+9]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation: x^4 - 16x^2 + 63 = 0 [math lines: x^2 -7x+12]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation. 4x^4 - 27x^2 + 18 = 0",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Simplify: x^2 -x-20 ÷ { x^2 +4x × }",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Simplify: X+1 - x+2 - x^2 +3x+2 [math lines: x^2 -12x+35 / x^2 -x-6 x^3 - 3x^2 x^3 - 5x2 -14x / x^2 -x-20 x^2 -12x+35 / 1 1 2x+3 / X+1]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Solve the following equation. 5x^4 - 19x^2 + 12 = 0",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter 6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "X -axis and y -axis divide a coordinate plane into........... parts.",
+     "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "P(4, -4) lies in............. quadrant.",
+     "opts": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the value of |3i + 4j|",
+     "opts": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A vector with magnitude 1 is called:",
+     "opts": [
+      "Zero vector",
+      "Parallel vector",
+      "Unit vector",
+      "Equal vector"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Sum of two vectors is:",
+     "opts": [
+      "A triangle",
+      "A vector",
+      "A scalar",
+      "A length"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The position vector of point P(3, -2) with respect to O is:",
+     "opts": [
+      "3i + 2j",
+      "3i - 2j",
+      "-3i + 2j",
+      "2i - 3j"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "In which quadrant does the point (-4, -4) lie?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Plot the following point on the coordinate plane: D(-2, -4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the vector AB in the form of xi + yj A(8, 9), B(12, 3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find a unit vector in the direction of the vector of the following: a = -4i + 5j",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "if a = 5i - 7j, b = -i - 5j and c = 2i + 3j then find unit vector parallel to a + b - 3c.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Determine whether a = 5i - 4j and b = 6i - 3j are parallel.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "if a = 7i - 3j and b = i + 5j then find the following vector: b - a",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 6i - j, b = i + 5j and c = 3i + 5j then find the magnitude of the following vector: to a - 2b + c",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find a unit vector in the direction of a = i+ j [math lines: 5 1 / 3 3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 2i - j, b = 3i + j and c = 4i + j, find c + b - 4a.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "If a = 6i - j, b = i + 5j and c = 3i + 5j then find the magnitude of the following vector: to a - 2b + c",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "If a = i + 3j, c = 2i + j and a + 2b = c then Find |b|",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "If a = i + 3j and b = 2i + j then Find |a + b|",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter 7",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the value of cot 60°?",
+     "opts": [
+      "0",
+      "1",
+      "√3",
+      "1/√3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "All trigonometric ratios are positive in:",
+     "opts": [
+      "I -quadrant",
+      "II-quadrant",
+      "III-quadrant",
+      "IV-quadrant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Sin(90° + θ) =?",
+     "opts": [
+      "sinθ",
+      "- sinθ",
+      "cosθ",
+      "- cosθ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Tan(180° - θ) =?",
+     "opts": [
+      "tanθ",
+      "cotθ",
+      "- cotθ",
+      "- tanθ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Find the exact value of sin 150°.",
+     "opts": [
+      "-1/2",
+      "1/2",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Find the exact value of cos 120°.",
+     "opts": [
+      "-1/2",
+      "1/2",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Find the sign of the following: tan 111°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Fill in the blank: sin(180° - θ) =........ sinθ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Fill in the blank: sec(90° - θ) =........ cosecθ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Without using a calculator, find the exact value of cosec 120°.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Without using calculator, find the exact value of the following trigonometric function: sec 135°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following triangle ABC: Find both possible solutions. b = 5.2cm, c = 5cm, γ = 48°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following triangle ABC: c = 7cm, β = 34°, γ = 64°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the area of the following triangle ABC: b = 3cm, c = 9cm, α = 78°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the area of the following triangle ABC: a = 5.3cm, b = 4.7cm, c = 8.2cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the area of ΔABC: c = 3.1cm, γ = 44°, α = 36°",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "A boat crosses a river 80 m wide, at a 60° angle to the current. What distance does the boat actually travel?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A surveyor spots the top of a tower at an elevation angle of 28°. He is standing 60 metres from the base. Find the height of the tower.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Calculate the area of the following triangle ABC: a = 5.3cm, b = 4.7cm, c = 8.2cm",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter 8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Distance of a point on the circumference to the centre of the circle is called:",
+     "opts": [
+      "Radius",
+      "Arc",
+      "Chord",
+      "Tangent"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The radii of a circle are:",
+     "opts": [
+      "All unequal",
+      "All equal",
+      "Half of each chord",
+      "Double of the"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Any part of a circumference is called:",
+     "opts": [
+      "Chord",
+      "Diameter",
+      "Radius",
+      "Arc"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A chord passing through the centre of the circle is called:",
+     "opts": [
+      "Radius",
+      "Diameter",
+      "Secant",
+      "Circumference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "............. circle(s) can pass through the three non-collinear points.",
+     "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Many"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the sum of the central angles that together make one complete turn?",
+     "opts": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "In a circle, AB = 8 cm is a chord and OP is perpendicular to it from the centre O. Find OP if the radius is 5 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the segment of a circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If two chords of a circle are equidistant from the centre, what can you say about their lengths?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If two chords of a circle are equal, prove that they are equidistant from the centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the length of a chord that is 6 cm from the centre of a circle of radius 10 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the perpendicular distance from the centre to a^10 cm chord of a circle of radius 6 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A chord subtends an angle of 90° at the centre of a circle of radius 7 cm. Find the length of the chord.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A chord of length 16 cm is 6 cm from the centre. Find the radius.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "A line from the centre of a circle cuts a^10 cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Chord AB of 24m is across a circular arch of radius 13m. Find the height of the chord from the centre.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Find the radius of a circle if a chord of length 16 cm is at a distance of 6 cm from the centre.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter 9",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Tangent is a line that touches the circumference of the circle at:",
+     "opts": [
+      "Many points",
+      "Three points",
+      "Two points",
+      "One point"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "........... tangents can be drawn to a circle from the centre of the circle.",
+     "opts": [
+      "Zero",
+      "One",
+      "Two",
+      "Three"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A tangent and the radius drawn to its point of contact are....",
+     "opts": [
+      "Parallel",
+      "Equal",
+      "Perpendicular",
+      "Zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The angle subtended by the arc at the centre of the circle is called:",
+     "opts": [
+      "Acute angle",
+      "Central angle",
+      "Right angle",
+      "Complete angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the measure of an angle inscribed in a semi-circle?",
+     "opts": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If r = 6cm and θ = 2 radians, then arc length is:",
+     "opts": [
+      "12 cm",
+      "8 cm",
+      "6 cm",
+      "3 cm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Find θ, when: l = 3 cm, r = 2.2 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find l and area of sector, when: r = 3 cm, θ = 45°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A radar antenna scans an arc subtending 90° at the centre. What is the angle subtended by the arc at the edge of its circular path?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If l is the arc length and r is the radius of the circle where l = 14m, r = 4m then find the central angle. Also find the area of the sector of the circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A circle has radius 5 cm. Find the length of the tangent from a point 13 cm from the centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Convert 750 to radians.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Express 5 radians in degrees. [math lines: 2π]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the arc length when r = 2.5cm and θ = 0.6 rad.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Find the arc length when r = 6.5cm and θ = 30°.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Uzma cut a pizza of radius 14 cm into 8 equal slices. What is the area of one slice (sector).",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A sector has radius 6 cm and central angle 120°. Find its arc length and area in terms of π.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter 10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "There are.............. types of arcs.",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A circle has only one:",
+     "opts": [
+      "Chord",
+      "Centre",
+      "Diameter",
+      "Secant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What do two tangent segments form where they meet outside the circle?",
+     "opts": [
+      "A semicircle",
+      "A diameter",
+      "A radius",
+      "An angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Two equal tangents from a point to a circle can be drawn when the point is............... the circle.",
+     "opts": [
+      "On",
+      "Inside",
+      "Outside",
+      "At centre of"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At least how many chords are needed to locate the centre of the circle?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The angle between the radius and a tangent at the point of contact is:",
+     "opts": [
+      "30°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Construct a circle with the help of given radius and verify its centre by construction: r = 1.5 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw an arc ABC and complete a circle by finding its centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw a tangent at any point on a circular part of a track of radius 2 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define non-collinear points.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a tangent to a circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a right bisector of a line segment?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between a chord and a secant?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many points uniquely determine a circle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the tangent-secant theorem.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a common tangent.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Draw a circle of radius 1.6 cm. Construct two tangents that meet at 30°.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Draw a circle of radius 1.5 cm and draw a tangent from point P, when P is at a distance of 8 cm from its centre.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "From a pulley point, construct two tangents to a machine wheel having r = 2.1 cm, such that the angle between them is 30°.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter 11",
+   "marks": 5,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Second quartile represents:",
+     "opts": [
+      "Mean",
+      "Mode",
+      "Median",
+      "Variance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Difference between the highest and the lowest values is called:",
+     "opts": [
+      "Mean",
+      "Variance",
+      "Range",
+      "Standard deviation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "............... is measure of dispersion.",
+     "opts": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Variance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "................ is not measure of dispersion.",
+     "opts": [
+      "Range",
+      "Arithmetic mean",
+      "Variance",
+      "Standard deviation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Range of first 20 natural numbers is:",
+     "opts": [
+      "20",
+      "10",
+      "19",
+      "30"
+     ],
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapter 12",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The probability of impossible event is:",
+     "opts": [
+      "0",
+      "1",
+      "2",
+      "-1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the probability of getting a head when a fair coin is tossed once?",
+     "opts": [
+      "0",
+      "0.25",
+      "0.5",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The sum of probabilities of all possible outcomes of an experiment is:",
+     "opts": [
+      "0.5",
+      "0.25",
+      "1",
+      "0.4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If one coin is tossed and one die is rolled, how many sample points are there?",
+     "opts": [
+      "3",
+      "6",
+      "2",
+      "12"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "............ outcomes are possible when we draw a card from deck of cards.",
+     "opts": [
+      "13",
+      "1",
+      "52",
+      "26"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If P(E) = 0.07, then the probability of ’not E’ is:",
+     "opts": [
+      "0.95",
+      "0.89",
+      "0.93",
+      "0.90"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Find the sample space for tossing three coins using tree diagram",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A fair coin is tossed three times. By listing outcomes, find the probability of at least one pair of consecutive tails. Include the outcome TTT.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the probability of getting a sum of 5 or 7 in a throw of two dice.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Express the sample space for rolling two dice using tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Hashim rolled a die and tossed a coin simultaneously. Draw a possibility diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Two dice are rolled. Find the probability that the sum of outcomes is (i). equal to 4 (ii). greater than 10 (iii). less than 13.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A die is rolled and a coin is tossed together. List the equally likely outcomes and find the probability of an odd number and a head.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Two fair coins are tossed. Find the probability of getting either two heads or two tails.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Select a card at random from cards numbered 1 through 15. Find the probability that its number is a multiple of 5 or 7.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Arshia selects a day from (Tuesday, Wednesday) and a time from (Morning, Evening). Draw a possibility diagram. Also sketch a tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "At an intersection, 50% of vehicles turn right and 30% turn left. Find the probability that a vehicle selected at random turns left or right.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "If A and B are two mutually exclusive events of a random experiment and P(not A) = 0.45, P(AUB) = 0.65, then find P (B). 3 Two dice are rolled. Find the probability that the sum of outcomes is (i). equal to 5 (ii). greater than 9 (iii). less than 16.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Chapter 1,2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Find the imaginary part of (2 - i)(2 + i).",
+     "opts": [
+      "0",
+      "1",
+      "7",
+      "9"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the multiplicative inverse of z = 1 + i?",
+     "opts": [
+      "1 - i",
+      "i",
+      "1/2 - 1/2 i",
+      "- 1/√2 + 1/√2 i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If z = 4 + 4i, find z + z.",
+     "opts": [
+      "8",
+      "8 + 8i",
+      "8i",
+      "0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the discriminant of x^2 + 5x - 5 = 0?",
+     "opts": [
+      "-20",
+      "20",
+      "25",
+      "45"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Product of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "opts": [
+      "- 4",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If b^2 - 4ac > 0 and is a perfect square, then the roots of ax^2 + bx + c = 0 are:",
+     "opts": [
+      "Equal",
+      "Unequal",
+      "Imaginary",
+      "Irrational"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Simplify and write in the form a + bi: (16 - 3i) + (9 + 2i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the multiplicative inverse of the following complex number: 6 + 2i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the real and imaginary parts of the following number: (4 - 3i)^-2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the real and imaginary parts of the following complex number. (5 + 3i)^-1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following quadratic equation by factorization: x^2 - x - 6 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use the quadratic formula to solve the following equation: 2x^2 - 5x + 3 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the points of intersection of the following linear equation with coordinate axes graphically: x - 2y = 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Form a quadratic equation with the following roots: 5, 5. [math lines: -7 -6]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the value of k, given that one root of x^2 - (2k + 4)x + (7k + 1) = 0 is 3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use the quadratic formula to solve the following equation. 2x^2 - 7x - 15 = 0",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Find the real and imaginary parts of the following complex number. ((3 + 2i)/(4 + 3i))^-1",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Use the quadratic formula to solve the following equation. (3x - 3)/(x + 1) = (2x - 1)/(x - 1), x ≠ -1, 1",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "If z1 = 2 + 5i and z2 = 1 - 3i, then verify that: z1 + z2 = z2 + z1",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "Chapter 3,4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "B = [ ] is a............. matrix. [2 / denominator in stem]",
+     "opts": [
+      "Identity",
+      "Square",
+      "Row",
+      "3/Column"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If A = [3 4], B = [7 8] then A + B =?",
+     "opts": [
+      "[21 32]",
+      "[24 28]",
+      "[10 12]",
+      "[11 11]"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If A = [3 1 3; 2 0 2] then order of At is:",
+     "opts": [
+      "3 -by-2",
+      "2 -by-3",
+      "3 -by-3",
+      "2/ 0/ 2/2 -by-2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A function f from X to Y is represented by: x",
+     "opts": [
+      "f: XY",
+      "f: Y → X",
+      "f: X → Y",
+      "f: y"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =?",
+     "opts": [
+      "3x",
+      "5x^2 - 4",
+      "3x + 4",
+      "-3x - 4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the shape of the graph of f(x) = |x|?",
+     "opts": [
+      "U -shaped",
+      "V -shaped",
+      "L -shaped",
+      "M -shaped"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "If = then find the values of a, b, c and d. b-1 d+4 6 4 [math lines: a+2 c-3 5 8 / b-1 d+4 6 4 / 1 6]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Identify type of the given matrix as row, column, square and rectangular matrix: B = B=[ [matrix rows: 4 1 / 1 6 / 2 3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the transpose of the following matrix: A = 1 -1 1 2 [matrix rows: 4 5 / 2 3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If X = and Y = then find: X + Y -2 2 3 4 [math lines: 1 2 1 -1 / 3 4 -2 2 / 1 2 3 2]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find AB and BA, if possible: A=,B = [math lines: -1 0 1 -1]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If A =,B = then find: (A - B)t [math lines: 4 2 5 5 / 7 6 8 8 / 5 5 4 2 / 8 8 7 6]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = 2x + 5, g(x) = 3x - 2, then find: f(x) + g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find f -1 (x) of the following: f(x) = 2x - 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Without finding f -1 (x), find domain and range of f -1 (x): f(x) = √x - 2, x ≥ 2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = x^3 and g(x) = 14 + 2x, find (f ∘ g)(x).",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible: [math lines: 3x + 2y = -1 / 5x + 6y = 5]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Solve and express the solution on number line: |4x - 9| = 3",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Express the solution of 40|2x - 5| + 1 > 201 on a number line.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "Chapter 5,6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Lowest form of (15xyz)/(10) is:",
+     "opts": [
+      "3xyz/2",
+      "3/2",
+      "xyz",
+      "xyz/2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "(x^3 - y^3) ÷ (x - y) in simplified form is:",
+     "opts": [
+      "x^2 - xy + y^2",
+      "x^2 + xy + y^2",
+      "x^2 - y^2",
+      "x^2 + y^2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Roots of y^2 - 24y + 128 = 0 are:",
+     "opts": [
+      "8, -16",
+      "8, 16",
+      "-8,16",
+      "-8, -16"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Vector from point P(3, 4) to origin is:",
+     "opts": [
+      "3i + 4j",
+      "- 3i + 4j",
+      "- 3i - 4j",
+      "3i - 4j"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A vector with magnitude 1 is called a....",
+     "opts": [
+      "Zero vector",
+      "Parallel vector",
+      "Unit vector",
+      "Equal vector"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the value of |3i + 4j |",
+     "opts": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Reduce x^2 + 4x + 4 to lowest terms.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: x^2 +x-6 - 2x^2 -7x+6 [math lines: 3x^2 + 6x / 5 1 / x^2 +x-6]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: × [math lines: (a+b)^2 - c^2 a^2 -(b-c)^2 / (a+c)^2 - b^2 (a+c)^2 - c^2 / (a+c)^2 - b^2]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation. 5x^4 - 22x^2 + 8 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation: 4x^4 - 16x^2 + 15 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 5i - 7j, b = -i - j and c = 2i - 3j then find unit vector parallel to a + b - 3c",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In which quadrant does the point (5, -4) lie?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 7i - 3j and b = i + 5 j then find the following vector: 2 a - b [math lines: 3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 7i - 3j and b = i + 5 j then find the following vector:: a + 3b",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 2i - j, b = 3i + j and c = 4i + j then find the following vector: 8a + b + 5c",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Solve the following equation. 4x^4 - 27x^2 + 18 = 0",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Solve the following equation. 5x^4 - 19x^2 + 12 = 0",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "If a = 6i - j, b = i + 5j and c = 3i + 5j then find the magnitude of the following vector: a - 2b + c",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Chapter 7,8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Sin(90° + θ) =?",
+     "opts": [
+      "sinθ",
+      "- sinθ",
+      "cosθ",
+      "- cosθ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which expression gives cos γ according to the law of cosines?",
+     "opts": [
+      "b^2 + a^2 - c 2/2ab cos α =",
+      "b^2 + a^2 - c 2/2ab cos β =",
+      "b^2 + a^2 - c 2/2ab cos γ =",
+      "a^2 + b^2 + c 2/2ab cos γ ="
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Find the exact value of cos 120°.",
+     "opts": [
+      "2",
+      "2",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Perpendicular bisector of a chord always passes through the......... of circle.",
+     "opts": [
+      "Arc",
+      "Radius",
+      "Centre",
+      "Circumference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A chord passing through the centre of the circle is called:",
+     "opts": [
+      "Radius",
+      "Diameter",
+      "Secant",
+      "Circumference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The radii of a circle are:",
+     "opts": [
+      "All unequal",
+      "All equal",
+      "Half of each chord",
+      "Double of the diameter"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Without using calculator, find the exact value of the following trigonometric function: sin 135°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the sign of the following: cosec 88°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the area of the following triangle ABC: a = 6.12cm, b = 8.34cm, c = 7.12cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the area of the following triangle ABC: c = 4cm, β = 36°, γ = 80°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the triangle ABC: α = 32°, γ = 48°, c = 81cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the radius of a circle if a chord of length 16 cm is at a distance of 6 cm from the centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Chord AB of 24m is across a circular arch of radius 13m. Find the height of the chord from the centre. (Example 4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a secant?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A chord of length 12 cm is 8 cm from the centre of a circle. Find its radius.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A chord of a circle is 8 cm long and is at a distance of 3 cm from the centre. Find the radius.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "From a point on level ground 60 m from the base of a tower, the angle of elevation to its top is 28°. Find the height of the tower.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A boat crosses a river 80 m wide, at a 60° angle to the current. What distance does the boat actually travel?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A line from the centre of a circle cuts a^10 cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 17",
+   "syllabus": "Chapter 9,10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A tangent and the radius drawn to its point of contact are:",
+     "opts": [
+      "Parallel",
+      "Equal",
+      "Perpendicular",
+      "Zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the measure of an angle inscribed in a semi-circle?",
+     "opts": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If r = 6cm and θ = 2 radians, then arc length is:",
+     "opts": [
+      "12 cm",
+      "8 cm",
+      "6 cm",
+      "3 cm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At least how many chords are needed to locate the centre of the circle",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What do two tangent segments form where they meet outside the circle?",
+     "opts": [
+      "A semicircle",
+      "A diameter",
+      "A radius",
+      "An angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "There are.............. types of arcs.",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write the condition for two circles to touch internally.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many tangents can be drawn to a circle from a point on the circle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find r, when: l = 5.5 cm, θ = 40°20’",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Convert 750 to radians.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A circle has radius 10 m. Find the area of a sector with central angle 720.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw an arc ABC and complete a circle by finding its centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a right bisector of a line segment?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many tangents can be drawn to a circle from an external point?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can a tangent be drawn to a circle from a point inside the circle? Why?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw a circle of radius 1.5 cm and draw a tangent to circle from point P, when P is at a distance of 8 cm from its centre.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "A minor sector has perimeter 14 cm and area 10 cm^2. Find the radius and central angle in radians.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "In cyclic quadrilateral ABCD, ∠A = 3x and ∠C = 2x + 10°. Find x and both angles.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "From a pulley point, construct two tangents to a machine wheel having r = 2.1 cm, such that the angle between them is 30°.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 18",
+   "syllabus": "Chapter 11,12",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Second quartile represents:",
+     "opts": [
+      "Mean",
+      "Mode",
+      "Median",
+      "Variance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Scatter diagram represents a relationship between........ variables.",
+     "opts": [
+      "Five",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "................ is not measure of dispersion.",
+     "opts": [
+      "Range",
+      "Arithmetic mean",
+      "Variance",
+      "Standard deviation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If P(E) = 0.07, then the probability of ’not E’ is:",
+     "opts": [
+      "0.95",
+      "0.89",
+      "0.93",
+      "0.90"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the probability of a certain event?",
+     "opts": [
+      "1",
+      "0",
+      "2/3",
+      "4/5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If P(A) = 0.6, then the probability of event A not happening is:",
+     "opts": [
+      "0.4",
+      "0.6",
+      "1",
+      "1.6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Find the range of the following data set: 63, 89, 98, 125, 79, 108, 117, 60",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the range of the following data set: 43.5, 13.6, 18.9, 38.4, 61.4, 29.4",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the variance of the numbers 2, 4, 6, 8, 10 using the alternative formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the range for the given data: 25, 30, 35, 40, 50, 60, 65, 75",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "The sum of 5 numbers is 45 and the sum of their squares is 421. Find the mean and standard deviation of the data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A fair coin is tossed three times. Find the probability of getting exactly two tails that are consecutive. List the outcomes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In a single throw of two dice, find the probability of having sum of 7 or 11.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the probability of getting a sum of 5 or 7 in a throw of two dice",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Arshia selects a day from (Tuesday, Wednesday) and a time from (Morning, Evening). Draw a possibility diagram. Also sketch a tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If P(E) = 0.07, then the probability of ’not E’ is:",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Find the median, lower and upper quartiles, range and interquartile range. Draw a box-and-whisker plot for 102, 98, 95, 100, 93, 110, 108, 104, 97, 96, 92, 101, 99, 105, 107.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare the performance and consistency of the two machines. Machine A: 98, 100, 102, 101, 99. Machine B: 95, 100, 105, 90, 110.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A die is rolled and a coin is tossed together. Draw a tree diagram and find the probability of getting a tail and an even number. Half-Book & Full-Book Series 10th Math Half Book Full Book Series",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 19",
+   "syllabus": "1st Half Chapter 1 to 6",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "When is x + iy a nonzero purely imaginary number?",
+     "opts": [
+      "y = 0",
+      "x = 0, y ≠ 0",
+      "x ≠ 0, y = 0",
+      "x = 0, y = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Imaginary part of (2 - i)(2 + i) is:",
+     "opts": [
+      "0",
+      "1",
+      "7",
+      "9"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The type of the equation 2x^2 - x + 1 = 0 is:",
+     "opts": [
+      "Quadratic",
+      "Linear",
+      "Third degree",
+      "Pure quadratic"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "3 and 2 are the roots of:",
+     "opts": [
+      "x^2 + 5x + 6 = 0",
+      "x^2 + 6x + 5 = 0",
+      "x^2/0 - 5x + 6 =",
+      "x^2 + 6x - 5 = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What are the roots of (x - 3)(x + 3) = 0?",
+     "opts": [
+      "3, -3",
+      "3, 3",
+      "-3, -3",
+      "9, 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If A = [3 4], B = [7 8] then B - A =?",
+     "opts": [
+      "[10 12]",
+      "[11 11]",
+      "[4 4]",
+      "[-4 - 4]"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "M = [0 1 0] is a/an............. matrix.",
+     "opts": [
+      "Rectangular",
+      "Identity",
+      "Column",
+      "1/0/0/Row"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = x^3, then f(-2) =?",
+     "opts": [
+      "- 8",
+      "8",
+      "4",
+      "- 6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =?",
+     "opts": [
+      "3x",
+      "5x^2 - 4",
+      "3x + 4",
+      "-3x - 4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =?",
+     "opts": [
+      "6x + 2x",
+      "5x^2 + 1",
+      "x + 1",
+      "6x^2 + 2x"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the simplified form of x - 2, where x ≠ 2? [x^2 - 4 / denominator in stem]",
+     "opts": [
+      "x - 2",
+      "x^2 + 2",
+      "x + 2",
+      "2x"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Lowest form of (18a^2 bc^2)/(12ac) is:",
+     "opts": [
+      "9ac/6",
+      "3abc/2",
+      "18bc/12",
+      "3/2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "P(4, -4) lies in............. quadrant.",
+     "opts": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If OA = a, OB = b then AB is",
+     "opts": [
+      "b - a",
+      "a - b",
+      "a + b",
+      "a - 2b"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Vector from point P(3, 4) to origin is:",
+     "opts": [
+      "3i + 4j",
+      "- 3i + 4j",
+      "- 3i - 4j",
+      "3i - 4j"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Simplify and write in the form a + bi: (3 + 4i)(2 - 3i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the modulus of the following complex number: -√2 - √3i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: (3 - 4i)(5 - 6i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following quadratic equation by factorization: x^2 - x - 6 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use the quadratic formula to solve the following equation: x^2 + 11 = 7x",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following system of linear equation graphically: [math lines: y = 2x + 2 / 3x + 2y = 4]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use the quadratic formula to solve the following equation. 2x^2 + 7x = 15",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve by factorization. 6x^2 + 13x - 5 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Make \"a\" the subject of the formula S = 2a + (n - 1)d.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify each entry of the following matrix: C = [2 × 2 4 - 2]. [matrix rows: 2×3 2-1 / 4+4 3+0 / 3 5 8]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Classify the following matrix as a row, column, square or rectangular matrix: C =. [matrix rows: 0 4 -2 / 3 5 8 / 2 5]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the transpose of the following matrix: D = [3 6] 1 -1 1 2 [matrix rows: 4 7 / 2 5]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If X = and Y = then find: X + Y -2 2 3 4 [math lines: 1 2 1 -1 / 3 4 -2 2 / 3 8]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the value of the following determinant: [matrix rows: 0 2 / 3 8 / 7 3 5 3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If A =,B = then find: |B| [math lines: 2 1 2 4 / 5 3 7 3 / 2 4 2 1]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Given that f(x) = 3x + 2 and g(x) = 2x + 3. Find: f(g(3))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Plot graph for the following absolute valued function: f(x) = |x - 2|",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = x^3, find (f ∘ f)(x).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Reduce the following rational expression to lowest form: acX+cX 2 [math lines: abX+bX 2 / acX+cX 2]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Reduce the following rational expression to lowest form: x^3- y^3 x+y x-y [math lines: x^2 +xy-2y^2 / x^3- y^3]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: 12x-6y + 18x-9y x+y x-y",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation. 4x^4 - 27x^2 + 18 = 0 [math lines: 12x-6y]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation: x^4 - 16x^2 + 63 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find a unit vector in the direction of the vector of the following: a = -4i + 5j",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the vector AB in the form of xi + yj A(1, -7), B(-2, 4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 7i - 3j and b = i + 5j then find the following vector: a + b",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If a = 2i - j, b = 3i + j and c = 4i + j then find the following vector: 5b - a + c",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Simplify: x^2 -x-20 ÷ { x^2+4x × x^2-12x +35 } (b) Solve the following equation. 5x^4 - 19x^2 + 12 = 0 [math lines: x^2 -x-6 x^3 - 3x2 x^3 - 5x2 -14x / x^2 -x-6 x^3 - 3x^2 x^3 - 5x2 -14x / x^2 -x-20 / 15a^2 b^2 c]",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) Reduce the following rational expression to lowest form: 100(a^2 -a^2 b) (b) Simplify: x^2-x-12 - x^2 +3x+2",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) Solve the following equation. 5x^4 - 22x^2 + 8 = 0 (b) Simplify: (a+c)^2- b^2 × (a+c)^2 - c^2 [math lines: x+2 x / x^2 -x-12 / (a+b)^2 - c^2 a^2 - (b-c)^2 / (a+c)^2 - b^2]",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) If 5i - 3j = m (i - 10j) + n(4i - 3j) then find the values of m and n. (b) Find the values of x and y of the following equation: (xi + yj) + (2i + 3j) = 7i + 6j",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) If a = i + 3j, c = 2i + j and a + 2b = c then Find |b| (b) if a = 7i - 3j and b = i + 5j then find the following vector: b - a",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 20",
+   "syllabus": "2nd Half Chapter 7 to 12",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Tan(180° - θ) =?",
+     "opts": [
+      "tanθ",
+      "cotθ",
+      "- cotθ",
+      "- tanθ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Find the exact value of sin 150°.",
+     "opts": [
+      "-1/2",
+      "1/2",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the sum of the central angles that together make one complete turn?",
+     "opts": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Any part of a circumference is called:",
+     "opts": [
+      "Chord",
+      "Diameter",
+      "Radius",
+      "Arc"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A chord passing through the centre of the circle is called:",
+     "opts": [
+      "Radius",
+      "Diameter",
+      "Secant",
+      "Circumference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Any two angles in the same segment of the circle are:",
+     "opts": [
+      "Supplementary",
+      "Complementary",
+      "Equal",
+      "Zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": ".............. tangents can be drawn to a circle from the centre of the circle.",
+     "opts": [
+      "Zero",
+      "One",
+      "Two",
+      "Three"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The angle between the radius and a tangent at the point of contact is:",
+     "opts": [
+      "30°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What do two tangent segments form where they meet outside the circle?",
+     "opts": [
+      "A semicircle",
+      "A diameter",
+      "A radius",
+      "An angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "There are.............. types of arcs.",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The square root of the variance is called:",
+     "opts": [
+      "Mean",
+      "Median",
+      "Standard deviation",
+      "Range"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Quartiles divide an ordered data set into how many equal parts?",
+     "opts": [
+      "Two",
+      "Three",
+      "Four",
+      "Ten"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the probability of getting a head when a fair coin is tossed once?",
+     "opts": [
+      "0",
+      "0.25",
+      "0.5",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If one coin is tossed and one die is rolled, how many sample points are there?",
+     "opts": [
+      "3",
+      "6",
+      "2",
+      "12"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If P(E) = 0.07, then the probability of ’not E’ is:",
+     "opts": [
+      "0.95",
+      "0.89",
+      "0.93",
+      "0.90"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Without using calculator, find the exact value of the following trigonometric function: cot 120°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Fill in the blank: cosec(180° - θ) =........ cosecθ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Fill in the blank: sin(180° - θ) =........ sinθ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the area of the following triangle ABC: c = 6.6cm, α = 23°, γ = 89°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following triangle ABC: b = 12cm, α = 92°, β = 77°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following triangle ABC: a = 6.1cm, b = 8.4cm, α = 42° Find both possible solutions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the triangle ABC: α = 32°, γ = 48°, c = 81cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the length of a chord which stands at a distance of 5 cm from the centre of a circle whose radius is 13 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A chord 6 cm long is at a distance of 4 cm from the centre. Calculate the radius of the circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the measure of an angle in a semi-circle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In a cyclic quadrilateral ABCD, if ∠A = 2x and ∠C = 3x, find x. π",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the area of a sector of radius 4cm with central angle 2 rad.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "The perimeter of a sector is 18cm and radius 5cm. Find the arc length.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the number of circles that can pass through three non-collinear points.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the steps to locate the centre of a circle when its circumference is given.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the steps to draw a tangent from an external point to a circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the angle between the two tangents drawn from an external point if the chord of contact subtends 100° at the centre? 100)chord of contact(')'tangents(",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A die is rolled and a coin is tossed together. List the equally likely outcomes and find the probability of an odd number and a head.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If the median is closer to Q1 than to Q3, which half of the middle half of the data has the wider spread?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define range and write its formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which measure of dispersion is determined solely by the smallest and largest values?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A card is drawn from a deck of 52 cards. Find the probability that it is a heart.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If P(A) = 0.3, P(B) = 0.6 and the events A and B are mutually exclusive, find P(A ∪ B).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does P(A ∪ B) = P(A) + P (B) for mutually exclusive events?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Two fair dice are rolled. List the ordered pairs that have sum 11, then find the probability of this event.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A coin is tossed and a die is rolled. List the equally likely outcomes and find the probability of a tail and a number greater than 3.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Calculate the area of the following triangle ABC: a = 5.3cm, b = 4.7cm, c = 8.2cm (b) A line from the centre of a circle cuts a^10 cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) Two holes are drilled 12 cm apart on a circular tabletop of radius 10 cm. Find the perpendicular distance from the centre to the chord joining the holes. (b) Find θ, when: l = 5.6 cm, r = 2 cm",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) A sector cut from a circle of radius 5cm has a perimeter of 16cm. Find the area of this sector. (b) Draw a circle of radius 1.6 cm and construct two tangents that meet at an angle of 30°.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) A librarian recorded 120, 135, 130, 125, 140 visitors over five days. Find the variance and standard deviation. (b) List the sample space for three fair coin tosses. Find the probabilities of all tails, exactly one head, and exactly two heads.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) If A and B are mutually exclusive and P(not A) = 0.45, P(A ∪ B) = 0.65, find P(B). (b) The probabilities that a team wins and loses a match are 10 and 10, respectively. Find the probability that the team wins or loses, and the probability that it does neither.",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 21",
+   "syllabus": "Full Book Test",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Conjugate of 9 - 4i",
+     "opts": [
+      "- 9 - 4i",
+      "9 + 4i",
+      "9 + 9i",
+      "4 - 9i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Sum of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "opts": [
+      "5/3",
+      "- 5/ 3",
+      "12/3",
+      "3/5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If A^T = -A, then A is a... matrix.",
+     "opts": [
+      "Symmetric",
+      "Row",
+      "Rectangular",
+      "Skew-symmetric"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A function f from X to Y is represented by:",
+     "opts": [
+      "f: XY",
+      "f: Y → X",
+      "f: X → Y X",
+      "f: Y"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The expression x^2 +4 is: [2x-1 / denominator in stem]",
+     "opts": [
+      "A polynomial",
+      "An algebraic fraction",
+      "A numerical fraction",
+      "An equation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "P(4, -4) lies in............. quadrant.",
+     "opts": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which expression gives the area of △ ABC, where β is the included angle between sides a and c?",
+     "opts": [
+      "1/2 ab sin α",
+      "1/2 bc sin β",
+      "1/2 sin γ",
+      "1/2 ac sin β"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Any part of a circumference is called:",
+     "opts": [
+      "Chord",
+      "Diameter",
+      "Radius",
+      "Arc"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "............... tangents can be drawn to a circle from a point outside the circle.",
+     "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Many"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the area of a sector of radius r and central angle θ measured in radians?",
+     "opts": [
+      "1/2 rθ",
+      "3/2 r^2 θ",
+      "1/2 r^2 θ",
+      "3/2 rθ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A circle has only one:",
+     "opts": [
+      "Chord",
+      "Centre",
+      "Diameter",
+      "Secant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "............... is measure of dispersion.",
+     "opts": [
+      "Mean",
+      "Mean",
+      "Mean",
+      "Mean"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The square root of the variance is called:",
+     "opts": [
+      "Mean",
+      "Median",
+      "Standard deviation",
+      "Range"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If P(A) = 0. 6, then the probability of event A not happening is:",
+     "opts": [
+      "0.4",
+      "0.6",
+      "1",
+      "1.6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The probability of getting a number greater than 6 on dice is:",
+     "opts": [
+      "0.33",
+      "1",
+      "0",
+      "0.5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Find the multiplicative inverse of 7 - 3i.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the real and imaginary parts of the following complex number. (8 - 3i)^2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use the quadratic formula to solve the following equation: x^2 + 11 = 7x",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the quadratic equation with new roots is greater than by 2 than those of roots x^2 + 9x + 20 = 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Make x the subject of y = mx + c, where m ≠ 0. 1 -1 1 2 3 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If X =,Y = and Z = then find: 4X - Z -2 2 3 4 0 -2 [math lines: 3 0 1 -1 1 2 / 0 -2 -2 2 3 4 / 10 5]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the value of the following determinant: [matrix rows: 4 6 / 10 5]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = x + 2 and g(x) = 2x + 4, simplify g(x)/f(x) and state the excluded value of x.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If f(x) = x^3, find (f ∘ f)(x).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Simplify: x^2 -3x+2 - 1-x - x-2 [math lines: 4x^4 5 / x^2 -3x+2]",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following equation: 5x^4 - 19x^2 + 12 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In which quadrant does the point (-6, 2) lie?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the magnitude of the a: a = -3i + 2j",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the sign of the following: cos 145°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Solve the following triangle ABC: a = 6cm, α = 55°, γ = 60°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the area of ΔABC: α = 32°, γ = 48°, c = 81cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the length of a chord which stands at a distance of 5 cm from the centre of a circle whose radius is 13 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A chord 6 cm long is at a distance of 4 cm from the centre. Calculate the radius of the circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find r, when: l = 5.5 cm, θ = 40°20’",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find θ, when: l = 3 cm, r = 2.2 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw an arc ABC and complete a circle by finding its centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Construct a circle with the help of given radius and verify its centre by construction: r = 2 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw a circle of radius 1.5 cm. Draw a tangent from a point P at a distance of 8 cm from its centre.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the standard deviation of the dataset: 7, 7, 7, 7, 7, 7.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the range of the following data set: 43.5, 13.6, 18.9, 38.4, 61.4, 29.4",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In a single throw of two dice, find the probability of having sum of 7 or 11.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Arshia selects a day from (Tuesday, Wednesday) and a time from (Morning, Evening). Draw a possibility diagram. Also sketch a tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) If z1 = 2 + 5i, z2 = 1 - 3i and z3 = 2 + i then verify that: (z1 + z2) + z3 = z1 + (z2 + z3) (b) The formula for the volume of a cone is V = 3 πr^2 h. Make h the subject of the formula, assuming r > 0.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) Use matrix inversion method and Cramer’s rule to solve the following pair of linear equations, if possible: 2x + 6y = -3 (b) Solve and express the solution on number line: 1 - 2 |2 x - 5| > -3 [matrix rows: 1 / x - 6y = -15 / 2x + 6y = -3 / 3]",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) Solve the following equation. 4x^4 - 27x^2 + 18 = 0 (b) A surveyor spots the top of a tower at an elevation angle of 28°. He is standing 60 metres from the base. Find the height of the tower.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) If a = i + 3j, c = 2i + j and a + 2b = c then Find |b| (b) Chord AB of 24m is across a circular arch of radius 13m. Find the height of the chord from the centre.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "(a) Draw a circle of radius 1.6 cm and construct two tangents that meet at an angle of 30°. (b) A card is drawn from a standard deck of 52 cards. Find the probability of drawing a king or a jack, and the probability of drawing neither.",
+     "marks": 8
+    }
+   ]
+  }
+ ]
+}

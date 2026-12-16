@@ -1,0 +1,2004 @@
+{
+ "subject": "English",
+ "class": "10th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Units 1 & 2 (Poem)",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Each of these answers ______ correct.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "were"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If he ______ regularly, he would be fit.",
+     "opts": [
+      "exercised",
+      "exercises",
+      "exercise",
+      "exercising"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "pilgrimige",
+      "pilgrimage",
+      "pilgrimmage",
+      "pelgrimage"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "stroong",
+      "strong",
+      "stronge",
+      "stroneg"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Hazrat Muhammad (ﷺ) prohibited the grabbing of orphans’ property.",
+     "opts": [
+      "forbade",
+      "allowed",
+      "encouraged",
+      "ignored"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Young ones are inspired to play a positive role.",
+     "opts": [
+      "discouraged",
+      "ignored",
+      "forced",
+      "motivated"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "His reforms remain relevant even today. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adverb",
+      "adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "For you will always own my heart. The underlined word is:",
+     "opts": [
+      "noun",
+      "adverb",
+      "adjective",
+      "verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What are the three specific rights that Hazrat Muhammad (ﷺ) introduced for women?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are Hazrat Muhammad’s (ﷺ) reforms still important today?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What did Hazrat Muhammad (ﷺ) say in his Last Sermon about equality?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Orphans were very helpless in the time before Islam. Hazrat Muhammad (ﷺ) said that those who care for orphans will be close to him in Paradise. Through his (ﷺ) teachings and actions, he (ﷺ) encouraged people to treat orphans with love, respect and kindness. The Qur’an tells people again and again to be kind and fair to orphans: “They give food, however great be their need for it, with pleasure to the destitute, and to the orphan, and to the captive.”",
+     "marks": 3
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “My Beloved Pakistan” by Anonymous. OR Paraphrase the following lines into simple English with reference to the context: Your flag of green and star so white, Shines like a beacon in the night. We hold it high, both proud and strong, In every heart, your name belongs.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "q": "He said, “I am unwell.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "They said, “Our teacher is on leave.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "She said, “I am helping my mother in the kitchen.”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on the following topic. Topic: Sports and Games",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "q": "Advice; Advise",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Berth; Birth",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Cell; Sell",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Units 2 (Poem) & 5",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Time and tide ______ for no one.",
+     "opts": [
+      "wait",
+      "waits",
+      "waiting",
+      "have waited"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The poet and the philosopher ______ arrived.",
+     "opts": [
+      "have",
+      "has",
+      "is",
+      "are"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "whispher",
+      "whisper",
+      "wisper",
+      "whispur"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "belongg",
+      "belog",
+      "belong",
+      "beloong"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “whispers” means:",
+     "opts": [
+      "shouts",
+      "silence",
+      "loud noises",
+      "soft secret sounds"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The phrase “beacon in the night” means:",
+     "opts": [
+      "guiding light",
+      "source of darkness",
+      "hidden object",
+      "danger signal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "We’ll stand as one. The underlined word is:",
+     "opts": [
+      "adjective",
+      "noun",
+      "pronoun",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Forever will I make my stand. The underlined word is:",
+     "opts": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Have you ever given up something important to help someone else? What did it feel like, and would you do it again? (Pre-Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How did the poor children react to the gold leaf given by the Prince?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main lesson of the story?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. When the moon rose, he flew back to the Happy Prince. “Have you any commissions for Egypt?” he cried; “I am just starting.” “Swallow, Swallow, little Swallow,” said the Prince, “will you not stay with me one night longer?” “I am waited for in Egypt,” answered the Swallow. “Swallow, Swallow, little Swallow,” said the Prince, “far away across the city I see a young man in a garret. He is leaning over a desk covered with papers, and in a tumbler by his side there is a bunch of withered violets. His hair is brown and crisp, and his lips are red as a pomegranate, and he has large and dreamy eyes. He is trying to finish a play for the Director of the Theatre, but he is too cold to write any more. There is no fire in the grate, and hunger has made him faint.”",
+     "marks": 3
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “My Beloved Pakistan” by Anonymous. OR Paraphrase the following lines into simple English with reference to the context: Your flag of green and star so white, Shines like a beacon in the night. We hold it high, both proud and strong, In every heart, your name belongs.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "q": "The judge said, “Have you anything more to say?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “What do you want me to do?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The mother said, “How did you fail in your examination?”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on the following topic. Topic: A Cricket Match",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "q": "Role; Roll",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Sail; Sale",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Sole; Soul",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Units 6 & 9 (Poem)",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The government ______ taken strict action.",
+     "opts": [
+      "has",
+      "have",
+      "are",
+      "were"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The data ______ accurate.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "were"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "hert",
+      "hart",
+      "heart",
+      "heartt"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "laungs",
+      "longs",
+      "langs",
+      "lungs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The phrase “peer pressure” means:",
+     "opts": [
+      "individual choice",
+      "teacher’s order",
+      "parental advice",
+      "influence from friends"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “vulnerable” means:",
+     "opts": [
+      "easily harmed",
+      "strong",
+      "protected",
+      "safe"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Drug abuse is a growing problem in many countries. Here “abuse” is a/an ______.",
+     "opts": [
+      "adjective",
+      "verb",
+      "noun",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "It affects not only individuals but also families. Here “affects” is a/an ______.",
+     "opts": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What role do you think families, schools and the government can play in preventing drug abuse? (Pre- Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What role can the government play in controlling drug abuse?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are rehabilitation centers, and how do they help people suffering from drug addiction?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Third, it affects both families and communities. When someone in a family becomes addicted to drugs, it causes stress and sadness for everyone else. Drug abuse also leads to crimes, accidents and violence in society. People may become involved in theft and robbery, or hurt others to get money for drugs. This creates fear and insecurity in communities.",
+     "marks": 3
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “The Road Not Taken” by Robert Frost. OR Paraphrase the following lines into simple English with reference to the context: I shall be telling this with a sigh Somewhere ages and ages hence: Two roads diverged in a wood, and I— I took the one less traveled by, And that has made all the difference.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "q": "Afshan said, “They will wait for us for an hour only.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "They said, “We shall never make a promise we cannot fulfill.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “I shall explain this to you only if you listen to me with patience.”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on the following topic. Topic: Life in a Big City",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "q": "Team; Teem",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Urbane; Urban",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Vain; Vein",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Units 1 & 3",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The criteria for selection ______ very clear.",
+     "opts": [
+      "are",
+      "is",
+      "am",
+      "was"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Each of these answers ______ correct.",
+     "opts": [
+      "is",
+      "are",
+      "am",
+      "were"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "executed",
+      "executeed",
+      "executted",
+      "exicuted"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "physican",
+      "physitian",
+      "physician",
+      "physicien"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “deserts” means:",
+     "opts": [
+      "forests",
+      "oceans",
+      "dry sandy regions",
+      "mountains"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Your mountains stand with pride so high, your spirit soars beyond the sky.",
+     "opts": [
+      "fall down",
+      "lie down",
+      "rise upright",
+      "hide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Until the brightest dream is won. The underlined word is:",
+     "opts": [
+      "preposition",
+      "adverb",
+      "conjunction",
+      "noun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Accents are slowly blending, and new speech patterns are emerging. The underlined word is:",
+     "opts": [
+      "adjective",
+      "adverb",
+      "verb",
+      "noun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What was the social condition of women, orphans and slaves in pre-Islamic Arabia?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What steps did Hazrat Muhammad (ﷺ) take to ensure the humane treatment of slaves?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What concerns does the author raise about the dominance of English on digital platforms?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Grammar, too, has not been left untouched. While traditional grammar rules still apply in formal writing, the rise of texting, tweeting, and chatting has created a more relaxed approach to sentence structure and punctuation.",
+     "marks": 3
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “My Beloved Pakistan” by Anonymous. OR Paraphrase the following lines into simple English with reference to the context: Your flag of green and star so white, Shines like a beacon in the night. We hold it high, both proud and strong, In every heart, your name belongs.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "q": "He said, “Do you have any share in this firm?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The mother said, “Shall we invite the Qureshis also?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The stranger said, “Which is the way to the Shalimar Garden?”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on the following topic. Topic: Our School Canteen",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "q": "Team; Teem",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Vale; Veil",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Waste; Waist",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Units 1, 2 & 3",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "If I ______ time, I would help you.",
+     "opts": [
+      "had",
+      "have",
+      "has",
+      "having"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If he ______ careful, he would not make mistakes.",
+     "opts": [
+      "were",
+      "was",
+      "is",
+      "are"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "oppressed",
+      "opressed",
+      "oppresed",
+      "oppresst"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "accountable",
+      "accoutable",
+      "acountable",
+      "accountible"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Hazrat Muhammad (encouraged people to care for orphans.",
+     "opts": [
+      "neglect",
+      "harm",
+      "ignore",
+      "look after with kindness"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “blooming” means:",
+     "opts": [
+      "dying",
+      "producing flowers",
+      "withering",
+      "hiding"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Hazrat Muhammad (gradually undermined the institution of slavery. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adverb",
+      "adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Freeing slaves was a highly virtuous act. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adjective",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What legal rights did women gain in Islam?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is belief in Allah connected to human equality?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is English considered more flexible today?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. His (ﷺ) Last Sermon during the Farewell Pilgrimage is a timeless charter of equality and justice. He (ﷺ) proclaimed: “All mankind is from Adam and Eve. An Arab has no superiority over a non- Arab, nor does a non-Arab have superiority over an Arab; a white has no superiority over a black, nor does a black have superiority over a white—except by piety and good action.”",
+     "marks": 3
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “My Beloved Pakistan” by Anonymous. OR Paraphrase the following lines into simple English with reference to the context: Your flag of green and star so white, Shines like a beacon in the night. We hold it high, both proud and strong, In every heart, your name belongs.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "q": "He said to her friends, “Please have dinner with me tomorrow at eight.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The doctor said to the patient, “Take complete rest and follow my directions.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The mother said to her daughter, “Please tidy up your room.”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on the following topic. Topic: An Accident",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "q": "Rob; Steal",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Story; Storey",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Sole; Soul",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Units 6, 8 & 9",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "If he ______ careful, he would not make mistakes.",
+     "opts": [
+      "were",
+      "was",
+      "is",
+      "are"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If you tell ______, nobody will believe you.",
+     "opts": [
+      "lies",
+      "lie",
+      "lied",
+      "lying"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "technlogy",
+      "tecnology",
+      "technalogy",
+      "technology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "documentry",
+      "documentary",
+      "docomentery",
+      "docmentary"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Teenagers are especially vulnerable to drug abuse.",
+     "opts": [
+      "easily harmed",
+      "strong",
+      "safe",
+      "protected"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Drug use can destroy a person’s health and future.",
+     "opts": [
+      "build",
+      "save",
+      "completely damage",
+      "create"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Rehabilitation centers provide medical care and counseling. Here “medical” is a/an ______.",
+     "opts": [
+      "adjective",
+      "verb",
+      "adverb",
+      "noun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Drug abuse is a growing problem in many countries. The underlined word is:",
+     "opts": [
+      "noun",
+      "adjective",
+      "verb",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What role do you think families, schools and the government can play in preventing drug abuse? (Pre- Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does industrial growth contribute to pollution?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can the media motivate people to care for the environment?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. There are also rehabilitation centers where people can go to get help for drug addiction. These centers provide medical care and counseling to help people recover.",
+     "marks": 3
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “The Road Not Taken” by Robert Frost. OR Paraphrase the following lines into simple English with reference to the context: Then took the other, as just as fair, And having perhaps the better claim, Because it was grassy and wanted wear; Though as for that the passing there Had worn them really about the same,",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "q": "The master said to the servant, “Go and fetch me a glass of milk.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The father said to his son, “Do not leave this room without my permission.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "She said to them, “Let us not deceive ourselves.”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on the following topic. Topic: My Best Friend",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "q": "Populous; Popular",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Piece; Peace",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Pray; Prey",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. 10th English Half-Book / Full-Book Series Each test is for 75 marks (Objective 19 + Subjective 56), following the ALP pairing scheme.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "First Half: Units 1 to 5 (Unit 4 excluded)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "She ______ since morning.",
+     "opts": [
+      "sleep",
+      "has sleep",
+      "have been sleeping",
+      "has been sleeping"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "He ______ twenty minutes ago.",
+     "opts": [
+      "leaves",
+      "left",
+      "is leaving",
+      "had left"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "They ______ all night.",
+     "opts": [
+      "travel",
+      "will travel",
+      "shall travel",
+      "shall be travelling"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "She ______ the door softly.",
+     "opts": [
+      "shut",
+      "shuts",
+      "was shutting",
+      "is shutting"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "He ______ me waiting.",
+     "opts": [
+      "not keep",
+      "not be keeping",
+      "does not keeping",
+      "does not keep"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "farewell",
+      "farewel",
+      "farewel",
+      "fairwell"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "brothar",
+      "brother",
+      "brather",
+      "brether"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "dream",
+      "dreem",
+      "dreme",
+      "dreame"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "evollves",
+      "evolvs",
+      "evolves",
+      "evolvess"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Hazrat Muhammad (ﷺ) transformed a deeply tribal and unjust society into one based on values of justice.",
+     "opts": [
+      "destroyed",
+      "changed completely",
+      "kept the same",
+      "ignored"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “blooming” means:",
+     "opts": [
+      "dying",
+      "producing flowers",
+      "withering",
+      "hiding"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The phrase “brightest dream” means:",
+     "opts": [
+      "small wish",
+      "impossible hope",
+      "nightmare",
+      "highest aspiration"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "We’ll work until the brightest dream is won.",
+     "opts": [
+      "smallest wish",
+      "highest aspiration",
+      "dark nightmare",
+      "impossible hope"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “profound” means:",
+     "opts": [
+      "very deep or great",
+      "superficial",
+      "shallow",
+      "slight"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Women were given the right to own property. The underlined word is:",
+     "opts": [
+      "adverb",
+      "verb",
+      "adjective",
+      "noun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Freeing slaves was a virtuous act. Here “virtuous” is a/an ______.",
+     "opts": [
+      "noun",
+      "verb",
+      "adverb",
+      "adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "His reforms remain relevant even today. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adverb",
+      "adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Each grain of soil, each blooming tree. The underlined word is:",
+     "opts": [
+      "adverb",
+      "verb",
+      "adjective",
+      "noun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In every heart, your name belongs. Here “belongs” is a/an ______.",
+     "opts": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What does the word “patriotism” mean to you? (Pre-Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do emojis and memes function as a new kind of language?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What did Hazrat Muhammad (ﷺ) say in his Last Sermon about equality?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do emojis add meaning to messages?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of a word borrowed from another culture into English.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How did the Swallow first notice the Prince was crying?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main lesson of the story?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. So, the Swallow flew over the great city, and saw the rich making merry in their beautiful houses, while the beggars were sitting at the gates. He flew into dark lanes, and saw the white faces of starving children looking out listlessly at the black streets. Then he flew back and told the Prince what he had seen. “I am covered with fine gold,” said the Prince, “You must take it off, leaf by leaf, and give it to my poor, the living always think that gold can make them happy.” Leaf after leaf of the fine gold the Swallow picked off, till the Happy Prince looked quite dull and grey. Leaf after leaf of the fine gold he brought to the poor, and the children’s faces grew rosier, and they laughed and played games in the street. “We have bread now!” they cried.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “My Beloved Pakistan” by Anonymous. OR Paraphrase the following lines into simple English with reference to the context: Your flag of green and star so white, Shines like a beacon in the night. We hold it high, both proud and strong, In every heart, your name belongs.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "q": "He said to her, “I live in this building.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "She said, “I am helping my mother in the kitchen.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “They are not doing their duty well.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The teacher said to us, “You have not completed your drawing.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "My brother said to me, “You have missed the point completely.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “She sang a beautiful ghazal at the concert last night.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “I shall explain this to you only if you listen to me with patience.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "She said, “Is this your book?”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on any ONE of the following topics. 1. My House 2. Health 3. A Hockey Match",
+     "marks": 15
+    },
+    {
+     "type": "short",
+     "q": "Altar; Alter",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Bail; Bale",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Break; Brake",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Compare; Contrast",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Dew; Due",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Doze; Dose",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Eligible; Illegible",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Feet; Feat",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Second Half: Units 6 to 10 (Units 7 and 10 excluded)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "I ______ two books.",
+     "opts": [
+      "reads",
+      "is reading",
+      "have read",
+      "has been reading"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "They ______ to school when the storm broke.",
+     "opts": [
+      "is going",
+      "are going",
+      "am going",
+      "were going"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "I ______ the house before it started raining.",
+     "opts": [
+      "has left",
+      "have left",
+      "had left",
+      "left"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "I ______ him next Monday.",
+     "opts": [
+      "is seeing",
+      "shall see",
+      "see",
+      "has been seeing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "You ______ the lesson very well.",
+     "opts": [
+      "is understand",
+      "not understand",
+      "understand",
+      "not understood"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "storm",
+      "storme",
+      "stoorm",
+      "strom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "destrution",
+      "destruction",
+      "destrucsion",
+      "distruction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "enviornment",
+      "enviroment",
+      "environment",
+      "envirnment"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "management",
+      "managment",
+      "managemant",
+      "managemint"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “necessity” means:",
+     "opts": [
+      "option",
+      "luxury",
+      "essential need",
+      "extra"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “sapling” means:",
+     "opts": [
+      "large tree",
+      "dead wood",
+      "young tree",
+      "flower"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The smoke from vehicles and factories pollutes the air.",
+     "opts": [
+      "refreshes",
+      "cleans",
+      "purifies",
+      "contaminates"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “trodden” means:",
+     "opts": [
+      "driven past",
+      "flown over",
+      "walked upon",
+      "ignored"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Then took the other, as just as fair.",
+     "opts": [
+      "dark",
+      "ugly",
+      "rough",
+      "beautiful"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "His works continue to be celebrated. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adverb",
+      "adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The smoke from vehicles and factories pollutes the air. The underlined word is:",
+     "opts": [
+      "noun",
+      "adverb",
+      "adjective",
+      "verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "People should be encouraged to recycle, reuse and reduce waste. Here “reuse” is a/an ______.",
+     "opts": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Each step brings us closer to our goal. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adjective",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Then took the other, as just as fair. The underlined word is:",
+     "opts": [
+      "noun",
+      "verb",
+      "adverb",
+      "adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What do you think the word “drug abuse” means, and why might it be a problem in society? (Pre- Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What role do you think families, schools and the government can play in preventing drug abuse? (Pre- Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the common causes of drug abuse in Pakistan?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What role can families and schools play in preventing drug abuse?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can stress lead to drug abuse?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does deforestation affect land and biodiversity?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. On the other hand, greenery plays a vital role in reducing pollution and improving the quality of life. Trees absorb carbon dioxide and release oxygen, which is essential for human survival. Besides, they also trap dust, reduce heat, and support biodiversity. For example, parks and green belts in cities not only beautify the surroundings but also serve as peaceful places for people to relax and exercise. Therefore, planting more trees and protecting forests is one of the most effective ways to fight pollution.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Write the summary of the poem “The Road Not Taken” by Robert Frost. OR Paraphrase the following lines into simple English with reference to the context: Two roads diverged in a yellow wood, And sorry I could not travel both And be one traveler, long I stood And looked down one as far as I could To where it bent in the undergrowth;",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "q": "They said, “Have you ever visited Murree Hills?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The mother said, “Did I not ask you not to go there?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “What do you want me to do?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The teacher said, “Who is the author of this book?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The teacher said, “Who is next on the list?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said to her friends, “Please have dinner with me tomorrow at eight.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The teacher said to the pupil, “Read the paragraph and explain it in simple English.”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on any ONE of the following topics. 1. A True Muslim 2. A Visit to a Hill Station 3. My Favourite Book",
+     "marks": 15
+    },
+    {
+     "type": "short",
+     "q": "Feet; Feat",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Fair; Fare",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Goal; Gaol",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Idle; Idol",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Lesson; Lessen",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Medal; Meddle",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Marry; Merry",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Full Book (Units 4, 7 and 10 excluded)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "I shall wait here until you ______ your work.",
+     "opts": [
+      "were finished",
+      "was finished",
+      "have finished",
+      "has finished"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "I ______ the paper then.",
+     "opts": [
+      "shall be reading",
+      "will reading",
+      "reads",
+      "reading"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Aslam ______ for three hours.",
+     "opts": [
+      "swim",
+      "swims",
+      "had been swimming",
+      "will swimming"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "I ______ her in the plane.",
+     "opts": [
+      "has been meeting",
+      "met",
+      "meets",
+      "was meeting"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "She ______ him back.",
+     "opts": [
+      "has not sent",
+      "have not sent",
+      "has not send",
+      "have not send"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "flloods",
+      "flods",
+      "floods",
+      "fluds"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "emissions",
+      "emmissions",
+      "emisions",
+      "emitions"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "ganeration",
+      "generation",
+      "genaration",
+      "generashion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "poarch",
+      "porche",
+      "paorch",
+      "porch"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The word “misery” means:",
+     "opts": [
+      "great suffering",
+      "happiness",
+      "wealth",
+      "peace"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Promoting the use of renewable energy sources can help reduce damage.",
+     "opts": [
+      "limited",
+      "exhaustible",
+      "finite",
+      "replenishable"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "He not only protected orphans legally but also elevated their status within the community.",
+     "opts": [
+      "lowered",
+      "raised to a higher level",
+      "ignored",
+      "destroyed"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "This has resulted in hybrid dialects like “Taglish” and “Singlish”.",
+     "opts": [
+      "pure",
+      "very old",
+      "made by combining two different elements",
+      "forgotten"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Two roads diverged in a yellow wood.",
+     "opts": [
+      "joined together",
+      "came to an end",
+      "disappeared",
+      "split or branched off"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Whether it is turning off extra lights, picking up litter, or planting a ______, each step brings us closer to our goal.",
+     "opts": [
+      "saplinged",
+      "saplings",
+      "sapling",
+      "saplinging"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Though as for that the passing there had worn them really about the same. Here “passing” is a/an ______.",
+     "opts": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Then he flew gently round the bed. The underlined word is:",
+     "opts": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "With skies so wide and rivers blue. Here “blue” is a/an ______.",
+     "opts": [
+      "adjective",
+      "noun",
+      "verb",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Trees absorb carbon dioxide and release oxygen. The underlined word is:",
+     "opts": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How did Hazrat Muhammad (ﷺ) promote the emancipation of slaves?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is code-switching, and how does it reflect the influence of digital globalization on the English language? (While-Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Do you agree with the author’s claim that English is becoming more flexible and creative due to digital globalization?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you think makes someone truly “happy”? Is it wealth, beauty, kindness or something else? Why? (Pre-Reading)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is the statue of the Happy Prince crying, even though he was known as “Happy Prince” during his life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the common causes of drug abuse in Pakistan?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can communities come together to protect the environment, and what are some activities they can organize?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. The fight against drug abuse cannot be won by the government alone. Families, teachers, and communities all have an important role to play. Parents should talk openly with their children about the dangers of drugs. They should create a safe and loving environment at home where children feel heard and supported. Teachers should keep an eye on signs of drug use in students and guide them with care and kindness. Religious leaders, social workers, and the youth groups should also play their role in spreading awareness and support those who are recovering from addiction.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Q.4 Summary of the poem OR paraphrase of a stanza with reference to the context. Write the summary of the poem “The Road Not Taken” by Robert Frost. OR Paraphrase the following lines into simple English with reference to the context: And both that morning equally lay In leaves no step had trodden black. Oh, I kept the first for another day! Yet knowing how way leads on to way, I doubted if I should ever come back.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "q": "He said, “I am unwell.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “I am watering the plants in the garden.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "My brother said to me, “You have missed the point completely.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “Are you not ashamed of yourself?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The stranger said, “Which is the way to the Shalimar Garden?”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The teacher said to the pupil, “Read the paragraph and explain it in simple English.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "He said, “May Allah help me do my duty.”",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "The mother said to her son, “May you return successful!”",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.6 Write an essay of 150–200 words on any ONE of the following topics. 1. A Railway Journey 2. An Accident 3. A Rain Storm",
+     "marks": 15
+    },
+    {
+     "type": "short",
+     "q": "Necessity; Necessary",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Populous; Popular",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Quite; Quiet",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Story; Storey",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Sole; Soul",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Urbane; Urban",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Waste; Waist",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Weak; Week",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "q": "Q.8 Translate the following passage into English. [Urdu passage in PDF — text layer garbled, not extracted]",
+     "marks": 8
+    }
+   ]
+  }
+ ]
+}

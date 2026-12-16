@@ -1,0 +1,4111 @@
+{
+ "subject": "Chemistry",
+ "class": "10th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter 14",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The inter-particle attractions are the strongest in:",
+     "marks": 1,
+     "opts": [
+      "Solids",
+      "Liquids",
+      "Plasma",
+      "Gas"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The process of conversion of a gas into its liquid state upon cooling is known as:",
+     "marks": 1,
+     "opts": [
+      "Evaporation",
+      "Melting",
+      "Condensation",
+      "Boiling"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The freezing point of a substance occurs at the same temperature as its:",
+     "marks": 1,
+     "opts": [
+      "Boiling point",
+      "Melting point",
+      "Liquefaction point",
+      "Condensation point"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Where in a liquid does evaporation occur?",
+     "marks": 1,
+     "opts": [
+      "At the bottom of the container",
+      "In the middle of the liquid",
+      "Only at the surface of the liquid",
+      "Throughout the entire liquid"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Naphthalene balls disappear over time due to the process of:",
+     "marks": 1,
+     "opts": [
+      "Melting",
+      "Deposition",
+      "Sublimation",
+      "Freezing"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which change converts a solid directly into a gas?",
+     "marks": 1,
+     "opts": [
+      "Sublimation",
+      "Melting",
+      "Condensation",
+      "Freezing"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "At the same temperature and pressure, equal volumes of different gases contain the same number of:",
+     "marks": 1,
+     "opts": [
+      "Protons",
+      "Molecules",
+      "Electrons",
+      "Collisions"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "At constant temperature, doubling the pressure on a fixed mass of gas changes its volume to:",
+     "marks": 1,
+     "opts": [
+      "One quarter",
+      "Half",
+      "Double",
+      "Four times"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between evaporation and boiling.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Does ice sublime?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the movement of particles in a solid differ from their movement in a gas?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define condensation and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State Boyle’s law and write its mathematical expression.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the mathematical expression for Boyle’s Law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A fixed mass of gas occupies 4.0 dm^3 at 100 kPa. Find its volume at 200 kPa if the temperature is constant.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference in the rates of diffusion of two gases based on kinetic theory.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "State Boyle’s Law and explain the pressure-volume relationship of gases using Kinetic Theory.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Chapter 15",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the standard pressure at RTP in atmospheres?",
+     "marks": 1,
+     "opts": [
+      "1 atm",
+      "2 atm",
+      "760 atm",
+      "298 atm"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
+     "marks": 1,
+     "opts": [
+      "224 dm^3",
+      "160 dm^3",
+      "360 dm^3",
+      "265 dm^3"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molar mass of water, H2O? Use H = 1 and O = 16.",
+     "marks": 1,
+     "opts": [
+      "18 g mol^-1",
+      "16 g mol^-1",
+      "17 g mol^-1",
+      "20 g mol^-1"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The concept of percentage composition relies fundamentally on comparing which physical property of the constituents?",
+     "marks": 1,
+     "opts": [
+      "Density",
+      "Melting point",
+      "Mass",
+      "Volume"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Where is the simple whole number ratio written to get the final empirical formula?",
+     "marks": 1,
+     "opts": [
+      "As a superscript) Superscript (",
+      "As a prefix) Prefix (",
+      "As a subscript) Subscript (",
+      "In brackets"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the empirical formula of water (H2O)?",
+     "marks": 1,
+     "opts": [
+      "HO",
+      "H2O",
+      "H2O2",
+      "H3O"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the empirical formula of C2H4?",
+     "marks": 1,
+     "opts": [
+      "C2H4",
+      "CH2",
+      "CH4",
+      "C2H2"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which expression gives the amount of a substance in moles?",
+     "marks": 1,
+     "opts": [
+      "Mass × molar mass",
+      "Molar mass ÷ mass",
+      "Mass + molar mass",
+      "Mass ÷ molar mass"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is the mass of 0.50 mol of CO2? Use C = 12 and O = 16.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the volume of 0.5 mol of hydrogen at RTP. (Example 15.2)) 15.2 0.5",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "500 cm^3 of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm^3. (Example 15.5)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define molar concentration and state its unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the term \"percentage composition by mass\".",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the first two steps in calculating an empirical formula?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between an empirical formula and a molecular formula.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "A solution contains 0.20 mol of solute in 500 cm^3 of solution. Convert the volume to dm^3 and calculate its molar concentration.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A sample contains 11 g of CO2. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm^3 mol^-1.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter 16",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "In a galvanic cell, electrons travel through the external circuit from the:",
+     "marks": 1,
+     "opts": [
+      "Cathode to anode",
+      "Salt bridge to anode",
+      "Salt bridge to cathode",
+      "Anode to cathode"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of a galvanic cell lets ions move between the two half-cells?",
+     "marks": 1,
+     "opts": [
+      "Salt bridge",
+      "Connecting wire",
+      "Voltmeter",
+      "Anode"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement describes a galvanic cell?",
+     "marks": 1,
+     "opts": [
+      "It produces current without a reaction",
+      "A chemical reaction produces an electric current",
+      "It stores only heat",
+      "It requires light to operate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a galvanic cell, which particles carry charge through the external wire?",
+     "marks": 1,
+     "opts": [
+      "Neutrons",
+      "Electrons",
+      "Positive ions",
+      "Negative ions"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a galvanic cell, oxidation takes place at the:",
+     "marks": 1,
+     "opts": [
+      "Anode",
+      "Cathode",
+      "Salt bridge",
+      "External wire"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A hydrogen fuel cell converts chemical energy primarily into:",
+     "marks": 1,
+     "opts": [
+      "Mechanical energy",
+      "Electrical energy",
+      "Sound energy",
+      "Light energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "An electrolytic cell requires which input to drive its chemical reaction?",
+     "marks": 1,
+     "opts": [
+      "Light energy",
+      "Gravitational energy",
+      "Electrical energy",
+      "Sound energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "During electroplating, the object to be coated is connected as the:",
+     "marks": 1,
+     "opts": [
+      "Salt bridge",
+      "Voltmeter",
+      "Cathode",
+      "Anode"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "State the function of a salt bridge in a galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are hydrogen fuel cells regarded as environmentally friendly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do fuel cells produce electricity?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the oxidation number of sulphur in SO4^2-.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the formula for aluminium sulphate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the reactants and the overall product of a hydrogen fuel cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the reactions which occur in a Zn-Mg galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the working of a fuel cell.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe how a hydrogen fuel cell generates an electric current and state its overall reaction.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter 17",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "When reactant particles come close during a collision, their kinetic energy is converted into:",
+     "marks": 1,
+     "opts": [
+      "Thermal energy",
+      "Potential energy",
+      "Electrical energy",
+      "Light energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "According to collision theory, a reaction only takes place when participating particles:",
+     "marks": 1,
+     "opts": [
+      "Repel each other",
+      "Change state",
+      "Collide with one another",
+      "Vibrate in place"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A successful collision requires suitable orientation and sufficient:",
+     "marks": 1,
+     "opts": [
+      "Energy",
+      "Volume",
+      "Mass",
+      "Pressure"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the term for the minimum energy needed for reactant particles to react?",
+     "marks": 1,
+     "opts": [
+      "Kinetic energy",
+      "Nuclear energy",
+      "Activation energy",
+      "Electrical energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Activation energy is the:",
+     "marks": 1,
+     "opts": [
+      "Energy stored in a container",
+      "Minimum energy needed for a reaction",
+      "Total energy in the products",
+      "Maximum energy in a collision"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which collision is most likely to produce a chemical reaction?",
+     "marks": 1,
+     "opts": [
+      "One with too little energy",
+      "One in which particles miss each other",
+      "One with unsuitable orientation",
+      "One with enough energy and suitable orientation"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a reaction, the amount of reactant usually does what as the reaction proceeds?",
+     "marks": 1,
+     "opts": [
+      "Remains constant",
+      "Becomes infinite",
+      "Decreases",
+      "Increases"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which quantity states the amount of product formed per unit time?",
+     "marks": 1,
+     "opts": [
+      "Rate of formation",
+      "Activation energy",
+      "Molar mass",
+      "Total volume"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a successful collision?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the rate of a chemical reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What two conditions must be met for a collision between reactant particles to be successful?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is activation energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does a collision with energy below the activation energy fail to form a product?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A reaction forms 18 cm^3 of product gas in 6 s. State the average rate of formation with its unit.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Discuss the \"Collision Theory of Reaction Rate\" in detail.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Use collision theory to explain why some collisions between reactant particles form products while others do not.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter 18",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The shape of the crystal of NaCl is:",
+     "marks": 1,
+     "opts": [
+      "Cubic",
+      "Hexagonal",
+      "Rhombic",
+      "Trigonal"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A salt is a chemical combination of:",
+     "marks": 1,
+     "opts": [
+      "Positive and negative ions",
+      "Neutral atoms",
+      "Two positive ions",
+      "Two negative ions"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What was common salt used as in the past?",
+     "marks": 1,
+     "opts": [
+      "Building material",
+      "Currency",
+      "Fuel",
+      "Medicine"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The melting points of ionic compounds depend upon which two primary factors?",
+     "marks": 1,
+     "opts": [
+      "Mass and volume",
+      "The charges present on the ions and their sizes",
+      "Color and density",
+      "Temperature and pressure"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The ions in a sodium chloride crystal are held together by:",
+     "marks": 1,
+     "opts": [
+      "Nuclear repulsion",
+      "Electrostatic attraction",
+      "Gravitational attraction",
+      "Magnetic repulsion"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the solubility of most sulfates?",
+     "marks": 1,
+     "opts": [
+      "Insoluble",
+      "Most soluble",
+      "Partially soluble",
+      "None are soluble"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "You are given an unknown salt. It dissolves completely in water. Which of the following could it NOT be?",
+     "marks": 1,
+     "opts": [
+      "Potassium nitrate",
+      "Ammonium chloride",
+      "Lead (II) chloride",
+      "Sodium sulfate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "When a dilute acid reacts with a reactive metal such as zinc, what gas is released?",
+     "marks": 1,
+     "opts": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen",
+      "Nitrogen"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What two products form when an acid reacts with a soluble base?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a salt and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the reaction of hydrochloric acid with sodium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the salt formed when potassium hydroxide reacts with hydrochloric acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the formula of the salt formed when nitric acid reacts with potassium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of an evaporating dish?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the two common uses of salts?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain how a sodium chloride crystal forms.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the arrangement of sodium and chloride ions in a sodium chloride crystal and identify the force that holds them together.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter 19",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following oxides is neutral in character?",
+     "marks": 1,
+     "opts": [
+      "Al2O3",
+      "SO2",
+      "CO2",
+      "NO"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The industrial production of ammonia is carried out by which process?",
+     "marks": 1,
+     "opts": [
+      "Contact process",
+      "Haber process",
+      "Solvay process",
+      "Ostwald process"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which raw material is heated to produce hydrogen for the Haber process?",
+     "marks": 1,
+     "opts": [
+      "Ethane",
+      "Methane",
+      "Coal",
+      "Ammonia"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which oxide can react with both acids and bases?",
+     "marks": 1,
+     "opts": [
+      "Al2O3",
+      "Na2O",
+      "CO2",
+      "SO2"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following elements gives an acidic oxide?",
+     "marks": 1,
+     "opts": [
+      "Sodium",
+      "Calcium",
+      "Sulfur",
+      "Zinc"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which pH is typical of the solution formed when an acidic oxide reacts with water?",
+     "marks": 1,
+     "opts": [
+      "Always 14",
+      "Less than 7",
+      "Exactly 7",
+      "Greater than 7"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas reacts with hydrogen to form ammonia in the Haber process?",
+     "marks": 1,
+     "opts": [
+      "Chlorine",
+      "Sulphur dioxide",
+      "Nitrogen",
+      "Oxygen"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which oxide reacts with water to form sodium hydroxide?",
+     "marks": 1,
+     "opts": [
+      "SO2",
+      "MgO",
+      "Na2O",
+      "CO2"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the formation of ammonia from nitrogen and hydrogen.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is ammonia separated from the unreacted gases in the Haber process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between an acidic oxide and a basic oxide. Give an example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced chemical equation for the formation of sodium oxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What type of ions do metals usually form, and how?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two gases fed into the Haber process and write their mole ratio.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of an amphoteric oxide and a neutral oxide.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the manufacture of ammonia by the Haber process. Include the reactants, reaction conditions and method of separating ammonia.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare and contrast the four types of oxides.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter 20",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the color of anhydrous copper(II) sulphate?",
+     "marks": 1,
+     "opts": [
+      "White",
+      "Blue",
+      "Black",
+      "Yellow"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the pH of distilled water?",
+     "marks": 1,
+     "opts": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Arsenic and cadmium are specifically known to increase the risk of:",
+     "marks": 1,
+     "opts": [
+      "Certain cancers",
+      "Viral infections",
+      "Bacterial dysentery",
+      "Bone fractures"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which observation shows that some air is dissolved in cold water?",
+     "marks": 1,
+     "opts": [
+      "The water changes colour",
+      "The container becomes heavier",
+      "Small gas bubbles form on warming",
+      "Ice forms on warming"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas do aquatic animals use for respiration?",
+     "marks": 1,
+     "opts": [
+      "Dissolved nitrogen",
+      "Dissolved carbon dioxide",
+      "Dissolved hydrogen",
+      "Dissolved oxygen"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "When water freezes, what generally happens to its density?",
+     "marks": 1,
+     "opts": [
+      "It decreases",
+      "It increases",
+      "It stays the same",
+      "It becomes zero"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Oxygen from the air enters natural water mainly by:",
+     "marks": 1,
+     "opts": [
+      "Diffusion",
+      "Freezing",
+      "Sublimation",
+      "Boiling"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What supplies dissolved oxygen to water during photosynthesis?",
+     "marks": 1,
+     "opts": [
+      "Water vapour",
+      "Aquatic plants",
+      "Dissolved salts",
+      "Suspended sand"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "How is water distilled in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which pollutants are harmful for aquatic life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do impurities affect the melting point of water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the human sources of nitrates and phosphates in water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two sources of dissolved oxygen in natural water.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain why dissolved oxygen is important to aquatic animals.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to the solubility of oxygen in water as the water becomes warmer?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare ice and liquid water by their particle arrangement and density. Explain why ice floats.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how oxygen enters natural water and how a decrease in dissolved oxygen can affect aquatic animals.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter 21",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Organic compounds are broadly classified into how many main classes based on their structure?",
+     "marks": 1,
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The simplest aromatic compounds are those which contain at least one:",
+     "marks": 1,
+     "opts": [
+      "Cyclobutane ring",
+      "Heterocyclic ring",
+      "Benzene ring",
+      "Cyclohexane ring"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which compound corresponds to the condensed structural formula CH2 = CH2?",
+     "marks": 1,
+     "opts": [
+      "Ethane",
+      "Ethene",
+      "Ethyne",
+      "Propane"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the exact difference in relative molecular mass between successive members of a homologous series?",
+     "marks": 1,
+     "opts": [
+      "12 units",
+      "14 units",
+      "16 units",
+      "18 units"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula gives only the actual number of each type of atom in a molecule?",
+     "marks": 1,
+     "opts": [
+      "Structural formula",
+      "General formula",
+      "Molecular formula",
+      "Empirical formula"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the simplest member of saturated hydrocarbons?",
+     "marks": 1,
+     "opts": [
+      "Ethane",
+      "Propane",
+      "Methane",
+      "Butane"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Hydrocarbons containing at least one carbon to carbon double bond are called:",
+     "marks": 1,
+     "opts": [
+      "Alkanes",
+      "Alkenes",
+      "Alkynes",
+      "Alcohols"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which property allows carbon atoms to form chains with one another?",
+     "marks": 1,
+     "opts": [
+      "Ionisation",
+      "Condensation",
+      "Diffusion",
+      "Catenation"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula and condensed structural formula of propane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define open chain (or acyclic) compounds.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the condensed structural formula for Propane?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by catenation in carbon compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an open-chain compound? Give an example containing three carbon atoms.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are common or trivial names?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate structurally between a general Alkane and a general Alkyl group.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain structural formula giving examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Comprehensively differentiate between Alkanes and Alkenes.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter 22",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of ethene?",
+     "marks": 1,
+     "opts": [
+      "CH4",
+      "C2H4",
+      "C2H2",
+      "C2H6"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Dehydrohalogenation involves the removal of a molecule of:",
+     "marks": 1,
+     "opts": [
+      "Water",
+      "Hydrogen gas",
+      "Hydrogen halide (HX)) HX (",
+      "Oxygen"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What product is obtained when hydrogen is added to an alkene?",
+     "marks": 1,
+     "opts": [
+      "Alcohol",
+      "Alkyl halide",
+      "Alkane",
+      "Ester"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is commonly used for welding and cutting purposes?",
+     "marks": 1,
+     "opts": [
+      "Oxygen gas",
+      "Carbon dioxide",
+      "Acetylene gas",
+      "Nitrogen gas"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many hydrogen atoms are present in one molecule of ethyne?",
+     "marks": 1,
+     "opts": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which set lists an alkane, an alkene and an alkyne, in that order?",
+     "marks": 1,
+     "opts": [
+      "C2H6, C2H2, C2H4",
+      "C2H6, C2H4, C2H2",
+      "C2H4, C2H6, C2H2",
+      "C2H2, C2H4, C2H6"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many carbon atoms are in one molecule of propene?",
+     "marks": 1,
+     "opts": [
+      "4",
+      "5",
+      "3",
+      "2"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which bond is present between the carbon atoms in ethyne?",
+     "marks": 1,
+     "opts": [
+      "Triple bond",
+      "Double bond",
+      "Single bond",
+      "Ionic bond"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO4?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are alkenes referred to as \"unsaturated\" compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define hydrohalogenation of alkenes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What chemical is used to react with moisture to produce acetylene gas for fruit ripening?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced chemical equation for the combustion of acetylene gas in an acetylene torch.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a saturated hydrocarbon and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formulae of ethane and ethyne.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe two methods of preparation for ethene.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "State the uses of acetylene.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter 23",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which alcohol is formed by the fermentation of glucose?",
+     "marks": 1,
+     "opts": [
+      "Ethanol",
+      "Methanol",
+      "Propanol",
+      "Butanol"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which microorganism contains the enzymes necessary for the fermentation of glucose?",
+     "marks": 1,
+     "opts": [
+      "Bacteria",
+      "Virus",
+      "Yeast",
+      "Algae"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a renewable starting material used in fermentation?",
+     "marks": 1,
+     "opts": [
+      "Crude oil",
+      "Natural gas",
+      "Coal",
+      "Cane-sugar"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Alcohols are generally considered to be:",
+     "marks": 1,
+     "opts": [
+      "Flammable",
+      "Non-flammable",
+      "Incombustible",
+      "Inert"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many oxygen atoms are in one molecule of ethanol?",
+     "marks": 1,
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is released when glucose is fermented to ethanol?",
+     "marks": 1,
+     "opts": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which compound has the condensed structural formula CH3CH2OH?",
+     "marks": 1,
+     "opts": [
+      "Ethene",
+      "Ethanol",
+      "Methanol",
+      "Ethanoic acid"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of ethanol?",
+     "marks": 1,
+     "opts": [
+      "C3H8O",
+      "C2H4O2",
+      "C2H6O",
+      "CH4O"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Write the conditions involved in the hydration of ethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the process of fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula of ethanol and name the gas released in its preparation by fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the general physical property of alcohols that relates to their ability to catch fire easily.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the reactants in the preparation of ethanol by hydration of ethene?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the chemical equation for the conversion of ethene and water into ethanol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is formed when glucose undergoes alcoholic fermentation? Name both products.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanol by fermentation.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanol by fermentation. State the starting material, the role of yeast and the products.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter 24",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The total number of carbon atoms in propanoic acid is:",
+     "marks": 1,
+     "opts": [
+      "2",
+      "4",
+      "5",
+      "3"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Organic acids are generally considered to be:",
+     "marks": 1,
+     "opts": [
+      "Weak acids",
+      "Strong acids",
+      "Neutral",
+      "Strong bases"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula represents ethanoic acid?",
+     "marks": 1,
+     "opts": [
+      "CH3COOH",
+      "C2H5OH",
+      "CH4",
+      "C2H4"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What salt is formed when ethanoic acid reacts with sodium hydroxide?",
+     "marks": 1,
+     "opts": [
+      "Magnesium ethanoate",
+      "Calcium ethanoate",
+      "Sodium ethanoate",
+      "Sodium carbonate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula represents methanoic acid?",
+     "marks": 1,
+     "opts": [
+      "CH3CHO",
+      "HCOOH",
+      "CH3COOH",
+      "CH3OH"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula represents calcium ethanoate?",
+     "marks": 1,
+     "opts": [
+      "CH3COOK",
+      "CaCO3",
+      "Ca(CH3COO)2",
+      "CH3COONa"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the common name of ethanoic acid?",
+     "marks": 1,
+     "opts": [
+      "Citric acid",
+      "Acetic acid",
+      "Formic acid",
+      "Lactic acid"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the simplest carboxylic acid?",
+     "marks": 1,
+     "opts": [
+      "Propanoic acid",
+      "Butanoic acid",
+      "Methanoic acid",
+      "Ethanoic acid"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula of ethanoic acid and state how many oxygen atoms are present in one molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the condensed structural formulae of methanoic acid and ethanoic acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the overall chemical equation for the oxidative fermentation of ethanol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the chemical formula for calcium ethanoate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give the systematic names of formic acid and acetic acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write a balanced equation for the reaction of ethanoic acid with sodium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the salt and gas formed when ethanoic acid reacts with sodium carbonate.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe two chemical reactions of ethanoic acid, one with sodium hydroxide and one with sodium carbonate. Write balanced equations.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanoic acid by oxidation of ethanol. Write the equation and name the product.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapter 25",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the recommended daily consumption of proteins for an adult?",
+     "marks": 1,
+     "opts": [
+      "60 grams",
+      "78 grams",
+      "225 grams",
+      "325 grams"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which carbohydrate is a disaccharide?",
+     "marks": 1,
+     "opts": [
+      "Cellulose",
+      "Sucrose",
+      "Glucose",
+      "Starch"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which specific protein hormone controls the level of sugar in the bloodstream?",
+     "marks": 1,
+     "opts": [
+      "Insulin",
+      "Hemoglobin",
+      "Albumin",
+      "Glycine"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the name of the alcohol that reacts with fatty acids to produce fats?",
+     "marks": 1,
+     "opts": [
+      "Ethanol",
+      "Methanol",
+      "Glycerol",
+      "Propanol"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the natural source of Oleic acid?",
+     "marks": 1,
+     "opts": [
+      "Palm oil",
+      "Coconut oil",
+      "Olive oil",
+      "Animal fats"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a monosaccharide?",
+     "marks": 1,
+     "opts": [
+      "Starch",
+      "Cellulose",
+      "Glucose",
+      "Sucrose"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is considered a nucleic acid?",
+     "marks": 1,
+     "opts": [
+      "Protein",
+      "Carbohydrate",
+      "RNA",
+      "Lipid"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What type of linkage joins amino acids in a protein?",
+     "marks": 1,
+     "opts": [
+      "Ionic bond",
+      "Hydrogen bond",
+      "Peptide linkage",
+      "Ester linkage"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Name two monosaccharides.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary function of carbohydrates in the human body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two sources of cellulose.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What function does hemoglobin perform in the human body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary role of lipids in the animal body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do the abbreviations DNA and RNA stand for?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the building blocks of proteins and state one function of proteins.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Draw the open-chain structures of glucose and fructose.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare and contrast the four simple fatty acids.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Chapter 26",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a synthetic polymer?",
+     "marks": 1,
+     "opts": [
+      "Starch",
+      "Cellulose",
+      "Animal fat",
+      "Polyester"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following polymers is obtained by condensation polymerization?",
+     "marks": 1,
+     "opts": [
+      "Polyvinyl chloride",
+      "Polystyrene",
+      "Polyamide",
+      "Polyethene"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A large number of ethene molecules add together to give one very big molecule called:",
+     "marks": 1,
+     "opts": [
+      "Polyester",
+      "Polyethene",
+      "Polyamide",
+      "Bakelite"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a natural polymer?",
+     "marks": 1,
+     "opts": [
+      "Ethene",
+      "Glucose",
+      "Water",
+      "Cellulose"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which monomer is polymerized to give polyethylene?",
+     "marks": 1,
+     "opts": [
+      "Propylene",
+      "Ethylene",
+      "Styrene",
+      "Vinyl"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which change occurs when ethene molecules join by addition polymerisation?",
+     "marks": 1,
+     "opts": [
+      "Carbon atoms are removed",
+      "The monomers split into ions",
+      "Carbon-carbon double bonds open",
+      "Water is released"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A small molecule that joins with others to form a polymer is called a:",
+     "marks": 1,
+     "opts": [
+      "Monomer",
+      "Solvent",
+      "Salt",
+      "Catalyst"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which monomer forms polyethene?",
+     "marks": 1,
+     "opts": [
+      "Propane",
+      "Ethene",
+      "Ethane",
+      "Methane"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define a monomer and a polymer.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you understand by the term repeating unit?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an addition polymer? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between addition and condensation polymerization based on how the molecular mass of the final product is calculated.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the formula of the repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the monomer of polyethene and write its molecular formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the difference between a monomer and a repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain addition polymerisation using the conversion of ethene to polyethene. Show the repeating unit.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Construct a comprehensive comparison between Addition Polymerization and Condensation Polymerization based on five specific points.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "Chapters 14, 15",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Naphthalene balls disappear over time due to the process of:",
+     "marks": 1,
+     "opts": [
+      "Sublimation",
+      "Freezing",
+      "Melting",
+      "Deposition"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which expression gives the amount of a substance in moles?",
+     "marks": 1,
+     "opts": [
+      "Mass ÷ molar mass",
+      "Mass × molar mass",
+      "Molar mass ÷ mass",
+      "Mass + molar mass"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which change converts a solid directly into a gas?",
+     "marks": 1,
+     "opts": [
+      "Sublimation",
+      "Melting",
+      "Condensation",
+      "Freezing"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the empirical formula of C2H4?",
+     "marks": 1,
+     "opts": [
+      "C2H4",
+      "CH2",
+      "CH4",
+      "C2H2"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The inter-particle attractions are the strongest in:",
+     "marks": 1,
+     "opts": [
+      "Plasma",
+      "Gas",
+      "Solids",
+      "Liquids"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
+     "marks": 1,
+     "opts": [
+      "160 dm^3",
+      "360 dm^3",
+      "265 dm^3",
+      "224 dm^3"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The freezing point of a substance occurs at the same temperature as its:",
+     "marks": 1,
+     "opts": [
+      "Boiling point",
+      "Melting point",
+      "Liquefaction point",
+      "Condensation point"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Where is the simple whole number ratio written to get the final empirical formula?",
+     "marks": 1,
+     "opts": [
+      "In brackets",
+      "As a superscript) Superscript (",
+      "As a prefix) Prefix (",
+      "As a subscript) Subscript ("
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define condensation and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between an empirical formula and a molecular formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A fixed mass of gas occupies 4.0 dm^3 at 100 kPa. Find its volume at 200 kPa if the temperature is constant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Calculate the volume of 0.5 mol of hydrogen at RTP. (Example 15.2)) 15.2 0.5",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between evaporation and boiling.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the term \"percentage composition by mass\".",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the mathematical expression for Boyle’s Law.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "State Boyle’s Law and explain the pressure-volume relationship of gases using Kinetic Theory.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A sample contains 11 g of CO2. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm^3 mol^-1.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "Chapters 16, 17",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "In a galvanic cell, which particles carry charge through the external wire?",
+     "marks": 1,
+     "opts": [
+      "Neutrons",
+      "Electrons",
+      "Positive ions",
+      "Negative ions"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A successful collision requires suitable orientation and sufficient:",
+     "marks": 1,
+     "opts": [
+      "Energy",
+      "Volume",
+      "Mass",
+      "Pressure"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A hydrogen fuel cell converts chemical energy primarily into:",
+     "marks": 1,
+     "opts": [
+      "Mechanical energy",
+      "Electrical energy",
+      "Sound energy",
+      "Light energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a reaction, the amount of reactant usually does what as the reaction proceeds?",
+     "marks": 1,
+     "opts": [
+      "Remains constant",
+      "Becomes infinite",
+      "Decreases",
+      "Increases"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a galvanic cell, electrons travel through the external circuit from the:",
+     "marks": 1,
+     "opts": [
+      "Cathode to anode",
+      "Salt bridge to anode",
+      "Salt bridge to cathode",
+      "Anode to cathode"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "According to collision theory, a reaction only takes place when participating particles:",
+     "marks": 1,
+     "opts": [
+      "Repel each other",
+      "Change state",
+      "Collide with one another",
+      "Vibrate in place"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement describes a galvanic cell?",
+     "marks": 1,
+     "opts": [
+      "It produces current without a reaction",
+      "A chemical reaction produces an electric current",
+      "It stores only heat",
+      "It requires light to operate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which collision is most likely to produce a chemical reaction?",
+     "marks": 1,
+     "opts": [
+      "One in which particles miss each other",
+      "One with unsuitable orientation",
+      "One with enough energy and suitable orientation",
+      "One with too little energy"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Name the reactants and the overall product of a hydrogen fuel cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is activation energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do fuel cells produce electricity?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the formula for aluminium sulphate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a successful collision?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the function of a salt bridge in a galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the working of a fuel cell.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Use collision theory to explain why some collisions between reactant particles form products while others do not.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Chapters 18, 19",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "You are given an unknown salt. It dissolves completely in water. Which of the following could it NOT be?",
+     "marks": 1,
+     "opts": [
+      "Potassium nitrate",
+      "Ammonium chloride",
+      "Lead (II) chloride",
+      "Sodium sulfate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which oxide reacts with water to form sodium hydroxide?",
+     "marks": 1,
+     "opts": [
+      "CO2",
+      "SO2",
+      "MgO",
+      "Na2O"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The ions in a sodium chloride crystal are held together by:",
+     "marks": 1,
+     "opts": [
+      "Magnetic repulsion",
+      "Nuclear repulsion",
+      "Electrostatic attraction",
+      "Gravitational attraction"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a basic oxide?",
+     "marks": 1,
+     "opts": [
+      "Carbon dioxide",
+      "Sulphur dioxide",
+      "Sulphur trioxide",
+      "Sodium oxide"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The shape of the crystal of NaCl is:",
+     "marks": 1,
+     "opts": [
+      "Cubic",
+      "Hexagonal",
+      "Rhombic",
+      "Trigonal"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The industrial production of ammonia is carried out by which process?",
+     "marks": 1,
+     "opts": [
+      "Ostwald process",
+      "Contact process",
+      "Haber process",
+      "Solvay process"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What was common salt used as in the past?",
+     "marks": 1,
+     "opts": [
+      "Fuel",
+      "Medicine",
+      "Building material",
+      "Currency"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which oxide can react with both acids and bases?",
+     "marks": 1,
+     "opts": [
+      "Al2O3",
+      "Na2O",
+      "CO2",
+      "SO2"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define a salt and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of an amphoteric oxide and a neutral oxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the salt formed when potassium hydroxide reacts with hydrochloric acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced chemical equation for the formation of sodium oxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of an acid reacting with a carbonate and name the gas formed.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the formation of ammonia from nitrogen and hydrogen.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of an evaporating dish?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the arrangement of sodium and chloride ions in a sodium chloride crystal and identify the force that holds them together.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare and contrast the four types of oxides.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 17",
+   "syllabus": "Chapters 20, 21",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What supplies dissolved oxygen to water during photosynthesis?",
+     "marks": 1,
+     "opts": [
+      "Water vapour",
+      "Aquatic plants",
+      "Dissolved salts",
+      "Suspended sand"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Hydrocarbons containing at least one carbon to carbon double bond are called:",
+     "marks": 1,
+     "opts": [
+      "Alkynes",
+      "Alcohols",
+      "Alkanes",
+      "Alkenes"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the pH of distilled water?",
+     "marks": 1,
+     "opts": [
+      "6",
+      "7",
+      "8",
+      "5"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many covalent bonds does a carbon atom normally form in organic compounds?",
+     "marks": 1,
+     "opts": [
+      "Four",
+      "Two",
+      "Three",
+      "Five"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which observation shows that some air is dissolved in cold water?",
+     "marks": 1,
+     "opts": [
+      "Ice forms on warming",
+      "The water changes colour",
+      "The container becomes heavier",
+      "Small gas bubbles form on warming"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Organic compounds are broadly classified into how many main classes based on their structure?",
+     "marks": 1,
+     "opts": [
+      "3",
+      "4",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "When water freezes, what generally happens to its density?",
+     "marks": 1,
+     "opts": [
+      "It increases",
+      "It stays the same",
+      "It becomes zero",
+      "It decreases"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which compound corresponds to the condensed structural formula CH2 = CH2?",
+     "marks": 1,
+     "opts": [
+      "Ethane",
+      "Ethene",
+      "Ethyne",
+      "Propane"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "How is water distilled in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the condensed structural formula for Propane?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do impurities affect the melting point of water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate structurally between a general Alkane and a general Alkyl group.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two sources of dissolved oxygen in natural water.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula and condensed structural formula of propane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to the solubility of oxygen in water as the water becomes warmer?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare ice and liquid water by their particle arrangement and density. Explain why ice floats.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how the tetravalency and catenation of carbon contribute to the variety of organic compounds.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 18",
+   "syllabus": "Chapters 22, 23",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Dehydrohalogenation involves the removal of a molecule of:",
+     "marks": 1,
+     "opts": [
+      "Hydrogen halide (HX)) HX (",
+      "Oxygen",
+      "Water",
+      "Hydrogen gas"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a renewable starting material used in fermentation?",
+     "marks": 1,
+     "opts": [
+      "Natural gas",
+      "Coal",
+      "Cane-sugar",
+      "Crude oil"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is commonly used for welding and cutting purposes?",
+     "marks": 1,
+     "opts": [
+      "Oxygen gas",
+      "Carbon dioxide",
+      "Acetylene gas",
+      "Nitrogen gas"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many oxygen atoms are in one molecule of ethanol?",
+     "marks": 1,
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which set lists an alkane, an alkene and an alkyne, in that order?",
+     "marks": 1,
+     "opts": [
+      "C2H6, C2H4, C2H2",
+      "C2H4, C2H6, C2H2",
+      "C2H2, C2H4, C2H6",
+      "C2H6, C2H2, C2H4"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of ethanol?",
+     "marks": 1,
+     "opts": [
+      "C2H4O2",
+      "C2H6O",
+      "CH4O",
+      "C3H8O"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which bond is present between the carbon atoms in ethyne?",
+     "marks": 1,
+     "opts": [
+      "Triple bond",
+      "Double bond",
+      "Single bond",
+      "Ionic bond"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is released when glucose is fermented to ethanol?",
+     "marks": 1,
+     "opts": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define hydrohalogenation of alkenes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the process of fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced chemical equation for the combustion of acetylene gas in an acetylene torch.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula of ethanol and name the gas released in its preparation by fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formulae of ethane and ethyne.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the chemical equation for the conversion of ethene and water into ethanol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are alkenes referred to as \"unsaturated\" compounds?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare ethane, ethene and ethyne by their molecular formulae and the bonds between their carbon atoms.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanol by fermentation.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 19",
+   "syllabus": "Chapters 24, 25, 26",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The total number of carbon atoms in propanoic acid is:",
+     "marks": 1,
+     "opts": [
+      "2",
+      "4",
+      "5",
+      "3"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the recommended daily consumption of proteins for an adult?",
+     "marks": 1,
+     "opts": [
+      "60 grams",
+      "78 grams",
+      "225 grams",
+      "325 grams"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A large number of ethene molecules add together to give one very big molecule called:",
+     "marks": 1,
+     "opts": [
+      "Bakelite",
+      "Polyester",
+      "Polyethene",
+      "Polyamide"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula represents methanoic acid?",
+     "marks": 1,
+     "opts": [
+      "CH3CHO",
+      "HCOOH",
+      "CH3COOH",
+      "CH3OH"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the name of the alcohol that reacts with fatty acids to produce fats?",
+     "marks": 1,
+     "opts": [
+      "Methanol",
+      "Glycerol",
+      "Propanol",
+      "Ethanol"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A small molecule that joins with others to form a polymer is called a:",
+     "marks": 1,
+     "opts": [
+      "Monomer",
+      "Solvent",
+      "Salt",
+      "Catalyst"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the common name of ethanoic acid?",
+     "marks": 1,
+     "opts": [
+      "Citric acid",
+      "Acetic acid",
+      "Formic acid",
+      "Lactic acid"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What type of linkage joins amino acids in a protein?",
+     "marks": 1,
+     "opts": [
+      "Ionic bond",
+      "Hydrogen bond",
+      "Peptide linkage",
+      "Ester linkage"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Write the overall chemical equation for the oxidative fermentation of ethanol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do the abbreviations DNA and RNA stand for?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a monomer and a polymer.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give the systematic names of formic acid and acetic acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary function of carbohydrates in the human body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the formula of the repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula of ethanoic acid and state how many oxygen atoms are present in one molecule.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe two chemical reactions of ethanoic acid, one with sodium hydroxide and one with sodium carbonate. Write balanced equations.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare and contrast the four simple fatty acids.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "First Half-Book Practice Paper",
+   "syllabus": "Chapters 14-19",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "At constant temperature, doubling the pressure on a fixed mass of gas changes its volume to:",
+     "marks": 1,
+     "opts": [
+      "One quarter",
+      "Half",
+      "Double",
+      "Four times"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the standard pressure at RTP in atmospheres?",
+     "marks": 1,
+     "opts": [
+      "760 atm",
+      "298 atm",
+      "1 atm",
+      "2 atm"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a galvanic cell, electrons travel through the external circuit from the:",
+     "marks": 1,
+     "opts": [
+      "Cathode to anode",
+      "Salt bridge to anode",
+      "Salt bridge to cathode",
+      "Anode to cathode"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "According to collision theory, a reaction only takes place when participating particles:",
+     "marks": 1,
+     "opts": [
+      "Repel each other",
+      "Change state",
+      "Collide with one another",
+      "Vibrate in place"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The melting points of ionic compounds depend upon which two primary factors?",
+     "marks": 1,
+     "opts": [
+      "Temperature and pressure",
+      "Mass and volume",
+      "The charges present on the ions and their sizes",
+      "Color and density"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following elements gives an acidic oxide?",
+     "marks": 1,
+     "opts": [
+      "Sulfur",
+      "Zinc",
+      "Sodium",
+      "Calcium"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "At the same temperature and pressure, equal volumes of different gases contain the same number of:",
+     "marks": 1,
+     "opts": [
+      "Molecules",
+      "Electrons",
+      "Collisions",
+      "Protons"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molar mass of water, H2O? Use H = 1 and O = 16.",
+     "marks": 1,
+     "opts": [
+      "18 g mol^-1",
+      "16 g mol^-1",
+      "17 g mol^-1",
+      "20 g mol^-1"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A hydrogen fuel cell converts chemical energy primarily into:",
+     "marks": 1,
+     "opts": [
+      "Mechanical energy",
+      "Electrical energy",
+      "Sound energy",
+      "Light energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In a reaction, the amount of reactant usually does what as the reaction proceeds?",
+     "marks": 1,
+     "opts": [
+      "Remains constant",
+      "Becomes infinite",
+      "Decreases",
+      "Increases"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The shape of the crystal of NaCl is:",
+     "marks": 1,
+     "opts": [
+      "Hexagonal",
+      "Rhombic",
+      "Trigonal",
+      "Cubic"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The industrial production of ammonia is carried out by which process?",
+     "marks": 1,
+     "opts": [
+      "Contact process",
+      "Haber process",
+      "Solvay process",
+      "Ostwald process"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "State Boyle’s law and write its mathematical expression.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the mass of 0.50 mol of CO2? Use C = 12 and O = 16.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do fuel cells produce electricity?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What two products form when an acid reacts with a soluble base?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What type of ions do metals usually form, and how?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define condensation and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between an empirical formula and a molecular formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the reactants and the overall product of a hydrogen fuel cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is activation energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the formula of the salt formed when nitric acid reacts with potassium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is ammonia separated from the unreacted gases in the Haber process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Does ice sublime?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the first two steps in calculating an empirical formula?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the function of a salt bridge in a galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What two conditions must be met for a collision between reactant particles to be successful?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the reaction of hydrochloric acid with sodium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two gases fed into the Haber process and write their mole ratio.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the movement of particles in a solid differ from their movement in a gas?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "500 cm^3 of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm^3. (Example 15.5)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the formula for aluminium sulphate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a successful collision?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the two common uses of salts?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between an acidic oxide and a basic oxide. Give an example of each.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between evaporation and boiling in terms of where they occur in a liquid and the temperature at which they occur.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "A solution contains 0.20 mol of solute in 500 cm^3 of solution. Convert the volume to dm^3 and calculate its molar concentration.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the working of a fuel cell.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Discuss the \"Collision Theory of Reaction Rate\" in detail.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the arrangement of sodium and chloride ions in a sodium chloride crystal and identify the force that holds them together.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe the manufacture of ammonia by the Haber process. Include the reactants, reaction conditions and method of separating ammonia.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Second Half-Book Practice Paper",
+   "syllabus": "Chapters 20-26",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the color of anhydrous copper(II) sulphate?",
+     "marks": 1,
+     "opts": [
+      "Black",
+      "Yellow",
+      "White",
+      "Blue"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The simplest aromatic compounds are those which contain at least one:",
+     "marks": 1,
+     "opts": [
+      "Heterocyclic ring",
+      "Benzene ring",
+      "Cyclohexane ring",
+      "Cyclobutane ring"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is commonly used for welding and cutting purposes?",
+     "marks": 1,
+     "opts": [
+      "Oxygen gas",
+      "Carbon dioxide",
+      "Acetylene gas",
+      "Nitrogen gas"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many oxygen atoms are in one molecule of ethanol?",
+     "marks": 1,
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula represents methanoic acid?",
+     "marks": 1,
+     "opts": [
+      "HCOOH",
+      "CH3COOH",
+      "CH3OH",
+      "CH3CHO"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is considered a nucleic acid?",
+     "marks": 1,
+     "opts": [
+      "Carbohydrate",
+      "RNA",
+      "Lipid",
+      "Protein"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "A small molecule that joins with others to form a polymer is called a:",
+     "marks": 1,
+     "opts": [
+      "Monomer",
+      "Solvent",
+      "Salt",
+      "Catalyst"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What supplies dissolved oxygen to water during photosynthesis?",
+     "marks": 1,
+     "opts": [
+      "Water vapour",
+      "Aquatic plants",
+      "Dissolved salts",
+      "Suspended sand"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many covalent bonds does a carbon atom normally form in organic compounds?",
+     "marks": 1,
+     "opts": [
+      "Three",
+      "Five",
+      "Four",
+      "Two"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What product is obtained when hydrogen is added to an alkene?",
+     "marks": 1,
+     "opts": [
+      "Alkyl halide",
+      "Alkane",
+      "Ester",
+      "Alcohol"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Alcohols are generally considered to be:",
+     "marks": 1,
+     "opts": [
+      "Flammable",
+      "Non-flammable",
+      "Incombustible",
+      "Inert"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What salt is formed when ethanoic acid reacts with sodium hydroxide?",
+     "marks": 1,
+     "opts": [
+      "Sodium carbonate",
+      "Magnesium ethanoate",
+      "Calcium ethanoate",
+      "Sodium ethanoate"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What happens to the solubility of oxygen in water as the water becomes warmer?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define open chain (or acyclic) compounds.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define hydrohalogenation of alkenes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the process of fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the chemical formula for calcium ethanoate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two monosaccharides.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the monomer of polyethene and write its molecular formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is water distilled in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an open-chain compound? Give an example containing three carbon atoms.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are alkenes referred to as \"unsaturated\" compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the conditions involved in the hydration of ethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the overall chemical equation for the oxidative fermentation of ethanol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do the abbreviations DNA and RNA stand for?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a monomer and a polymer.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain why dissolved oxygen is important to aquatic animals.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the condensed structural formula for Propane?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO4?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is formed when glucose undergoes alcoholic fermentation? Name both products.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula of ethanoic acid and state how many oxygen atoms are present in one molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary role of lipids in the animal body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between addition and condensation polymerization based on how the molecular mass of the final product is calculated.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two sources of dissolved oxygen in natural water.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula and condensed structural formula of propane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What chemical is used to react with moisture to produce acetylene gas for fruit ripening?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare ice and liquid water by their particle arrangement and density. Explain why ice floats.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain structural formula giving examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "State the uses of acetylene.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanol by fermentation. State the starting material, the role of yeast and the products.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe two chemical reactions of ethanoic acid, one with sodium hydroxide and one with sodium carbonate. Write balanced equations.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Classify carbohydrates into monosaccharides, disaccharides and polysaccharides, and give one example of each class.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Full-Book Practice Paper",
+   "syllabus": "Chapters 14-26",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The process of conversion of a gas into its liquid state upon cooling is known as:",
+     "marks": 1,
+     "opts": [
+      "Melting",
+      "Condensation",
+      "Boiling",
+      "Evaporation"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The concept of percentage composition relies fundamentally on comparing which physical property of the constituents?",
+     "marks": 1,
+     "opts": [
+      "Density",
+      "Melting point",
+      "Mass",
+      "Volume"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement describes a galvanic cell?",
+     "marks": 1,
+     "opts": [
+      "It produces current without a reaction",
+      "A chemical reaction produces an electric current",
+      "It stores only heat",
+      "It requires light to operate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which collision is most likely to produce a chemical reaction?",
+     "marks": 1,
+     "opts": [
+      "One in which particles miss each other",
+      "One with unsuitable orientation",
+      "One with enough energy and suitable orientation",
+      "One with too little energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "You are given an unknown salt. It dissolves completely in water. Which of the following could it NOT be?",
+     "marks": 1,
+     "opts": [
+      "Ammonium chloride",
+      "Lead (II) chloride",
+      "Sodium sulfate",
+      "Potassium nitrate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which oxide reacts with water to form sodium hydroxide?",
+     "marks": 1,
+     "opts": [
+      "CO2",
+      "SO2",
+      "MgO",
+      "Na2O"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What supplies dissolved oxygen to water during photosynthesis?",
+     "marks": 1,
+     "opts": [
+      "Water vapour",
+      "Aquatic plants",
+      "Dissolved salts",
+      "Suspended sand"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many covalent bonds does a carbon atom normally form in organic compounds?",
+     "marks": 1,
+     "opts": [
+      "Three",
+      "Five",
+      "Four",
+      "Two"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What product is obtained when hydrogen is added to an alkene?",
+     "marks": 1,
+     "opts": [
+      "Alkyl halide",
+      "Alkane",
+      "Ester",
+      "Alcohol"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Alcohols are generally considered to be:",
+     "marks": 1,
+     "opts": [
+      "Flammable",
+      "Non-flammable",
+      "Incombustible",
+      "Inert"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What salt is formed when ethanoic acid reacts with sodium hydroxide?",
+     "marks": 1,
+     "opts": [
+      "Sodium carbonate",
+      "Magnesium ethanoate",
+      "Calcium ethanoate",
+      "Sodium ethanoate"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a natural polymer?",
+     "marks": 1,
+     "opts": [
+      "Ethene",
+      "Glucose",
+      "Water",
+      "Cellulose"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "How does the movement of particles in a solid differ from their movement in a gas?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between evaporation and boiling.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the term \"percentage composition by mass\".",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the reactions which occur in a Zn-Mg galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the rate of a chemical reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What two conditions must be met for a collision between reactant particles to be successful?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the reaction of hydrochloric acid with sodium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the salt formed when potassium hydroxide reacts with hydrochloric acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of an amphoteric oxide and a neutral oxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is ammonia separated from the unreacted gases in the Haber process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do impurities affect the melting point of water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the human sources of nitrates and phosphates in water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by catenation in carbon compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula and condensed structural formula of propane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO4?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are alkenes referred to as \"unsaturated\" compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is formed when glucose undergoes alcoholic fermentation? Name both products.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the conditions involved in the hydration of ethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the overall chemical equation for the oxidative fermentation of ethanol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the chemical formula for calcium ethanoate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two monosaccharides.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the building blocks of proteins and state one function of proteins.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the difference between a monomer and a repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the formula of the repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "State Boyle’s Law and explain the pressure-volume relationship of gases using Kinetic Theory.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "A solution contains 0.20 mol of solute in 500 cm^3 of solution. Convert the volume to dm^3 and calculate its molar concentration.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare ice and liquid water by their particle arrangement and density. Explain why ice floats.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Compare ethane, ethene and ethyne by their molecular formulae and the bonds between their carbon atoms.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanol by fermentation. State the starting material, the role of yeast and the products.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Draw the open-chain structures of glucose and fructose.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "First-Term Practice Assessment",
+   "syllabus": "Chapters 14-19",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The freezing point of a substance occurs at the same temperature as its:",
+     "marks": 1,
+     "opts": [
+      "Boiling point",
+      "Melting point",
+      "Liquefaction point",
+      "Condensation point"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Where is the simple whole number ratio written to get the final empirical formula?",
+     "marks": 1,
+     "opts": [
+      "In brackets",
+      "As a superscript) Superscript (",
+      "As a prefix) Prefix (",
+      "As a subscript) Subscript ("
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "During electroplating, the object to be coated is connected as the:",
+     "marks": 1,
+     "opts": [
+      "Salt bridge",
+      "Voltmeter",
+      "Cathode",
+      "Anode"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which quantity states the amount of product formed per unit time?",
+     "marks": 1,
+     "opts": [
+      "Total volume",
+      "Rate of formation",
+      "Activation energy",
+      "Molar mass"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "When a dilute acid reacts with a reactive metal such as zinc, what gas is released?",
+     "marks": 1,
+     "opts": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen",
+      "Nitrogen"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas reacts with hydrogen to form ammonia in the Haber process?",
+     "marks": 1,
+     "opts": [
+      "Sulphur dioxide",
+      "Nitrogen",
+      "Oxygen",
+      "Chlorine"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The inter-particle attractions are the strongest in:",
+     "marks": 1,
+     "opts": [
+      "Plasma",
+      "Gas",
+      "Solids",
+      "Liquids"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
+     "marks": 1,
+     "opts": [
+      "160 dm^3",
+      "360 dm^3",
+      "265 dm^3",
+      "224 dm^3"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of a galvanic cell lets ions move between the two half-cells?",
+     "marks": 1,
+     "opts": [
+      "Salt bridge",
+      "Connecting wire",
+      "Voltmeter",
+      "Anode"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the term for the minimum energy needed for reactant particles to react?",
+     "marks": 1,
+     "opts": [
+      "Nuclear energy",
+      "Activation energy",
+      "Electrical energy",
+      "Kinetic energy"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The melting points of ionic compounds depend upon which two primary factors?",
+     "marks": 1,
+     "opts": [
+      "Color and density",
+      "Temperature and pressure",
+      "Mass and volume",
+      "The charges present on the ions and their sizes"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following elements gives an acidic oxide?",
+     "marks": 1,
+     "opts": [
+      "Calcium",
+      "Sulfur",
+      "Zinc",
+      "Sodium"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between evaporation and boiling.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the term \"percentage composition by mass\".",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the reactions which occur in a Zn-Mg galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the rate of a chemical reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a salt and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two gases fed into the Haber process and write their mole ratio.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the movement of particles in a solid differ from their movement in a gas?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "500 cm^3 of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm^3. (Example 15.5)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Find the oxidation number of sulphur in SO4^2-.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A reaction forms 18 cm^3 of product gas in 6 s. State the average rate of formation with its unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of an evaporating dish?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the formation of ammonia from nitrogen and hydrogen.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State Boyle’s law and write its mathematical expression.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the mass of 0.50 mol of CO2? Use C = 12 and O = 16.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do fuel cells produce electricity?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of an acid reacting with a carbonate and name the gas formed.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced chemical equation for the formation of sodium oxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the mathematical expression for Boyle’s Law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define molar concentration and state its unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the reactants and the overall product of a hydrogen fuel cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is activation energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the salt formed when potassium hydroxide reacts with hydrochloric acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is ammonia separated from the unreacted gases in the Haber process?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between evaporation and boiling in terms of where they occur in a liquid and the temperature at which they occur.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "A sample contains 11 g of CO2. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm^3 mol^-1.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe how a hydrogen fuel cell generates an electric current and state its overall reaction.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Use collision theory to explain why some collisions between reactant particles form products while others do not.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how a sodium chloride crystal forms.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Compare and contrast the four types of oxides.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Second-Term Practice Assessment",
+   "syllabus": "Chapters 20-26",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which observation shows that some air is dissolved in cold water?",
+     "marks": 1,
+     "opts": [
+      "Ice forms on warming",
+      "The water changes colour",
+      "The container becomes heavier",
+      "Small gas bubbles form on warming"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula gives only the actual number of each type of atom in a molecule?",
+     "marks": 1,
+     "opts": [
+      "Molecular formula",
+      "Empirical formula",
+      "Structural formula",
+      "General formula"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many carbon atoms are in one molecule of propene?",
+     "marks": 1,
+     "opts": [
+      "5",
+      "3",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which alcohol is formed by the fermentation of glucose?",
+     "marks": 1,
+     "opts": [
+      "Ethanol",
+      "Methanol",
+      "Propanol",
+      "Butanol"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the common name of ethanoic acid?",
+     "marks": 1,
+     "opts": [
+      "Citric acid",
+      "Acetic acid",
+      "Formic acid",
+      "Lactic acid"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The building blocks of proteins are:",
+     "marks": 1,
+     "opts": [
+      "Monosaccharides",
+      "Nucleotides",
+      "Amino acids",
+      "Fatty acids"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a synthetic polymer?",
+     "marks": 1,
+     "opts": [
+      "Cellulose",
+      "Animal fat",
+      "Polyester",
+      "Starch"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Arsenic and cadmium are specifically known to increase the risk of:",
+     "marks": 1,
+     "opts": [
+      "Certain cancers",
+      "Viral infections",
+      "Bacterial dysentery",
+      "Bone fractures"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The simplest aromatic compounds are those which contain at least one:",
+     "marks": 1,
+     "opts": [
+      "Cyclohexane ring",
+      "Cyclobutane ring",
+      "Heterocyclic ring",
+      "Benzene ring"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which set lists an alkane, an alkene and an alkyne, in that order?",
+     "marks": 1,
+     "opts": [
+      "C2H2, C2H4, C2H6",
+      "C2H6, C2H2, C2H4",
+      "C2H6, C2H4, C2H2",
+      "C2H4, C2H6, C2H2"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of ethanol?",
+     "marks": 1,
+     "opts": [
+      "CH4O",
+      "C3H8O",
+      "C2H4O2",
+      "C2H6O"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula represents ethanoic acid?",
+     "marks": 1,
+     "opts": [
+      "CH3COOH",
+      "C2H5OH",
+      "CH4",
+      "C2H4"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "How do impurities affect the melting point of water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate structurally between a general Alkane and a general Alkyl group.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a saturated hydrocarbon and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the reactants in the preparation of ethanol by hydration of ethene?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write a balanced equation for the reaction of ethanoic acid with sodium hydroxide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two sources of cellulose.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you understand by the term repeating unit?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the human sources of nitrates and phosphates in water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are common or trivial names?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced chemical equation for the combustion of acetylene gas in an acetylene torch.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula of ethanol and name the gas released in its preparation by fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give the systematic names of formic acid and acetic acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary function of carbohydrates in the human body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the formula of the repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which pollutants are harmful for aquatic life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by catenation in carbon compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What chemical is used to react with moisture to produce acetylene gas for fruit ripening?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the general physical property of alcohols that relates to their ability to catch fire easily.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the condensed structural formulae of methanoic acid and ethanoic acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the building blocks of proteins and state one function of proteins.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the difference between a monomer and a repeating unit in polyethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is water distilled in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the condensed structural formula for Propane?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formulae of ethane and ethyne.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain how oxygen enters natural water and how a decrease in dissolved oxygen can affect aquatic animals.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain structural formula giving examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "State the uses of acetylene.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanol by fermentation.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the preparation of ethanoic acid by oxidation of ethanol. Write the equation and name the product.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Classify carbohydrates into monosaccharides, disaccharides and polysaccharides, and give one example of each class.",
+     "marks": 4
+    }
+   ]
+  }
+ ]
+}
