@@ -499,6 +499,50 @@ body.kpg-locked .wrap,body.kpg-locked footer.appfoot,body.kpg-locked #userBar,bo
       </div>
     </div>
 
+
+    <div class="card" id="pectaaCard">
+      <h2>🏦 PECTAA Item Bank — Grade 9 &amp; 10</h2>
+      <p class="hint" style="margin-top:0">All questions from the PECTAA Grade 10 Student Preparation Item Bank (Smart Syllabus ALP 2026–27). <b>Pick a Subject → pick a Test/Chapter → tick questions → “Add Selected to Paper”</b>, then check the paper preview below and Print / save PDF. For an Urdu paper, set Medium to “Urdu” in Paper Setup and use the AI Translate button.</p>
+      <div class="row3">
+        <div><label class="fl" for="pbGrade">Grade</label>
+          <select id="pbGrade"><option value="10">Grade 10</option><option value="9">Grade 9</option></select></div>
+        <div><label class="fl" for="pbSubject">Subject</label>
+          <select id="pbSubject">
+            <option value="">— select subject —</option>
+            <option value="mathematics">Mathematics</option>
+            <option value="physics">Physics</option>
+            <option value="chemistry">Chemistry</option>
+            <option value="biology">Biology</option>
+            <option value="computer-science">Computer Science &amp; Entrepreneurship</option>
+            <option value="english">English</option>
+            <option value="pakistan-studies">Pakistan Studies</option>
+            <option value="urdu">Urdu</option>
+            <option value="tarjama">Tarjama-tul-Quran</option>
+          </select></div>
+        <div><label class="fl" for="pbTest">Test / Chapter</label>
+          <select id="pbTest"><option value="">— select subject first —</option></select></div>
+        <div><label class="fl" for="pbType">Question Type</label>
+          <select id="pbType">
+            <option value="">All (MCQ + Short + Long)</option>
+            <option value="mcq">MCQs only</option>
+            <option value="short">Short only</option>
+            <option value="long">Long only</option>
+          </select></div>
+      </div>
+      <div style="margin:8px 0">
+        <input type="text" id="pbSearch" placeholder="🔎 Search questions… (e.g. conjugate, heat, cell)" style="width:100%;margin-bottom:8px">
+        <button type="button" class="btn ghost small" id="pbSelectAll">☑ Select all shown</button>
+        <button type="button" class="btn ghost small" id="pbClear">☐ Clear selection</button>
+        <span class="chip">Selected: <span id="pbSelCount">0</span> questions</span>
+        <span class="chip">Marks: <span id="pbSelMarks">0</span></span>
+      </div>
+      <div id="pbList" style="max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:8px"></div>
+      <div style="margin-top:10px;position:sticky;bottom:0;background:var(--card,#fff);padding:10px 0;border-top:1px solid var(--line)">
+        <button type="button" class="btn" id="pbAdd">➕ Add Selected to Paper</button>
+        <span class="hint" id="pbStatus"></span>
+      </div>
+    </div>
+
     <div class="card" id="photoCard">
       <h2>3️⃣ 📷 Generate Questions from a Photo</h2>
       <p class="hint" style="margin-top:0">Attach a photo of a book page — <b>Google Gemini AI</b> will read the page and <b>generate MCQs (with 4 options + the correct answer), Short and Long questions</b> from its content. The questions first appear in <b>Review</b> — check them, then add them to the paper. It works with your <b>FREE Google Gemini key</b> (the AI Key box below) — after that, questions are usually generated within seconds.</p>
@@ -6586,6 +6630,153 @@ function init() {
 }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
 else init();
+
+/* ================= PECTAA ITEM BANK — GRADE 10 ================= */
+(function () {
+  var pbData = null, pbSubjectKey = "";
+  var PB_NAMES = { "mathematics": "Mathematics", "physics": "Physics", "chemistry": "Chemistry",
+    "biology": "Biology", "computer-science": "Computer Science", "english": "English", "pakistan-studies": "Pakistan Studies", "urdu": "Urdu", "tarjama": "Tarjama-tul-Quran" };
+  function $(id) { return document.getElementById(id); }
+  function pbSelected() {
+    return Array.prototype.slice.call(document.querySelectorAll("#pbList input.pb-q:checked"));
+  }
+  function pbUpdateCount() {
+    var sel = pbSelected(), marks = 0;
+    sel.forEach(function (c) { marks += parseFloat(c.getAttribute("data-marks")) || 0; });
+    $("pbSelCount").textContent = sel.length;
+    $("pbSelMarks").textContent = marks;
+  }
+  function pbRenderList() {
+    var list = $("pbList");
+    if (!pbData) { list.innerHTML = '<div class="hint">Select a subject — its questions will appear here.</div>'; pbUpdateCount(); return; }
+    var ti = $("pbTest").value, type = $("pbType").value, html = "";
+    var needle = ($("pbSearch") ? $("pbSearch").value : "").trim().toLowerCase();
+    pbData.tests.forEach(function (t, tIdx) {
+      if (ti !== "" && String(tIdx) !== ti) return;
+      var qs = t.questions.filter(function (q) { return (!type || q.type === type) && (!needle || q.q.toLowerCase().indexOf(needle) >= 0); });
+      if (!qs.length) return;
+      html += '<div style="font-weight:700;margin:10px 0 4px;background:var(--soft,#f3f4f6);padding:6px 8px;border-radius:6px">' +
+        '<label style="cursor:pointer"><input type="checkbox" class="pb-all" data-t="' + tIdx + '"> ' + esc(t.test) +
+        (t.syllabus ? ' — ' + esc(t.syllabus) : '') + '</label> <small style="color:var(--mut)">(' + qs.length + ' questions — tick the box to select this whole test)</small></div>';
+      var lastSection = "";
+      t.questions.forEach(function (q, qIdx) {
+        if (type && q.type !== type) return;
+        if (needle && q.q.toLowerCase().indexOf(needle) < 0) return;
+        if (q.section && q.section !== lastSection) {
+          lastSection = q.section;
+          html += '<div dir="auto" style="font-weight:700;margin:8px 0 2px;color:var(--acc,#2563eb)">' + esc(q.section) + '</div>';
+        }
+        html += '<label style="display:block;padding:5px 6px;border-bottom:1px dashed var(--line);cursor:pointer">' +
+          '<input type="checkbox" class="pb-q" data-t="' + tIdx + '" data-q="' + qIdx + '" data-marks="' + (q.marks || 1) + '"> ' +
+          '<b>' + q.type.toUpperCase() + '</b> <span dir="auto">' + esc(q.q) + '</span>' +
+          (q.type === "mcq" && q.opts ? '<br><small style="color:var(--mut)">' +
+            q.opts.map(function (o, oi) { return "(" + LETTERS[oi] + ") " + esc(o); }).join(" &nbsp; ") + '</small>' : '') +
+          ' <small style="color:var(--mut)">[' + (q.marks || 1) + ' marks]</small></label>';
+      });
+    });
+    list.innerHTML = html || '<div class="hint">No questions match this filter.</div>';
+    Array.prototype.forEach.call(list.querySelectorAll("input.pb-q"), function (c) {
+      c.addEventListener("change", pbUpdateCount);
+    });
+    Array.prototype.forEach.call(list.querySelectorAll("input.pb-all"), function (c) {
+      c.addEventListener("change", function () {
+        var t = c.getAttribute("data-t");
+        Array.prototype.forEach.call(list.querySelectorAll('input.pb-q[data-t="' + t + '"]'), function (q) { q.checked = c.checked; });
+        pbUpdateCount();
+      });
+    });
+    pbUpdateCount();
+  }
+  function pbLoadSubject(key) {
+    pbSubjectKey = key; pbData = null;
+    $("pbTest").innerHTML = '<option value="">— loading… —</option>';
+    $("pbStatus").textContent = "Loading…";
+    fetch("data/pectaa-" + key + ".json").then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (data) {
+      if (pbSubjectKey !== key) return;
+      pbData = data;
+      var total = 0;
+      var opts = '<option value="">All tests</option>';
+      data.tests.forEach(function (t, i) {
+        total += t.questions.length;
+        opts += '<option value="' + i + '">' + esc(t.test) + (t.syllabus ? ' — ' + esc(t.syllabus) : '') +
+          ' (' + t.questions.length + ')</option>';
+      });
+      $("pbTest").innerHTML = opts;
+      $("pbStatus").textContent = data.subject + ": " + data.tests.length + " tests, " + total + " questions loaded.";
+      pbRenderList();
+    }).catch(function () {
+      $("pbStatus").textContent = "⚠ This subject file could not load — check your internet and select again.";
+      $("pbTest").innerHTML = '<option value="">—</option>';
+      pbRenderList();
+    });
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!$("pbSubject")) return;
+    pbRenderList();
+    $("pbGrade").addEventListener("change", function () {
+      if (this.value === "9") {
+        pbData = null;
+        $("pbSubject").disabled = true; $("pbTest").disabled = true;
+        $("pbList").innerHTML = '<div class="hint" style="padding:14px;text-align:center">📚 <b>Grade 9 Item Bank — coming soon.</b><br>PECTAA has not published the Grade 9 item banks yet (Grade 10 banks came in December 2026; Grade 9 mocks are in January 2027). As soon as PECTAA releases them, all Grade 9 subjects will appear here — MCQs, Short and Long questions, ready to select.</div>';
+        $("pbStatus").textContent = "";
+        pbUpdateCount();
+      } else {
+        $("pbSubject").disabled = false; $("pbTest").disabled = false;
+        if ($("pbSubject").value) pbLoadSubject($("pbSubject").value); else pbRenderList();
+      }
+    });
+    $("pbSubject").addEventListener("change", function () {
+      if (this.value) pbLoadSubject(this.value);
+      else { pbData = null; pbRenderList(); }
+    });
+    $("pbTest").addEventListener("change", pbRenderList);
+    $("pbType").addEventListener("change", pbRenderList);
+    $("pbSearch").addEventListener("input", pbRenderList);
+    $("pbSelectAll").addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("#pbList input.pb-q"), function (c) { c.checked = true; });
+      pbUpdateCount();
+    });
+    $("pbClear").addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("#pbList input.pb-q"), function (c) { c.checked = false; });
+      pbUpdateCount();
+    });
+    $("pbAdd").addEventListener("click", function () {
+      if (!pbData) { $("pbStatus").textContent = "Select a subject first."; return; }
+      var sel = pbSelected();
+      if (!sel.length) { $("pbStatus").textContent = "No question selected — tick some questions first."; return; }
+      var byType = { mcq: [], short: [], long: [] };
+      sel.forEach(function (c) {
+        var q = pbData.tests[+c.getAttribute("data-t")].questions[+c.getAttribute("data-q")];
+        byType[q.type].push(q);
+      });
+      ["mcq", "short", "long"].forEach(function (type) {
+        if (!byType[type].length) return;
+        var sec = null;
+        for (var i = 0; i < state.sections.length; i++) {
+          if (state.sections[i].type === type && state.sections[i].title === SECTION_NAMES[type]) { sec = state.sections[i]; break; }
+        }
+        if (!sec) { sec = makeSection(type); state.sections.push(sec); }
+        if (byType[type][0].marks) sec.marksEach = byType[type][0].marks;
+        byType[type].forEach(function (q) {
+          if (type === "mcq") sec.questions.push({ q: q.q, opts: (q.opts || ["", "", "", ""]).slice(0, 4), ans: (typeof q.ans === "number" ? q.ans : -1) });
+          else sec.questions.push({ q: q.q });
+        });
+      });
+      state.setup.clazz = "10th";
+      state.setup.subject = PB_NAMES[pbSubjectKey] || pbData.subject;
+      if (pbSubjectKey === "urdu" || pbSubjectKey === "tarjama") state.setup.medium = "ur";
+      state.setup.code = autoCode(state.setup.subject, state.setup.clazz);
+      renderAll(); persist();
+      $("pbStatus").textContent = "✔ " + sel.length + " questions added to the paper — check Questions / Preview below, then Print / PDF.";
+      var qw = document.getElementById("sectionsWrap");
+      if (qw) qw.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+})();
+
 </script>
 </body>
 </html>
