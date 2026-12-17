@@ -127,7 +127,7 @@
     },
     {
      "type": "short",
-     "q": "A fixed mass of gas occupies 4.0 dm^3 at 100 kPa. Find its volume at 200 kPa if the temperature is constant.",
+     "q": "A fixed mass of gas occupies 4.0 dm³ at 100 kPa. Find its volume at 200 kPa if the temperature is constant.",
      "marks": 2
     },
     {
@@ -163,21 +163,21 @@
      "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
      "marks": 1,
      "opts": [
-      "224 dm^3",
-      "160 dm^3",
-      "360 dm^3",
-      "265 dm^3"
+      "224 dm³",
+      "160 dm³",
+      "360 dm³",
+      "265 dm³"
      ]
     },
     {
      "type": "mcq",
-     "q": "What is the molar mass of water, H2O? Use H = 1 and O = 16.",
+     "q": "What is the molar mass of water, H₂O? Use H = 1 and O = 16.",
      "marks": 1,
      "opts": [
-      "18 g mol^-1",
-      "16 g mol^-1",
-      "17 g mol^-1",
-      "20 g mol^-1"
+      "18 g mol⁻¹",
+      "16 g mol⁻¹",
+      "17 g mol⁻¹",
+      "20 g mol⁻¹"
      ]
     },
     {
@@ -204,24 +204,24 @@
     },
     {
      "type": "mcq",
-     "q": "What is the empirical formula of water (H2O)?",
+     "q": "What is the empirical formula of water (H₂O)?",
      "marks": 1,
      "opts": [
       "HO",
-      "H2O",
-      "H2O2",
-      "H3O"
+      "H₂O",
+      "H₂O₂",
+      "H₃O"
      ]
     },
     {
      "type": "mcq",
-     "q": "What is the empirical formula of C2H4?",
+     "q": "What is the empirical formula of C₂H₄?",
      "marks": 1,
      "opts": [
-      "C2H4",
-      "CH2",
-      "CH4",
-      "C2H2"
+      "C₂H₄",
+      "CH₂",
+      "CH₄",
+      "C₂H₂"
      ]
     },
     {
@@ -237,17 +237,17 @@
     },
     {
      "type": "short",
-     "q": "What is the mass of 0.50 mol of CO2? Use C = 12 and O = 16.",
+     "q": "What is the mass of 0.50 mol of CO₂? Use C = 12 and O = 16.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Calculate the volume of 0.5 mol of hydrogen at RTP. (Example 15.2)) 15.2 0.5",
+     "q": "Calculate the volume of 0.5 mol of hydrogen at RTP. (Example 15.2)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "500 cm^3 of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm^3. (Example 15.5)",
+     "q": "500 cm³ of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm³. (Example 15.5)",
      "marks": 2
     },
     {
@@ -272,12 +272,12 @@
     },
     {
      "type": "long",
-     "q": "A solution contains 0.20 mol of solute in 500 cm^3 of solution. Convert the volume to dm^3 and calculate its molar concentration.",
+     "q": "A solution contains 0.20 mol of solute in 500 cm³ of solution. Convert the volume to dm³ and calculate its molar concentration.",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "A sample contains 11 g of CO2. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm^3 mol^-1.",
+     "q": "A sample contains 11 g of CO₂. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm³ mol⁻¹.",
      "marks": 4
     }
    ]
@@ -392,7 +392,7 @@
     },
     {
      "type": "short",
-     "q": "Find the oxidation number of sulphur in SO4^2-.",
+     "q": "Find the oxidation number of sulphur in SO₄²⁻.",
      "marks": 2
     },
     {
@@ -517,7 +517,7 @@
     },
     {
      "type": "short",
-     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "q": "A reaction consumes 12 cm³ of gaseous reactant in 4 s. Find its average rate of consumption.",
      "marks": 2
     },
     {
@@ -547,7 +547,7 @@
     },
     {
      "type": "short",
-     "q": "A reaction forms 18 cm^3 of product gas in 6 s. State the average rate of formation with its unit.",
+     "q": "A reaction forms 18 cm³ of product gas in 6 s. State the average rate of formation with its unit.",
      "marks": 2
     },
     {
@@ -712,9 +712,9 @@
      "q": "Which of the following oxides is neutral in character?",
      "marks": 1,
      "opts": [
-      "Al2O3",
-      "SO2",
-      "CO2",
+      "Al₂O₃",
+      "SO₂",
+      "CO₂",
       "NO"
      ]
     },
@@ -745,10 +745,10 @@
      "q": "Which oxide can react with both acids and bases?",
      "marks": 1,
      "opts": [
-      "Al2O3",
-      "Na2O",
-      "CO2",
-      "SO2"
+      "Al₂O₃",
+      "Na₂O",
+      "CO₂",
+      "SO₂"
      ]
     },
     {
@@ -789,10 +789,10 @@
      "q": "Which oxide reacts with water to form sodium hydroxide?",
      "marks": 1,
      "opts": [
-      "SO2",
+      "SO₂",
       "MgO",
-      "Na2O",
-      "CO2"
+      "Na₂O",
+      "CO₂"
      ]
     },
     {
@@ -1011,7 +1011,7 @@
     },
     {
      "type": "mcq",
-     "q": "Which compound corresponds to the condensed structural formula CH2 = CH2?",
+     "q": "Which compound corresponds to the condensed structural formula CH₂ = CH₂?",
      "marks": 1,
      "opts": [
       "Ethane",
@@ -1132,10 +1132,10 @@
      "q": "What is the molecular formula of ethene?",
      "marks": 1,
      "opts": [
-      "CH4",
-      "C2H4",
-      "C2H2",
-      "C2H6"
+      "CH₄",
+      "C₂H₄",
+      "C₂H₂",
+      "C₂H₆"
      ]
     },
     {
@@ -1187,10 +1187,10 @@
      "q": "Which set lists an alkane, an alkene and an alkyne, in that order?",
      "marks": 1,
      "opts": [
-      "C2H6, C2H2, C2H4",
-      "C2H6, C2H4, C2H2",
-      "C2H4, C2H6, C2H2",
-      "C2H2, C2H4, C2H6"
+      "C₂H₆, C₂H₂, C₂H₄",
+      "C₂H₆, C₂H₄, C₂H₂",
+      "C₂H₄, C₂H₆, C₂H₂",
+      "C₂H₂, C₂H₄, C₂H₆"
      ]
     },
     {
@@ -1217,7 +1217,7 @@
     },
     {
      "type": "short",
-     "q": "Do you expect ethyne to decolourize a cold solution of KMnO4?",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO₄?",
      "marks": 2
     },
     {
@@ -1335,7 +1335,7 @@
     },
     {
      "type": "mcq",
-     "q": "Which compound has the condensed structural formula CH3CH2OH?",
+     "q": "Which compound has the condensed structural formula CH₃CH₂OH?",
      "marks": 1,
      "opts": [
       "Ethene",
@@ -1349,9 +1349,9 @@
      "q": "What is the molecular formula of ethanol?",
      "marks": 1,
      "opts": [
-      "C3H8O",
-      "C2H4O2",
-      "C2H6O",
+      "C₃H₈O",
+      "C₂H₄O₂",
+      "C₂H₆O",
       "CH4O"
      ]
     },
@@ -1434,10 +1434,10 @@
      "q": "Which formula represents ethanoic acid?",
      "marks": 1,
      "opts": [
-      "CH3COOH",
-      "C2H5OH",
-      "CH4",
-      "C2H4"
+      "CH₃COOH",
+      "C₂H₅OH",
+      "CH₄",
+      "C₂H₄"
      ]
     },
     {
@@ -1456,10 +1456,10 @@
      "q": "Which formula represents methanoic acid?",
      "marks": 1,
      "opts": [
-      "CH3CHO",
+      "CH₃CHO",
       "HCOOH",
-      "CH3COOH",
-      "CH3OH"
+      "CH₃COOH",
+      "CH₃OH"
      ]
     },
     {
@@ -1467,10 +1467,10 @@
      "q": "Which formula represents calcium ethanoate?",
      "marks": 1,
      "opts": [
-      "CH3COOK",
-      "CaCO3",
-      "Ca(CH3COO)2",
-      "CH3COONa"
+      "CH₃COOK",
+      "CaCO₃",
+      "Ca(CH₃COO)2",
+      "CH₃COONa"
      ]
     },
     {
@@ -1862,13 +1862,13 @@
     },
     {
      "type": "mcq",
-     "q": "What is the empirical formula of C2H4?",
+     "q": "What is the empirical formula of C₂H₄?",
      "marks": 1,
      "opts": [
-      "C2H4",
-      "CH2",
-      "CH4",
-      "C2H2"
+      "C₂H₄",
+      "CH₂",
+      "CH₄",
+      "C₂H₂"
      ]
     },
     {
@@ -1887,10 +1887,10 @@
      "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
      "marks": 1,
      "opts": [
-      "160 dm^3",
-      "360 dm^3",
-      "265 dm^3",
-      "224 dm^3"
+      "160 dm³",
+      "360 dm³",
+      "265 dm³",
+      "224 dm³"
      ]
     },
     {
@@ -1927,12 +1927,12 @@
     },
     {
      "type": "short",
-     "q": "A fixed mass of gas occupies 4.0 dm^3 at 100 kPa. Find its volume at 200 kPa if the temperature is constant.",
+     "q": "A fixed mass of gas occupies 4.0 dm³ at 100 kPa. Find its volume at 200 kPa if the temperature is constant.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Calculate the volume of 0.5 mol of hydrogen at RTP. (Example 15.2)) 15.2 0.5",
+     "q": "Calculate the volume of 0.5 mol of hydrogen at RTP. (Example 15.2)",
      "marks": 2
     },
     {
@@ -1957,7 +1957,7 @@
     },
     {
      "type": "long",
-     "q": "A sample contains 11 g of CO2. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm^3 mol^-1.",
+     "q": "A sample contains 11 g of CO₂. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm³ mol⁻¹.",
      "marks": 4
     }
    ]
@@ -2072,7 +2072,7 @@
     },
     {
      "type": "short",
-     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "q": "A reaction consumes 12 cm³ of gaseous reactant in 4 s. Find its average rate of consumption.",
      "marks": 2
     },
     {
@@ -2123,10 +2123,10 @@
      "q": "Which oxide reacts with water to form sodium hydroxide?",
      "marks": 1,
      "opts": [
-      "CO2",
-      "SO2",
+      "CO₂",
+      "SO₂",
       "MgO",
-      "Na2O"
+      "Na₂O"
      ]
     },
     {
@@ -2189,10 +2189,10 @@
      "q": "Which oxide can react with both acids and bases?",
      "marks": 1,
      "opts": [
-      "Al2O3",
-      "Na2O",
-      "CO2",
-      "SO2"
+      "Al₂O₃",
+      "Na₂O",
+      "CO₂",
+      "SO₂"
      ]
     },
     {
@@ -2326,7 +2326,7 @@
     },
     {
      "type": "mcq",
-     "q": "Which compound corresponds to the condensed structural formula CH2 = CH2?",
+     "q": "Which compound corresponds to the condensed structural formula CH₂ = CH₂?",
      "marks": 1,
      "opts": [
       "Ethane",
@@ -2436,10 +2436,10 @@
      "q": "Which set lists an alkane, an alkene and an alkyne, in that order?",
      "marks": 1,
      "opts": [
-      "C2H6, C2H4, C2H2",
-      "C2H4, C2H6, C2H2",
-      "C2H2, C2H4, C2H6",
-      "C2H6, C2H2, C2H4"
+      "C₂H₆, C₂H₄, C₂H₂",
+      "C₂H₄, C₂H₆, C₂H₂",
+      "C₂H₂, C₂H₄, C₂H₆",
+      "C₂H₆, C₂H₂, C₂H₄"
      ]
     },
     {
@@ -2447,10 +2447,10 @@
      "q": "What is the molecular formula of ethanol?",
      "marks": 1,
      "opts": [
-      "C2H4O2",
-      "C2H6O",
+      "C₂H₄O₂",
+      "C₂H₆O",
       "CH4O",
-      "C3H8O"
+      "C₃H₈O"
      ]
     },
     {
@@ -2565,10 +2565,10 @@
      "q": "Which formula represents methanoic acid?",
      "marks": 1,
      "opts": [
-      "CH3CHO",
+      "CH₃CHO",
       "HCOOH",
-      "CH3COOH",
-      "CH3OH"
+      "CH₃COOH",
+      "CH₃OH"
      ]
     },
     {
@@ -2746,13 +2746,13 @@
     },
     {
      "type": "mcq",
-     "q": "What is the molar mass of water, H2O? Use H = 1 and O = 16.",
+     "q": "What is the molar mass of water, H₂O? Use H = 1 and O = 16.",
      "marks": 1,
      "opts": [
-      "18 g mol^-1",
-      "16 g mol^-1",
-      "17 g mol^-1",
-      "20 g mol^-1"
+      "18 g mol⁻¹",
+      "16 g mol⁻¹",
+      "17 g mol⁻¹",
+      "20 g mol⁻¹"
      ]
     },
     {
@@ -2806,7 +2806,7 @@
     },
     {
      "type": "short",
-     "q": "What is the mass of 0.50 mol of CO2? Use C = 12 and O = 16.",
+     "q": "What is the mass of 0.50 mol of CO₂? Use C = 12 and O = 16.",
      "marks": 2
     },
     {
@@ -2816,7 +2816,7 @@
     },
     {
      "type": "short",
-     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "q": "A reaction consumes 12 cm³ of gaseous reactant in 4 s. Find its average rate of consumption.",
      "marks": 2
     },
     {
@@ -2896,7 +2896,7 @@
     },
     {
      "type": "short",
-     "q": "500 cm^3 of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm^3. (Example 15.5)",
+     "q": "500 cm³ of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm³. (Example 15.5)",
      "marks": 2
     },
     {
@@ -2926,7 +2926,7 @@
     },
     {
      "type": "long",
-     "q": "A solution contains 0.20 mol of solute in 500 cm^3 of solution. Convert the volume to dm^3 and calculate its molar concentration.",
+     "q": "A solution contains 0.20 mol of solute in 500 cm³ of solution. Convert the volume to dm³ and calculate its molar concentration.",
      "marks": 4
     },
     {
@@ -3006,9 +3006,9 @@
      "marks": 1,
      "opts": [
       "HCOOH",
-      "CH3COOH",
-      "CH3OH",
-      "CH3CHO"
+      "CH₃COOH",
+      "CH₃OH",
+      "CH₃CHO"
      ]
     },
     {
@@ -3170,7 +3170,7 @@
     },
     {
      "type": "short",
-     "q": "Do you expect ethyne to decolourize a cold solution of KMnO4?",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO₄?",
      "marks": 2
     },
     {
@@ -3305,10 +3305,10 @@
      "q": "Which oxide reacts with water to form sodium hydroxide?",
      "marks": 1,
      "opts": [
-      "CO2",
-      "SO2",
+      "CO₂",
+      "SO₂",
       "MgO",
-      "Na2O"
+      "Na₂O"
      ]
     },
     {
@@ -3449,7 +3449,7 @@
     },
     {
      "type": "short",
-     "q": "Do you expect ethyne to decolourize a cold solution of KMnO4?",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO₄?",
      "marks": 2
     },
     {
@@ -3504,7 +3504,7 @@
     },
     {
      "type": "long",
-     "q": "A solution contains 0.20 mol of solute in 500 cm^3 of solution. Convert the volume to dm^3 and calculate its molar concentration.",
+     "q": "A solution contains 0.20 mol of solute in 500 cm³ of solution. Convert the volume to dm³ and calculate its molar concentration.",
      "marks": 4
     },
     {
@@ -3616,10 +3616,10 @@
      "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
      "marks": 1,
      "opts": [
-      "160 dm^3",
-      "360 dm^3",
-      "265 dm^3",
-      "224 dm^3"
+      "160 dm³",
+      "360 dm³",
+      "265 dm³",
+      "224 dm³"
      ]
     },
     {
@@ -3703,17 +3703,17 @@
     },
     {
      "type": "short",
-     "q": "500 cm^3 of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm^3. (Example 15.5)",
+     "q": "500 cm³ of hydrochloric acid contains 1.8 g of dissolved hydrogen chloride. Calculate the concentration of the acid in g/dm³. (Example 15.5)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the oxidation number of sulphur in SO4^2-.",
+     "q": "Find the oxidation number of sulphur in SO₄²⁻.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "A reaction forms 18 cm^3 of product gas in 6 s. State the average rate of formation with its unit.",
+     "q": "A reaction forms 18 cm³ of product gas in 6 s. State the average rate of formation with its unit.",
      "marks": 2
     },
     {
@@ -3733,7 +3733,7 @@
     },
     {
      "type": "short",
-     "q": "What is the mass of 0.50 mol of CO2? Use C = 12 and O = 16.",
+     "q": "What is the mass of 0.50 mol of CO₂? Use C = 12 and O = 16.",
      "marks": 2
     },
     {
@@ -3743,7 +3743,7 @@
     },
     {
      "type": "short",
-     "q": "A reaction consumes 12 cm^3 of gaseous reactant in 4 s. Find its average rate of consumption.",
+     "q": "A reaction consumes 12 cm³ of gaseous reactant in 4 s. Find its average rate of consumption.",
      "marks": 2
     },
     {
@@ -3793,7 +3793,7 @@
     },
     {
      "type": "long",
-     "q": "A sample contains 11 g of CO2. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm^3 mol^-1.",
+     "q": "A sample contains 11 g of CO₂. Calculate its amount in moles and the volume it occupies at RTP. Use C = 12, O = 16 and a molar gas volume of 24 dm³ mol⁻¹.",
      "marks": 4
     },
     {
@@ -3927,10 +3927,10 @@
      "q": "Which set lists an alkane, an alkene and an alkyne, in that order?",
      "marks": 1,
      "opts": [
-      "C2H2, C2H4, C2H6",
-      "C2H6, C2H2, C2H4",
-      "C2H6, C2H4, C2H2",
-      "C2H4, C2H6, C2H2"
+      "C₂H₂, C₂H₄, C₂H₆",
+      "C₂H₆, C₂H₂, C₂H₄",
+      "C₂H₆, C₂H₄, C₂H₂",
+      "C₂H₄, C₂H₆, C₂H₂"
      ]
     },
     {
@@ -3939,9 +3939,9 @@
      "marks": 1,
      "opts": [
       "CH4O",
-      "C3H8O",
-      "C2H4O2",
-      "C2H6O"
+      "C₃H₈O",
+      "C₂H₄O₂",
+      "C₂H₆O"
      ]
     },
     {
@@ -3949,10 +3949,10 @@
      "q": "Which formula represents ethanoic acid?",
      "marks": 1,
      "opts": [
-      "CH3COOH",
-      "C2H5OH",
-      "CH4",
-      "C2H4"
+      "CH₃COOH",
+      "C₂H₅OH",
+      "CH₄",
+      "C₂H₄"
      ]
     },
     {
@@ -4104,6 +4104,1693 @@
      "type": "long",
      "q": "Classify carbohydrates into monosaccharides, disaccharides and polysaccharides, and give one example of each class.",
      "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 14: States of Matter and Phase Changes (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 46,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "According to kinetic theory, the basic difference between solid, liquid and gas is due to:",
+     "opts": [
+      "the difference in the movements of the particles.",
+      "the chemical properties of the particles.",
+      "the size of the particles.",
+      "the shape of the particles."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The inter-particle attractions are the strongest in:",
+     "opts": [
+      "Solids",
+      "Liquids",
+      "Plasma",
+      "Gas"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Cooling the vapours of some gases change them directly into solid state. This phenomenon is called:",
+     "opts": [
+      "Evaporation",
+      "Condensation",
+      "Sublimation",
+      "Deposition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Physical state in which the particles possess the maximum energy:",
+     "opts": [
+      "Solid",
+      "Liquid",
+      "Gaseous",
+      "Vapour"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "How does the process of evaporation depend on the force of attraction present among the molecules of a liquid?",
+     "opts": [
+      "It decreases with the increasing strength of attraction.",
+      "It increases with the increasing strength of attraction.",
+      "It is independent of the strength of the force of attraction.",
+      "It first increases and then decreases with the increasing strength of the force of attraction."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which gas will diffuse at the fastest rate?",
+     "opts": [
+      "HCl",
+      "SO₂",
+      "H₂S",
+      "CO₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The phase changes A and B in gas —A→ liquid —B→ solid are:",
+     "opts": [
+      "Melting, evaporating",
+      "Condensation, melting",
+      "Condensation, freezing",
+      "Boiling, freezing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "A student noticed frost falling on the ground at 6.30 am and disappearing by 8.30 am. Which phase change was responsible for changing the frost into water vapours?",
+     "opts": [
+      "Melting",
+      "Evaporation",
+      "Sublimation",
+      "Deposition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.1 — Short Answer Questions",
+     "q": "From where does the energy come when a liquid evaporates?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.2 — Short Answer Questions",
+     "q": "Is condensation an endothermic process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.3 — Short Answer Questions",
+     "q": "Why naphthalene balls (used to repel insects) disappear after sometime?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.5 — Short Answer Questions",
+     "q": "Is it possible to compress a liquid like a gas?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.6 — Short Answer Questions",
+     "q": "Can you change the temperature at which water boils in an experiment in your lab?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.7 — Short Answer Questions",
+     "q": "In which season the wet clothes get dry after a relatively longer time?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.8 — Short Answer Questions",
+     "q": "When a solid is heated, what happens to its particles which are vibrating?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.9 — Short Answer Questions",
+     "q": "Do solids and liquids also diffuse just like gases?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.14.10 — Short Answer Questions",
+     "q": "Why dew is formed in the early hours of the morning?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.14.1 — Constructed Response Questions",
+     "q": "Differentiate between evaporation and boiling.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.14.2 — Constructed Response Questions",
+     "q": "Describe how boiling is related to the external pressure?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.14.3 — Constructed Response Questions",
+     "q": "Why the process of evaporation does not need the input of energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.14.5 — Constructed Response Questions",
+     "q": "Why ice melts when the pressure is exerted on it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.14.6 — Constructed Response Questions",
+     "q": "Why do phase changes occur?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.14.1 — Descriptive Questions",
+     "q": "Explain the difference in the rates of diffusion of two gases based on kinetic theory.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.14.2 — Descriptive Questions",
+     "q": "How does the process of sublimation helpful in printing and in the usage of air freshner?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 15: Stoichiometry (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 47,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Volume occupied by 15 moles of ammonia gas at RTP:",
+     "opts": [
+      "224 dm³",
+      "160 dm³",
+      "360 dm³",
+      "265 dm³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "How many moles of natural gas CH₄ will be present in a cylinder if its volume is 18 dm³ at RTP?",
+     "opts": [
+      "0.75 mol",
+      "0.67 mol",
+      "0.85 mol",
+      "0.56 mol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "What will the molar concentration of potassium hydroxide solution if 2.0 g of it are dissolved in 100 cm³ of solution?",
+     "opts": [
+      "0.36 mol/dm³",
+      "0.53 mol/dm³",
+      "0.70 mol/dm³",
+      "0.45 mol/dm³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "What will be the mass of NaCl needed to make up 15 dm³ of its solution with a concentration of 0.7 g/dm³?",
+     "opts": [
+      "21 g",
+      "10.5 g",
+      "31.5 g",
+      "5.4 g"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Find out the concentration of H₂SO₄ in mol/dm³ if its 10 cm³ react with 20 cm³ of NaOH solution having concentration 0.1 mol/dm³.",
+     "opts": [
+      "0.01 mol/dm³",
+      "0.001 mol/dm³",
+      "0.1 mol/dm³",
+      "0.15 mol/dm³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "If the molar mass of a compound is 178 g/mol and its empirical formula is C₃H₅O₃. What is its molecular formula?",
+     "opts": [
+      "C₃H₅O₃",
+      "C₆H₁₀O₆",
+      "C₉H₁₅O₉",
+      "C₈H₁₀O₈"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.15.1 — Short Answer Questions",
+     "q": "What is the molar volume of a gas at RTP?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.15.2 — Short Answer Questions",
+     "q": "How does the concept of molar volume useful for us?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.15.3 — Short Answer Questions",
+     "q": "How does the molar volume relate to the Avogadro's law?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.15.4 — Short Answer Questions",
+     "q": "Why two different compounds may show the same empirical formula?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.15.6 — Short Answer Questions",
+     "q": "What is the concentration of a solution in mol/dm³ if it contains 49 g of H₂SO₄ in one dm³ of solution?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.15.2 — Constructed Response Questions",
+     "q": "Why is it important to find the purity of a compound which is used as a medicine?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.15.4 — Constructed Response Questions",
+     "q": "How do you know if a formula is empirical or not?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.15.5 — Constructed Response Questions",
+     "q": "Write down one method to find out the molecular mass of a compound without knowing its molecular formula.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.15.1 — Numerical Problems",
+     "q": "Calculate the number of moles, volume and number of molecules in 4.0 g of CH₄ at RTP.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.15.2 — Numerical Problems",
+     "q": "What mass of NaCl need to be dissolved in 150 cm³ of a solution if the concentration of the solution is 0.4 mol/dm³?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.15.3 — Numerical Problems",
+     "q": "Find out the percentage of sodium in NaHCO₃.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.15.4 — Numerical Problems",
+     "q": "A sulphide of iron contains 1.926 g of sulphur and 2.333 g of iron. Find out the empirical formula of this compound.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.15.5 — Numerical Problems",
+     "q": "A compound contains by mass, 40.0% C, 6.71 % H and 53.3 % oxygen. A 0.320 mole of this compound weighs 28.8 g. What is the molecular formula of this compound?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 16: Electrochemistry (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 55,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The oxidation number of Mn in K₂MnO₄:",
+     "opts": [
+      "+7",
+      "+5",
+      "+6",
+      "−6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which of the following statements is NOT correct about Zn-Cu electrochemical cell?",
+     "opts": [
+      "Anode is negatively charged",
+      "Reduction occurs at anode",
+      "Cathode is positively charged",
+      "Reduction occurs at cathode"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which product will be obtained at the anode when a concentrated solution of NaCl will be electrolysed?",
+     "opts": [
+      "Cl₂",
+      "O₂",
+      "More O₂ and less Cl₂",
+      "More Cl₂ and less O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "What is produced at the cathode in hydrogen-oxygen fuel cell?",
+     "opts": [
+      "H⁺",
+      "O²⁻",
+      "H₂O",
+      "OH¹⁻"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.1 — Short Answer Questions",
+     "q": "What happens when electricity is passed through an aqueous solution of NaCl?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.2 — Short Answer Questions",
+     "q": "What are the main objectives of electroplating?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.3 — Short Answer Questions",
+     "q": "Mention one difference between an electrolytic cell and a galvanic cell.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.4 — Short Answer Questions",
+     "q": "Through which electrode, electrons leave the electrolytic cell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.5 — Short Answer Questions",
+     "q": "How does an electrolyte conduct electricity?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.6 — Short Answer Questions",
+     "q": "What will happen if a strip of Cu metal is dipped in FeSO₄ solution?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.16.7 — Short Answer Questions",
+     "q": "Why fuel cells are regarded as environment friendly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.16.1 — Constructed Response Questions",
+     "q": "Calculate the oxidation number of chlorine atom in Ca(ClO₃)₂.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.16.2 — Constructed Response Questions",
+     "q": "How can H₂O₂ behave as an oxidizing agent?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.16.3 — Constructed Response Questions",
+     "q": "Why different products are formed at the electrodes when a dilute and concentrated aqueous solutions of NaCl are electrolysed?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.16.5 — Constructed Response Questions",
+     "q": "If a galvanic cell is established between Cu and Ag, what reactions do you expect at the electrodes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.16.6 — Constructed Response Questions",
+     "q": "What is the function of a porous partition in a galvanic cell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.16.7 — Constructed Response Questions",
+     "q": "How do fuel cells produce electricity?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.16.1 — Descriptive Questions",
+     "q": "Explain with examples how the formula of ionic compound can be written using oxidation numbers.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.16.2 — Descriptive Questions",
+     "q": "Find the oxidation numbers of the indicated elements in the following compounds. Al(N̅O₃)₃, H₂S̅₂O₇, Na₂S̅₂O₃",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.16.3 — Descriptive Questions",
+     "q": "Write down the formulae of the following compounds using ionic charges. Sodium hypochlorite, calcium oxalate, ammonium phosphate and calcium nitrite",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.16.4 — Descriptive Questions",
+     "q": "Describe the working of a fuel cell.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.16.6 — Descriptive Questions",
+     "q": "Explain electroplating giving examples.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 17: Reaction Kinetics (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 20,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The number of collisions per unit volume of the reaction mixture is called:",
+     "opts": [
+      "Collision energy",
+      "Activation energy",
+      "Collision frequency",
+      "Collision force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "If the reactants possess an energy higher than the activation energy, then the reaction will be:",
+     "opts": [
+      "Slow",
+      "Fast",
+      "Not affected",
+      "Instantaneous"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which of the following statements is correct?",
+     "opts": [
+      "Collisions with energy equal to or greater than the activation energy lead to reaction.",
+      "Collision frequency is not related to the reaction rate",
+      "All collisions lead to a reaction.",
+      "Collisions with energy less than the activation energy lead to the reaction."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.17.1 — Short Answer Questions",
+     "q": "What is a successful collision?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.17.3 — Short Answer Questions",
+     "q": "Define activation energy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.17.6 — Short Answer Questions",
+     "q": "Why is the rate of a reaction often very fast at the beginning of the reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.17.8 — Short Answer Questions",
+     "q": "What happens to the reactants after they climb the energy hill during a reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.17.1 — Constructed Response Questions",
+     "q": "In what different ways you can increase the successful collisions between the particles of the reactants?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.17.3 — Constructed Response Questions",
+     "q": "From where do molecules get energy to attain higher energy state?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.17.2 — Descriptive Questions",
+     "q": "Describe the main points of the collision theory of reaction rate.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 18: Salts (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 33,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which base is not soluble in water?",
+     "opts": [
+      "KOH",
+      "Mg(OH)₂",
+      "NaOH",
+      "Na₂CO₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The shape of the crystal of NaCl is:",
+     "opts": [
+      "Cubic",
+      "Hexagonal",
+      "Rombic",
+      "Trigonal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which salts are always soluble in water?",
+     "opts": [
+      "Chlorides",
+      "Sulphates",
+      "Nitrates",
+      "Carbonates"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which salt will be formed when marble pieces react with dilute nitric acid?",
+     "opts": [
+      "Sodium nitrate",
+      "Calcium nitrate",
+      "Potassium nitrate",
+      "Magnesium nitrate"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.18.1 — Short Answer Questions",
+     "q": "Which factors are responsible for the strength of electrostatic forces between ions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.18.5 — Short Answer Questions",
+     "q": "What is a crystal lattice?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.18.1 — Constructed Response Questions",
+     "q": "Why are melting points of ionic salts generally very high?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.18.2 — Constructed Response Questions",
+     "q": "Why ionic salts exist in solid state?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.18.3 — Constructed Response Questions",
+     "q": "How will you prepare calcium sulphate in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.18.4 — Constructed Response Questions",
+     "q": "Compare the melting points of NaCl and MgCl₂.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.18.5 — Constructed Response Questions",
+     "q": "How would you prepare pure crystals of copper sulfate in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.18.1 — Descriptive Questions",
+     "q": "Explain the formation of sodium chloride crystal?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.18.2 — Descriptive Questions",
+     "q": "Explain the methods of preparation of two soluble salts.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.18.3 — Descriptive Questions",
+     "q": "How are the following salts prepared? K₂SO₄, CuCl₂, CaCl₂",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 19: Nitrogen and Sulphur (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 28,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The reason for maintaining higher temperature for the production of ammonia is:",
+     "opts": [
+      "activation energy of the reaction is very high.",
+      "activation energy of the reaction is very low.",
+      "nitrogen and hydrogen are both gases.",
+      "at low temperature nitrogen and hydrogen change into liquids."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which of the following oxides is neutral in character?",
+     "opts": [
+      "Al₂O₃",
+      "SO₂",
+      "CO₂",
+      "NO"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Sodium is considered more reactive than magnesium because:",
+     "opts": [
+      "It is more electropositive than magnesium",
+      "It reacts with water slowly.",
+      "It is present in second group",
+      "It is the less metallic"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Secondary pollutants present in the atmosphere are:",
+     "opts": [
+      "Oxides of nitrogen",
+      "Oxides of Sulphur",
+      "Ozone and PAN",
+      "Oxides of Carbon"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Oxides formed when oxygen reacts with metals:",
+     "opts": [
+      "Acidic",
+      "Basic",
+      "Both basic and amphoteric",
+      "Neutral"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.19.1 — Short Answer Questions",
+     "q": "How is nitrogen obtained from air?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.19.2 — Short Answer Questions",
+     "q": "How is hydrogen produced from methane?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.19.4 — Short Answer Questions",
+     "q": "Why CO₂ is called an acidic oxide while CO is called a neutral oxide?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.19.1 — Constructed Response Questions",
+     "q": "Why ammonia is regarded as an important chemical?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.19.1 — Descriptive Questions",
+     "q": "Explain the production of ammonia on industrial scale.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.19.3 — Descriptive Questions",
+     "q": "Explain the formation and properties of acidic and basic oxides.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.19.4 — Descriptive Questions",
+     "q": "Differentiate between first and second group metals based on their reactivities with oxygen and water.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 20: Water (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 43,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The pH of distilled water is:",
+     "opts": [
+      "6.5",
+      "8.5",
+      "7",
+      "7.5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The source of harmful microbes in natural water:",
+     "opts": [
+      "human and animal wastes",
+      "fertilizers used for crops",
+      "industrial waste-water",
+      "microbes in rocks"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Which gases are dissolved in natural water from the atmosphere through diffusion?",
+     "opts": [
+      "O₂ and CO₂",
+      "N₂ and CO₂",
+      "O₂ and N₂",
+      "O₂, N₂ and CO₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "The fertilizer harmful to paddy rice is:",
+     "opts": [
+      "Super phosphate",
+      "Ammonium nitrate",
+      "Urea",
+      "Potassium sulphate"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions",
+     "q": "Fertilizers which increase the resistance of plants towards diseases and make plants strong by healthy root development are:",
+     "opts": [
+      "Nitrogenous fertilizers",
+      "Phosphate fertilizers",
+      "Potassium fertilizers",
+      "Magnesium fertilizers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.1 — Short Answer Questions",
+     "q": "Name two methods to check the purity of water.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.2 — Short Answer Questions",
+     "q": "What is the main difference between tap water and distilled water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.3 — Short Answer Questions",
+     "q": "How water is distilled in the laboratory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.4 — Short Answer Questions",
+     "q": "Name useful and harmful substances present in water.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.7 — Short Answer Questions",
+     "q": "Name any three water-borne diseases.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.8 — Short Answer Questions",
+     "q": "Why fertilizers containing nitrogen element are added into the soil?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B.20.8 — Short Answer Questions",
+     "q": "What is trachoma disease?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.20.1 — Constructed Response Questions",
+     "q": "Describe the negative effects of using plastics in every day life.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C.20.3 — Constructed Response Questions",
+     "q": "Why urea is regarded as a good nitrogenous fertilizer?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.20.2 — Descriptive Questions",
+     "q": "Which measures should be taken to avoid water-borne disease?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.20.3 — Descriptive Questions",
+     "q": "What are fertilizers? Mention the essential qualities of a good fertilizer.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.20.4 — Descriptive Questions",
+     "q": "What are the main functions of nitrogenous, phosphatic and potassium fertilizers?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D.20.5 — Descriptive Questions",
+     "q": "How can you avoid the negative effects of pollutants present in water?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 21: Organic Chemistry (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 31,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 1)",
+     "q": "Choose the correct IUPAC name for the compound HC(=CH₂)–CH₂–CH₃.",
+     "opts": [
+      "But-3-ene",
+      "But-1-ene",
+      "But-2-ene",
+      "Butene"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 2)",
+     "q": "Select a branched chain compound.",
+     "opts": [
+      "CH₂ = CH – CH₂ – CH₃",
+      "CH₂ = C(CH₃) – CH – CH₃",
+      "CH₃ – CH = CH – CH₃",
+      "CH₃ – CH = CH – CH₂ – CH₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 3)",
+     "q": "Which is the displayed formula of ethanol?",
+     "opts": [
+      "C₂H₅OH",
+      "CH₃ – CH₂ – OH",
+      "H–C(H)(H)–C(H)(H)–OH",
+      "H–C(H)(H)–C(H)(H)–O–H"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 5)",
+     "q": "Select the general formula of alkyne family.",
+     "opts": [
+      "CₙH₂ₙ₊₁",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₋₁"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (21.1)",
+     "q": "What is the difference between saturated and unsaturated hydrocarbons?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (21.2)",
+     "q": "Write down the structural formula of Butan-2-ol.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (21.3)",
+     "q": "Why is ethylamine CH₃ – CH₂ – NH₂ called an organic compound?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (21.6)",
+     "q": "Give IUPAC name to CH₃ – CH₂ – CH₂ – CH₃",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (21.1)",
+     "q": "Why the members of a homologous series have similar chemical properties?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (21.2)",
+     "q": "How are the properties of 2-methylpropane different from n-butane, both containing the same number of carbon atoms?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (21.1)",
+     "q": "What is an organic compound? How organic compounds are classified based on the type of carbon chain present in them?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (21.2)",
+     "q": "Explain structural formula giving examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (21.3)",
+     "q": "Write down five characteristics of a homologous series.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 22: Hydrocarbons (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 1)",
+     "q": "Which of the following compounds is expected to give addition reaction?",
+     "opts": [
+      "CH₃–CH₃",
+      "CH₂ = CH₂",
+      "CH₄",
+      "CH₃–CH₂–CH₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 3)",
+     "q": "Indicate the type of the following reaction. CH₄ + 2O₂ ⟶ CO₂ + 2H₂O",
+     "opts": [
+      "Substitution",
+      "Oxidation",
+      "Reduction",
+      "Addition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 4)",
+     "q": "Which species acts as a reducing agent in the reaction between ethene and KMnO₄?",
+     "opts": [
+      "H₂O",
+      "CH₂ = CH₂",
+      "KMnO₄",
+      "NaOH"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 5)",
+     "q": "The product which will be formed when propene reacts with bromine molecule.",
+     "opts": [
+      "1,2-Dibromopropane",
+      "1,1-Dibromopropane",
+      "2,3-Dibromopropane",
+      "1,3-Dibromopropane"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 7)",
+     "q": "The molecule eliminated in the following reaction is: CH₃ – CH₂ – Br + KOH —(Ethanol)⟶ CH₂ = CH₂ + KBr + H₂O",
+     "opts": [
+      "Br₂",
+      "H₂",
+      "HBr",
+      "H₂O"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (22.1)",
+     "q": "Give two examples of addition reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (22.3)",
+     "q": "How ethene is oxidized by cold aqueous solution of potassium permanganate?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (22.4)",
+     "q": "Differentiate between elimination and addition reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (22.5)",
+     "q": "Name the starting materials used to generate oxyacetylene flame.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (22.6)",
+     "q": "How can an alkene be identified?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (22.1)",
+     "q": "What is the difference between the terms dehydration and dehydrohalogenation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (22.2)",
+     "q": "You have got two test tubes A and B containing a saturated and unsaturated compound (Alkene). How will you identify the two?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (22.3)",
+     "q": "Why is oxyacetylene flame so hot?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (22.4)",
+     "q": "Do you expect ethyne to decolourize a cold solution of KMnO₄?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (22.5)",
+     "q": "How do chlorine and hydrogen chloride add to ethene?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (22.1)",
+     "q": "Describe two methods of preparation for ethene.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (22.4)",
+     "q": "Explain with examples the cracking of alkanes.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (22.5)",
+     "q": "Give uses of acetylene.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 23: Monohydroxy Alkanes or Alcohols (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 24,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 1)",
+     "q": "Which conditions are considered best for the fermentation of glucose?",
+     "opts": [
+      "35 °C, fresh yeast, absence of oxygen",
+      "45 °C, yeast",
+      "45 °C, absence of oxygen",
+      "35 °C, fresh yeast"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 2)",
+     "q": "Which catalyst other than H₃PO₄ can also be used for hydration of alkenes?",
+     "opts": [
+      "NaOH",
+      "H₂SO₄",
+      "CH₃COOH",
+      "Ni"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 3)",
+     "q": "Alcohol which has the maximum heat of combustion is:",
+     "opts": [
+      "CH₃CH₂CH₂OH",
+      "CH₃CH₂OH",
+      "CH₃OH",
+      "CH₃CH₂CH₂CH₂OH"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 6)",
+     "q": "Which is the correct name of the following alcohol: CH₃–CH(OH)–CH₂–CH(CH₃)–CH₃",
+     "opts": [
+      "2-Methylpentan-4-ol",
+      "4-Methylpentan-2-ol",
+      "Hexan-2-ol",
+      "Hexan-4-ol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (23.4)",
+     "q": "Give any two disadvantages of fermentation reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (23.5)",
+     "q": "Write the conditions involved in the hydration of ethene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (23.1)",
+     "q": "How ethanol is obtained as a by-product in sugar industry?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (23.2)",
+     "q": "Why do we get relatively impure alcohol in the fermentation process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (23.3)",
+     "q": "How do properties of ethyl alcohol help us to utilize it as fuel?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (23.1)",
+     "q": "Give a comparison of fermentation reaction and catalytic hydration of ethene for the preparation of ethanol.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (23.2)",
+     "q": "Describe the preparation of ethanol by fermentation process.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 24: Carboxylic Acids (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 23,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 1)",
+     "q": "Identify the ester functional group:",
+     "opts": [
+      "–COOR",
+      "–COOH",
+      ">C = O",
+      "–CH₂–OH"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 2)",
+     "q": "During the oxidation of ethanol by acidified KMnO₄, which element is reduced?",
+     "opts": [
+      "K",
+      "O",
+      "Mn",
+      "H"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 3)",
+     "q": "Fermentation of foodstuff in the presence of acetic acid bacteria needs a sufficient supply of oxygen. What is the role of oxygen in this process?",
+     "opts": [
+      "It enhances the reactivity of bacteria",
+      "It oxidizes ethanol which is formed during the reaction",
+      "It inhibits the destruction of bacteria",
+      "It inhibits the oxidation of acetic acid"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 6)",
+     "q": "Which substances will react to produce CH₃ – CH₂ – CH₂–COOC₂H₅?",
+     "opts": [
+      "CH₃CH₂CH₂COOH and CH₃OH",
+      "CH₃CH₂COOH and CH₃CH₂OH",
+      "CH₃CH₂CH₂COOH and CH₃CH₂OH",
+      "CH₃CH₂CH₂CH₂COOH and CH₃OH"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 7)",
+     "q": "What is the formula of ester formed by the reaction of methanol with propanoic acid?",
+     "opts": [
+      "CH₃COOCH₂CH₃",
+      "CH₃CH₂COCH₃",
+      "CH₃CH₂COOCH₃",
+      "CH₃CH₂OCOCH₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (24.1)",
+     "q": "What is an esterification reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (24.2)",
+     "q": "Name an oxidizing agent used to oxidize alcohols.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (24.3)",
+     "q": "Why sufficient oxygen is provided during fermentation to prepare acetic acid from ethanol?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (24.1)",
+     "q": "How does ethanol react with propanoic acid?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (24.1)",
+     "q": "Explain fermentation reaction which is used to prepare acetic acid on commercial scale.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (24.4)",
+     "q": "Explain the reactions of carboxylic acids with metals and carbonates.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 25: Biochemistry (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 45,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 1)",
+     "q": "Functional groups present in fructose are:",
+     "opts": [
+      "Hydroxyl and aldehyde",
+      "Hydroxyl and Ketone",
+      "Hydroxyl and ester",
+      "Hydroxyl and amide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 2)",
+     "q": "Which functional group is present in a fat?",
+     "opts": [
+      "Carboxyl group",
+      "Ester group",
+      "Carbonyl group",
+      "Hydroxyl group"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 3)",
+     "q": "Which function is not performed by proteins in our body?",
+     "opts": [
+      "They serve as chemical messengers.",
+      "They serve as storage of energy-rich fuel.",
+      "They store genetic information.",
+      "They serve as catalysts for biochemical reactions."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 4)",
+     "q": "Which functional groups react to produce a peptide linkage in proteins?",
+     "opts": [
+      "Carboxyl group and hydroxyl group",
+      "Carboxyl group and amino group",
+      "Hydroxyl group and amino group",
+      "Ester group and amino group"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (25.1)",
+     "q": "What is the difference between glucose and fructose?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (25.2)",
+     "q": "Give two examples of denaturation of proteins.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (25.4)",
+     "q": "What is the role of enzymes in our body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (25.5)",
+     "q": "Which commercial products are obtained from oils and fats?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (25.1)",
+     "q": "What is the function of DNA?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (25.2)",
+     "q": "Write down three important functions played by of proteins in our body.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (25.3)",
+     "q": "Fatty acids serve as building blocks of lipids just like amino acids are for proteins. Comment on this statement.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (25.5)",
+     "q": "Write down the names of two polymeric carbohydrates.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (25.1)",
+     "q": "What are the sources of fructose, maltose and lactose?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (25.2)",
+     "q": "Draw open chain structures of glucose and fructose.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (25.3)",
+     "q": "Construct peptide linkage and explain the structure of a polypeptide.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (25.4)",
+     "q": "What are DNA and RNA? Describe the role played by them in our body.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (25.5)",
+     "q": "Compare the roles played by carbohydrates, proteins and lipids in our body.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 26: Polymers (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 34,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 1)",
+     "q": "Which of the following polymer is a synthetic polymer?",
+     "opts": [
+      "Starch",
+      "Cellulose",
+      "Animal fat",
+      "Polyester"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 2)",
+     "q": "Which polymer has an amide linkage?",
+     "opts": [
+      "Polyester",
+      "Polyamide",
+      "Polyethene",
+      "Polystyrene"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 3)",
+     "q": "Identify an ester linkage:",
+     "opts": [
+      "R–C(=O)–O–R",
+      "R–C(=O)–R",
+      "R–C(=O)–O–NH–R",
+      "R–C(=O)–NH–R"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 4)",
+     "q": "The structure of the monomer of the following polymer is: [–CH₂–CH(OCOCH₃)–]ₙ",
+     "opts": [
+      "CH₂=CH₂",
+      "CH₂= CH₂–CH₃",
+      "CH₂=CH–OCOCH₃",
+      "CH₂=CH–CO – O – CH₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A — Multiple Choice Questions (MCQ 7)",
+     "q": "Which of the following polymers is obtained by condensation polymerization?",
+     "opts": [
+      "Polyvinyl chloride",
+      "Polystyrene",
+      "Polyamide",
+      "Polyethene"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (26.1)",
+     "q": "Give two examples each of addition polymers and condensation polymers.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (26.2)",
+     "q": "How polymers are useful for us?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (26.5)",
+     "q": "Draw the structures of the following polymers. (a) Polypropylene",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B — Short Answer Questions (26.5)",
+     "q": "Draw the structures of the following polymers. (b) Polystyrene",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (26.3)",
+     "q": "What is the role of catalyst in addition polymerization?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (26.4)",
+     "q": "Deduce the monomer from the following addition polymers. (i) [–CH₂–CH(Cl)–]ₙ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C — Constructed Response Questions (26.4)",
+     "q": "Deduce the monomer from the following addition polymers. (ii) [–CH₂–CH(CN)–]ₙ",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (26.1)",
+     "q": "How is PET formed? Can you recycle this polymer?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (26.2)",
+     "q": "Differentiate between addition and condensation polymerizations.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D — Descriptive Questions (26.3)",
+     "q": "Write down reactions alongwith the conditions to prepare polyamide and polyester.",
+     "marks": 5
     }
    ]
   }

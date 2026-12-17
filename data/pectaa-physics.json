@@ -9,12 +9,12 @@
    "questions": [
     {
      "type": "mcq",
-     "q": "The coefficient of linear expansion of gold, in K^-1, is:",
+     "q": "The coefficient of linear expansion of gold, in K⁻¹, is:",
      "opts": [
-      "1.93×10^-5",
-      "1.3×10^-5",
-      "8.6×10^-5",
-      "0.4×10^-5"
+      "1.93×10⁻⁵",
+      "1.3×10⁻⁵",
+      "8.6×10⁻⁵",
+      "0.4×10⁻⁵"
      ],
      "marks": 1
     },
@@ -137,7 +137,7 @@
     },
     {
      "type": "long",
-     "q": "An aluminium rod is 2.0 m long. Its temperature rises by 50 °C. Calculate the increase in length. Use α = 2.4 × 10^-5 K^-1.",
+     "q": "An aluminium rod is 2.0 m long. Its temperature rises by 50 °C. Calculate the increase in length. Use α = 2.4 × 10⁻⁵ K⁻¹.",
      "marks": 4
     }
    ]
@@ -412,7 +412,7 @@
     },
     {
      "type": "long",
-     "q": "A source makes 120 complete oscillations in 4.0 s. The wave speed is 15 m s^-1. Calculate the frequency and wavelength.",
+     "q": "A source makes 120 complete oscillations in 4.0 s. The wave speed is 15 m s⁻¹. Calculate the frequency and wavelength.",
      "marks": 4
     },
     {
@@ -552,12 +552,12 @@
     },
     {
      "type": "long",
-     "q": "A sound wave in air travels at 340 m s^-1 and has a frequency of 100 Hz. Calculate its wavelength and time period.",
+     "q": "A sound wave in air travels at 340 m s⁻¹ and has a frequency of 100 Hz. Calculate its wavelength and time period.",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Calculate the frequency of a sound wave of speed 340ms^-1 and wavelength 2.0m. (Example 13.1)",
+     "q": "Calculate the frequency of a sound wave of speed 340 m s⁻¹ and wavelength 2.0m. (Example 13.1)",
      "marks": 4
     }
    ]
@@ -593,10 +593,10 @@
      "type": "mcq",
      "q": "Speed of light in air is approximately:",
      "opts": [
-      "3.0×10^8ms^-1",
-      "4×10^9ms^-1",
-      "4×10^14ms^-1",
-      "3×10^7ms^-1"
+      "3.0×10⁸ m s⁻¹",
+      "4×10⁹ m s⁻¹",
+      "4×10¹⁴ m s⁻¹",
+      "3×10⁷ m s⁻¹"
      ],
      "marks": 1
     },
@@ -711,10 +711,10 @@
      "type": "mcq",
      "q": "The number of electrons in one coulomb charge is equal to:",
      "opts": [
-      "6.25×10^18",
-      "1.6×10^-19",
+      "6.25×10¹⁸",
+      "1.6×10⁻¹⁹",
       "Zero",
-      "6.2×10^21"
+      "6.2×10²¹"
      ],
      "marks": 1
     },
@@ -755,9 +755,9 @@
      "type": "mcq",
      "q": "Electric field experienced by an electron of hydrogen atom from the nucleus is of the order of:",
      "opts": [
-      "10^11NC^-1",
-      "10^10NC^-1",
-      "10^9NC^-1",
+      "10¹¹ N C⁻¹",
+      "10¹⁰ N C⁻¹",
+      "10⁹ N C⁻¹",
       "None of these"
      ],
      "marks": 1
@@ -766,9 +766,9 @@
      "type": "mcq",
      "q": "SI unit of electric intensity is:",
      "opts": [
-      "Nm^-1",
-      "NC^-1",
-      "Nm^-2",
+      "Nm⁻¹",
+      "NC⁻¹",
+      "Nm⁻²",
       "Nm"
      ],
      "marks": 1
@@ -837,7 +837,7 @@
     },
     {
      "type": "long",
-     "q": "Two positive point charges of 2 μC and 4 μC are 0.30 m apart. Calculate the force between them and state its nature. Use k = 9.0 × 10^9 N m^2 C^-2.",
+     "q": "Two positive point charges of 2 μC and 4 μC are 0.30 m apart. Calculate the force between them and state its nature. Use k = 9.0 × 10⁹ N m² C⁻².",
      "marks": 4
     }
    ]
@@ -972,12 +972,12 @@
     },
     {
      "type": "long",
-     "q": "A potential difference of 12 V is applied across a^6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
+     "q": "A potential difference of 12 V is applied across a 6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "A potential difference of 18 V is applied across a^6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
+     "q": "A potential difference of 18 V is applied across a 6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
      "marks": 4
     }
    ]
@@ -1431,7 +1431,7 @@
     },
     {
      "type": "mcq",
-     "q": "In E = mc^2, c represents the:",
+     "q": "In E = mc², c represents the:",
      "opts": [
       "Specific latent heat",
       "Speed of sound in air",
@@ -1442,7 +1442,7 @@
     },
     {
      "type": "mcq",
-     "q": "In the equation E = mc^2, what happens to E if m is doubled?",
+     "q": "In the equation E = mc², what happens to E if m is doubled?",
      "opts": [
       "It doubles",
       "It halves",
@@ -1478,9 +1478,9 @@
      "q": "Einstein’s equation that relates matter and energy is:",
      "opts": [
       "E = mc",
-      "E = m^2c",
-      "E = mc^2",
-      "E = mc^3"
+      "E = m²c",
+      "E = mc²",
+      "E = mc³"
      ],
      "marks": 1
     },
@@ -1532,7 +1532,7 @@
     },
     {
      "type": "long",
-     "q": "Explain Einstein’s equation E=mc^2 and its significance. How does this equation relate to nuclear reactions?",
+     "q": "Explain Einstein’s equation E=mc² and its significance. How does this equation relate to nuclear reactions?",
      "marks": 4
     },
     {
@@ -1689,12 +1689,12 @@
    "questions": [
     {
      "type": "mcq",
-     "q": "The coefficient of linear expansion of brass, in K^-1, is:",
+     "q": "The coefficient of linear expansion of brass, in K⁻¹, is:",
      "opts": [
-      "2.4×10^-5",
-      "1.9×10^-5",
-      "1.7×10^-5",
-      "1.2×10^-5"
+      "2.4×10⁻⁵",
+      "1.9×10⁻⁵",
+      "1.7×10⁻⁵",
+      "1.2×10⁻⁵"
      ],
      "marks": 1
     },
@@ -1864,10 +1864,10 @@
      "type": "mcq",
      "q": "A wave has a frequency of 10 Hz and a wavelength of 2 m. Its speed is:",
      "opts": [
-      "2 m s^-1",
-      "20 m s^-1",
-      "5 m s^-1",
-      "10 m s^-1"
+      "2 m s⁻¹",
+      "20 m s⁻¹",
+      "5 m s⁻¹",
+      "10 m s⁻¹"
      ],
      "marks": 1
     },
@@ -1957,7 +1957,7 @@
     },
     {
      "type": "long",
-     "q": "A sound wave in air travels at 340 m s^-1 and has a frequency of 120 Hz. Calculate its wavelength and time period.",
+     "q": "A sound wave in air travels at 340 m s⁻¹ and has a frequency of 120 Hz. Calculate its wavelength and time period.",
      "marks": 4
     }
    ]
@@ -1971,10 +1971,10 @@
      "type": "mcq",
      "q": "Speed of light in air is approximately:",
      "opts": [
-      "3.0×10^8ms^-1",
-      "4×10^9ms^-1",
-      "4×10^14ms^-1",
-      "3×10^7ms^-1"
+      "3.0×10⁸ m s⁻¹",
+      "4×10⁹ m s⁻¹",
+      "4×10¹⁴ m s⁻¹",
+      "3×10⁷ m s⁻¹"
      ],
      "marks": 1
     },
@@ -2037,9 +2037,9 @@
      "type": "mcq",
      "q": "An electron in a hydrogen atom experiences an electric intensity in the order of:",
      "opts": [
-      "10^9NC^-1",
-      "10^11NC^-1",
-      "10^10NC^-1",
+      "10⁹ N C⁻¹",
+      "10¹¹ N C⁻¹",
+      "10¹⁰ N C⁻¹",
       "None of these"
      ],
      "marks": 1
@@ -2237,7 +2237,7 @@
     },
     {
      "type": "long",
-     "q": "A potential difference of 24 V is applied across a^6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
+     "q": "A potential difference of 24 V is applied across a 6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
      "marks": 4
     }
    ]
@@ -2411,7 +2411,7 @@
     },
     {
      "type": "mcq",
-     "q": "In E = mc^2, c represents the:",
+     "q": "In E = mc², c represents the:",
      "opts": [
       "Speed of sound in air",
       "Speed of light in vacuum",
@@ -2444,7 +2444,7 @@
     },
     {
      "type": "mcq",
-     "q": "In E = mc^2, which unit is used for mass in the SI system?",
+     "q": "In E = mc², which unit is used for mass in the SI system?",
      "opts": [
       "Joule",
       "Kilogram",
@@ -2455,7 +2455,7 @@
     },
     {
      "type": "mcq",
-     "q": "In the equation E = mc^2, the SI unit of E is:",
+     "q": "In the equation E = mc², the SI unit of E is:",
      "opts": [
       "Watt",
       "Joule",
@@ -2512,7 +2512,7 @@
     },
     {
      "type": "long",
-     "q": "A mass of 2 μg is completely converted into energy. Calculate the energy released. Use c = 3.0 × 10^8 m s^-1.",
+     "q": "A mass of 2 μg is completely converted into energy. Calculate the energy released. Use c = 3.0 × 10⁸ m s⁻¹.",
      "marks": 4
     },
     {
@@ -2829,8 +2829,8 @@
      "opts": [
       "IR",
       "I/R",
-      "I^2R",
-      "IR^2"
+      "I²R",
+      "IR²"
      ],
      "marks": 1
     },
@@ -2902,7 +2902,7 @@
     },
     {
      "type": "mcq",
-     "q": "In E = mc^2, c represents the:",
+     "q": "In E = mc², c represents the:",
      "opts": [
       "Speed of light in vacuum",
       "Electric charge",
@@ -2916,9 +2916,9 @@
      "q": "Einstein’s equation that relates matter and energy is:",
      "opts": [
       "E = mc",
-      "E = m^2c",
-      "E = mc^2",
-      "E = mc^3"
+      "E = m²c",
+      "E = mc²",
+      "E = mc³"
      ],
      "marks": 1
     },
@@ -3060,7 +3060,7 @@
     },
     {
      "type": "long",
-     "q": "(a) An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 18 V AC. Calculate the secondary voltage and identify the type of transformer. (b) A coil consisting of 50 tightly wound turns experiences a change in magnetic flux from 0.3 Wb to 0.8 over a time interval of 0.4 s. Determine the average induced electromotive force (e.m.f.) generated in the coil during this time. (Numerical Problem)^0.4s 0.8Wb 0.3Wb50",
+     "q": "(a) An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 18 V AC. Calculate the secondary voltage and identify the type of transformer. (b) A coil consisting of 50 tightly wound turns experiences a change in magnetic flux from 0.3 Wb to 0.8 over a time interval of 0.4 s. Determine the average induced electromotive force (e.m.f.) generated in the coil during this time. (Numerical Problem)⁰.4s 0.8Wb 0.3Wb50",
      "marks": 9
     },
     {
@@ -3329,17 +3329,17 @@
     },
     {
      "type": "long",
-     "q": "(a) Calculate the energy needed to melt 0.3 kg of ice at 0 °C. Use a specific latent heat of fusion of 3.34 × 10^5 J kg^-1. (b) A sound wave in air travels at 340 m s^-1 and has a frequency of 160 Hz. Calculate its wavelength and time period.",
+     "q": "(a) Calculate the energy needed to melt 0.3 kg of ice at 0 °C. Use a specific latent heat of fusion of 3.34 × 10⁵ J kg⁻¹. (b) A sound wave in air travels at 340 m s⁻¹ and has a frequency of 160 Hz. Calculate its wavelength and time period.",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) Describe the magnetic field of a current-carrying solenoid. Draw the field lines and explain what happens when the current is reversed. (b) Two positive point charges of 4 μC and 4 μC are 0.30 m apart. Calculate the force between them and state its nature. Use k = 9.0 × 10^9 N m^2 C^-2. [math lines: J kg^-110^5×3.34 kg0.3 C°0)(.5]",
+     "q": "(a) Describe the magnetic field of a current-carrying solenoid. Draw the field lines and explain what happens when the current is reversed.\n(b) Two positive point charges of 4 μC and 4 μC are 0.30 m apart. Calculate the force between them and state its nature. Use k = 9.0 × 10⁹ N m² C⁻².",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) Draw the symbols and truth tables of AND and OR gates. Explain how the outputs differ when one input is 1 and the other is 0. 01 OR AND)(.7 (b) A mass of 4 μg is completely converted into energy. Calculate the energy released. Use c = 3.0 × 10^8 m s^-1.",
+     "q": "(a) Draw the symbols and truth tables of AND and OR gates. Explain how the outputs differ when one input is 1 and the other is 0. (b) A mass of 4 μg is completely converted into energy. Calculate the energy released. Use c = 3.0 × 10⁸ m s⁻¹.",
      "marks": 9
     }
    ]
@@ -3603,17 +3603,17 @@
     },
     {
      "type": "long",
-     "q": "(a) Explain how a sea breeze forms during the day and a land  breeze forms at night. (b) A wave has a frequency of 160 Hz and a wavelength of 0.4 m0.4 Hz160 m. Calculate its speed and time period.",
+     "q": "(a) Explain how a sea breeze forms during the day and a land breeze forms at night. (b) A wave has a frequency of 160 Hz and a wavelength of 0.4. Calculate its speed and time period.",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) A convex lens has a focal length of 40 cm. Convert its focal cm40 length to metres and calculate its power in dioptres. (b) A potential difference of 42 V is applied across a^6 Ω V42 Ω6)(resistor. Calculate the current through the resistor and the electrical power it dissipates.",
+     "q": "(a) A convex lens has a focal length of 40 cm. Convert its focal length to metres and calculate its power in dioptres. (b) A potential difference of 42 V is applied across a 6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) Explain what background radiation is. Describe two natural  sources and one artificial source. (b) An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 36 V AC. Calculate the secondary voltage and identify the type of transformer. 1st Term Assessment",
+     "q": "(a) Explain what background radiation is. Describe two natural sources and one artificial source. (b) An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 36 V AC. Calculate the secondary voltage and identify the type of transformer.",
      "marks": 9
     }
    ]
@@ -3649,10 +3649,10 @@
      "type": "mcq",
      "q": "A wave has a frequency of 10 Hz and a wavelength of 2 m. Its speed is:",
      "opts": [
-      "2 m s^-1",
-      "20 m s^-1",
-      "5 m s^-1",
-      "10 m s^-1"
+      "2 m s⁻¹",
+      "20 m s⁻¹",
+      "5 m s⁻¹",
+      "10 m s⁻¹"
      ],
      "marks": 1
     },
@@ -3877,17 +3877,17 @@
     },
     {
      "type": "long",
-     "q": "(a) Explain how a sea breeze forms during the day and a land  breeze forms at night. (b) Calculate the energy needed to melt 0.75 kg of ice at 0 °C. kg0.75 C°0)(Use a specific latent heat of fusion of 3.34 × 10^5 J kg^-1.",
+     "q": "(a) Explain how a sea breeze forms during the day and a land breeze forms at night. (b) Calculate the energy needed to melt 0.75 kg of ice at 0 °C. Use a specific latent heat of fusion of 3.34 × 10⁵ J kg⁻¹.",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) A wave has a frequency of 200 Hz and a wavelength of 0.4 m0.4 Hz200 m. Calculate its speed and time period. (b) A sound wave in air travels at 340 m s^-1 and has a m s^-1340 frequency of 220 Hz. Calculate its wavelength and time period.",
+     "q": "(a) A wave has a frequency of 200 Hz and a wavelength of 0.4. Calculate its speed and time period. (b) A sound wave in air travels at 340 m s⁻¹ and has a frequency of 220 Hz. Calculate its wavelength and time period.",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) Calculate the energy needed to melt 0.2 kg of ice at 0 °C. kg0.2 C°0)(7 Use a specific latent heat of fusion of 3.34 × 10^5 J kg^-1. (b) A wave has a frequency of 220 Hz and a wavelength of 0.4 m0.4 Hz220 m. Calculate its speed and time period. 2nd Term Assessment",
+     "q": "(a) Calculate the energy needed to melt 0.2 kg of ice at 0 °C. Use a specific latent heat of fusion of 3.34 × 10⁵ J kg⁻¹. (b) A wave has a frequency of 220 Hz and a wavelength of 0.4. Calculate its speed and time period.",
      "marks": 9
     }
    ]
@@ -4151,18 +4151,1518 @@
     },
     {
      "type": "long",
-     "q": "(a) Explain how a sea breeze forms during the day and a land  breeze forms at night. (b) A wave has a frequency of 260 Hz and a wavelength of 0.4 m0.4 Hz260 m. Calculate its speed and time period.",
+     "q": "(a) Explain how a sea breeze forms during the day and a land breeze forms at night. (b) A wave has a frequency of 260 Hz and a wavelength of 0.4. Calculate its speed and time period.",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) A convex lens has a focal length of 20 cm. Convert its focal cm20 length to metres and calculate its power in dioptres. (b) Two positive point charges of 8 μC and 4 μC are 0.30 m m0.30 μC4 μC8)(apart. Calculate the force between them and state its nature. Use k = 9.0 × 10^9 N m^2 C^-2.",
+     "q": "(a) A convex lens has a focal length of 20 cm. Convert its focal length to metres and calculate its power in dioptres. (b) Two positive point charges of 8 μC and 4 μC are 0.30 m apart. Calculate the force between them and state its nature. Use k = 9.0 × 10⁹ N m² C⁻².",
      "marks": 9
     },
     {
      "type": "long",
-     "q": "(a) A sound wave in air travels at 340 m s^-1 and has a m s^-1340 frequency of 260 Hz. Calculate its wavelength and time period. (b) A potential difference of 12 V is applied across a^6 Ω V12 Ω6)(resistor. Calculate the current through the resistor and the electrical power it dissipates.",
+     "q": "(a) A sound wave in air travels at 340 m s⁻¹ and has a frequency of 260 Hz. Calculate its wavelength and time period. (b) A potential difference of 12 V is applied across a 6 Ω resistor. Calculate the current through the resistor and the electrical power it dissipates.",
      "marks": 9
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 10: Thermal Physics (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 70,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "10.1 When the temperature of a rod of copper is increased, its length:",
+     "opts": [
+      "remains the same",
+      "increases",
+      "decreases",
+      "becomes double"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "10.2 The amount by which unit length of a material increases when the temperature is raised to 1°C, is called the coefficient of:",
+     "opts": [
+      "cubic expansion",
+      "volume expansion",
+      "linear expansion",
+      "none of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "10.1 What factors influence the thermal expansion of solids?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "10.2 What is latent heat of fusion?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "10.3 How do different materials exhibit varying thermal expansion behaviours?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "10.5 What is latent heat of vaporization, and how is it calculated?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "10.1 Why do bridges need expansion joints but glass jars with metal lids do not, even though both experience temperature changes? Discuss in terms of the nature of thermal expansion.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "10.4 When a piece of ice melts, the temperature does not increase even though heat is supplied. Where does the energy go, and why is this important in phase change?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "10.5 Why do electric transmission wires sag in summer and tighten in winter?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "10.1 How does thermal expansion differ between solids, liquids, and gases? Provide examples to illustrate these differences.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "10.2 What are some practical consequences of thermal expansion in everyday life, such as in construction materials or household appliances?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "10.3 What is latent heat, and why is it important in phase transitions like melting and vaporization?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "10.4 Why do solids, liquids, and gases expand when heated? Explain with examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — F. Numerical Problems",
+     "q": "10.1 A metal rod of length 1 m expands by 0.02 m when heated from 20 °C to 120 °C. Calculate its coefficient of linear expansion.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — F. Numerical Problems",
+     "q": "10.2 A container holds 1 litre of water at 20 °C. What will be its volume at 80 °C, assuming water's coefficient of volume expansion is 2.1×10⁻⁴ per °C?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — F. Numerical Problems",
+     "q": "10.3 A steel rod initially measures 2 m at 20 °C. If its coefficient of linear expansion is 1.2×10⁻⁵ °C⁻¹, what will be its length at 100 °C?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — F. Numerical Problems",
+     "q": "10.4 A steel bridge expands by 5 cm on a hot summer day. If the bridge originally spanned 100 m, what is the temperature change?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — F. Numerical Problems",
+     "q": "10.7 Calculate the heat required to completely vaporize 1 kg of water at 100 °C. (Latent heat of vaporization of water = 2.26×10⁶ J kg⁻¹)",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 11: Transfer of Thermal Energy (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 39,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "11.1 Which method of heat transfer requires direct contact between particles?",
+     "opts": [
+      "Convection",
+      "Radiation",
+      "Conduction",
+      "Evaporation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "11.2 What causes convection currents in liquids and gases?",
+     "opts": [
+      "The continuous movement of particles in all directions",
+      "The rising of warm regions and sinking of cooler regions",
+      "The conduction of heat through the medium",
+      "The reflection of heat waves"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "11.3 The natural phenomenon caused by convection currents is:",
+     "opts": [
+      "earthquakes",
+      "land and sea breezes",
+      "magnetic fields",
+      "solar eclipses"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "11.6 What is the role of the greenhouse effect in Earth's temperature regulation?",
+     "opts": [
+      "It allows all heat to escape into space",
+      "It blocks heat from entering the atmosphere",
+      "It traps heat to maintain a stable temperature",
+      "It causes immediate cooling of Earth's surface"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "11.2 Why does heat travel faster in metals compared to non-metals?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "11.3 How does convection transfer heat in liquids and gases?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "11.4 What natural phenomenon causes land and sea breezes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "11.5 How do birds and gliders take advantage of convection currents?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "11.8 How does the greenhouse effect help regulate Earth's temperature?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "11.3 Why is convection not possible in solids, and how do convection currents in liquids and gases compensate for their poor thermal conductivity?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "11.4 How do birds like eagles and gliders manage to stay aloft without flapping their wings for hours? Explain the scientific principle involved.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "11.1 Describe how convection occurs in fluids. How do convection currents contribute to natural phenomena such as sea breezes and wind patterns?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "11.3 Discuss the role of the greenhouse effect in regulating Earth's temperature. What are the potential consequences of an enhanced greenhouse effect due to human activities?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "11.5 Analyze how uneven heating of Earth's surface leads to the formation of convection currents and influence with patterns.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 12: Waves (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 62,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "12.1 The direction of vibration in a longitudinal wave is:",
+     "opts": [
+      "at right angles to the wave direction",
+      "in circular motion",
+      "opposite to the wave direction",
+      "in the same direction as the wave travels"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "12.2 Which part of a transverse wave carry the lowest point?",
+     "opts": [
+      "Crest",
+      "Compression",
+      "Rarefaction",
+      "Trough"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "12.3 Which of the following wave type requires a medium to travel?",
+     "opts": [
+      "X-rays",
+      "Light waves",
+      "Radiowaves",
+      "Sound waves"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "12.4 The property of a wave which indicates how much energy it carries is:",
+     "opts": [
+      "crest",
+      "amplitude",
+      "wavelength",
+      "speed"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "12.5 A wave front is:",
+     "opts": [
+      "the distance between two crests",
+      "a region of high pressure in a wave",
+      "a line joining points that vibrate in phase",
+      "the outer edge of a wave medium"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "12.1 What do waves transfer from one place to another?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "12.2 Name any two examples of mechanical waves.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "12.3 Which type of wave can travel through vacuum?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "12.4 What is the difference between transverse and longitudinal waves?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "12.5 What is meant by wavelength?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "12.6 Write the definition of frequency.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "12.2 A student shakes one end of a rope and observes waves move along it. What kind of wave is this, and how do the particles move?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "12.3 How does the amplitude of a wave relate to the energy it carries? Give an example to support your answer.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "12.1 Explain how waves transfer energy without transferring matter. Give examples from daily life.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "12.2 Describe the difference between mechanical and electromagnetic waves with suitable examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "12.3 What are transverse and longitudinal waves? Explain each with the help of diagrams and examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "12.1 The wavelength of a wave is 2 metres and its frequency is 5 Hz. What is the speed of the wave?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "12.2 A wave travels at a speed of 300 m s⁻¹ and has a wavelength of 3 metres. Calculate its frequency.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "12.3 A sound wave has a frequency of 250 Hz and a speed of 340 m s⁻¹. Find its wavelength.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "12.4 A wave has a frequency of 50 Hz. How much time does it take to complete one wave?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 13: Sound (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 66,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "13.1 What is required for the production of sound?",
+     "opts": [
+      "A vacuum",
+      "Vibrations of a medium",
+      "Only air",
+      "Light waves"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "13.3 An example of a longitudinal wave is:",
+     "opts": [
+      "light wave",
+      "water wave",
+      "sound wave",
+      "radiowave"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "13.4 In which medium does sound travel the fastest?",
+     "opts": [
+      "Gases",
+      "Liquids",
+      "Solids",
+      "Vacuum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "13.5 What is the approximate speed of sound in air?",
+     "opts": [
+      "150 m s⁻¹",
+      "330–350 m s⁻¹",
+      "500 m s⁻¹",
+      "1,000 m s⁻¹"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "13.7 For a normal person, the audible frequency range for sound waves lies between:",
+     "opts": [
+      "10 Hz and 10 kHz",
+      "20 Hz and 20 kHz",
+      "25 Hz and 25 kHz",
+      "30 Hz and 30 kHz"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "13.1 How does the medium affect the speed of sound?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "13.3 What factors influence the loudness of sound?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "13.5 What is ultrasound, how is it used in medicine?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "13.1 Why does a tuning fork placed on a wooden table produce a louder sound than when held in the air? What does this tell us about the role of surface area in sound propagation?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "13.2 If sound needs a medium to travel, how does the bell jar experiment prove this requirement? What happens when air is removed, and why?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "13.4 Why do voices of men sound deeper than those of women or children, even when they are speaking at the same intensity? Explain using the relationship between frequency and pitch.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "13.1 What is the approximate speed of sound in air, and what factors affect it?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "13.2 Why does sound travel faster in solids than in liquids and gases? Explain.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "13.3 How do amplitude and frequency, affect the quality of sound? Explain.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "13.6 What are infrasound and ultrasound, and how are they used in different applications?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "13.1 At a particular temperature, the speed of sound in air is 333 m s⁻¹. If the wavelength of a sound wave is 3 cm, calculate the frequency of the sound wave. Is this frequency in the audible range of the human ear?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "13.2 A clock chimes 48 times in 1 minute. Calculate the frequency and period of the chimes.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "13.3 A car horn emits a sound with a wavelength of 0.5 m. If the speed of sound in air is 340 m s⁻¹, calculate the frequency of the sound produced by the car's horn.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "13.4 A wave travels with a speed of 500 m s⁻¹ and has a wavelength of 2 metres. Calculate the time period of the wave.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 14: Light (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 63,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "14.1 What type of image is always formed by a convex mirror?",
+     "opts": [
+      "Real and inverted",
+      "Virtual and diminished",
+      "Real and magnified",
+      "Virtual and magnified"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "14.4 A ray of light travelling from water to air bends:",
+     "opts": [
+      "toward the normal",
+      "away from the normal",
+      "at 90° to the normal",
+      "parallel to the normal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "14.7 Which of the following phenomenon explains why a pencil appears bent when partially immersed in water?",
+     "opts": [
+      "Reflection",
+      "Diffraction",
+      "Refraction",
+      "Interference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "14.1 What happens when light passes from air to water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "14.2 Define refractive index. What is the refractive index of air and water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "14.4 Describe briefly how a convex lens forms a real or virtual image.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "14.5 How does the power of a lens relate to its focal length?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "14.6 Write Snell's law and define the terms used in the equation.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "14.1 When a pencil is partially dipped in water, it appears bent or broken. What principle of light explains this phenomenon, and how does it relate to changes in speed?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "14.1 Explain the terms; normal, angle of incidence and angle of reflection in the context of light reflection. Provide a diagram to illustrate these terms.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "14.5 What is long-sightedness? Discuss its causes.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.1 The speed of light in water is 2.25 × 10⁸ m s⁻¹. Calculate the refractive index of water.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.3 A beam of light in air hits a glass slab at an incidence angle of 40°. Find the angle of refraction inside the glass.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.4 A ray of light travels from air into an unknown liquid. The angle of incidence in air is 45°, and the angle of refraction in the liquid is 30°. Calculate the refractive index of the liquid.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.7 An object is placed 15.0 cm in front of a convex mirror, forming a virtual image 7.5 cm behind the mirror. What is the focal length of the mirror?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.8 An object 30 cm tall is located 10.5 cm from a concave mirror with focal length 16 cm. (a) Where is the image located?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.8 An object 30 cm tall is located 10.5 cm from a concave mirror with focal length 16 cm. (b) How high is it?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "14.9 An object is placed at 30 cm to the left of a concave lens with focal length −15 cm. Find the image distance and describe the image.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 15: Electrostatics (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 63,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "15.3 What happens when two unlike charges are brought close to each other?",
+     "opts": [
+      "They attract",
+      "They repel",
+      "They neutralize each other",
+      "Nothing happens"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise — A. Multiple Choice Questions",
+     "q": "15.4 According to Coulomb's law, what happens to the attraction of two oppositely charged objects as their distance of separation increases?",
+     "opts": [
+      "Decreases",
+      "Increases",
+      "Remains unchanged",
+      "Cannot be determined"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "15.1 State Coulomb's law of electrostatics and write its mathematical form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "15.2 What is an electric field?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise — B. Short Answer Questions",
+     "q": "15.5 What happens when like charges and unlike charges are brought close to each other?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "15.1 Why do some materials gain electrons while others lose electrons when rubbed together? What property of the materials determines this behaviour?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "15.2 A charged comb attracts small pieces of paper, but after some time, the paper pieces fall off. Why does this happen?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — C. Constructed Response Questions",
+     "q": "15.4 If we rub a balloon on our dry hair and place it near a thin stream of water, the water bends toward the balloon. What does this tell us about the Nature of water molecules?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "15.1 Discuss the working of a gold leaf electroscope. How can it be used to determine the nature and magnitude of charge on a body?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "15.2 How does Coulomb's law help in understanding the interaction between charged particles? What factors affect the force between them?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — D. Comprehensive Questions",
+     "q": "15.3 Explain the concept of electric field intensity. How can the electric field of a point charge and a parallel plate capacitor be represented using field lines?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "15.1 A positive test charge of 25 μC is placed in an electric field. The force on it is 0.500 N. What is the magnitude of the electric field at the location of the test charge?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "15.2 Two point charges, q₁ = 8 μC and q₂ = 4 μC, are placed at a distance of 120 cm. What will be the Coulomb's force between them? Also, find the nature of the force.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "15.3 Two identical charges repel each other with a force of 0.2 N when they are 9 cm apart. Find the force between them when they are 3 cm apart.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "15.4 A point charge q = 10 μC is placed in air. Calculate the electric field strength at a distance of 0.5 metres from the charge.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise — E. Numerical Problems",
+     "q": "15.6 Two small equally charged metal spheres repel each other with a force of 0.5 N when placed 3 cm apart in the air. Calculate the charge on each sphere.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 16: Electricity (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 54,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A 16.1",
+     "q": "The direction of conventional current is:",
+     "opts": [
+      "from negative to positive terminal",
+      "from positive to negative terminal",
+      "in both directions at the same time",
+      "it does not have a fixed direction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 16.2",
+     "q": "What type of electric current flows in one direction only?",
+     "opts": [
+      "Alternating current",
+      "Direct current",
+      "Induced current",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 16.3",
+     "q": "The device used to measure electric current:",
+     "opts": [
+      "voltmeter",
+      "ammeter",
+      "ohmmeter",
+      "wattmeter"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 16.4",
+     "q": "What is the function of an electromotive force (e.m.f.) source in a circuit?",
+     "opts": [
+      "To reduce resistance in the circuit",
+      "To provide energy to drive charges through the circuit",
+      "To store electrical energy for later use",
+      "To convert electrical energy into mechanical energy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 16.5",
+     "q": "The relationship between voltage, current, and resistance is:",
+     "opts": [
+      "V = IR",
+      "V = I/R",
+      "V = I²R",
+      "V = R/I"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 16.1",
+     "q": "How does an ammeter measure electric current?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 16.2",
+     "q": "What is the main difference between direct current and alternating current?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 16.3",
+     "q": "Define electromotive force (e.m.f.).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 16.4",
+     "q": "State Ohm's law and define resistivity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 16.6",
+     "q": "How does temperature affect the resistance of a conductor?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 16.1",
+     "q": "Why is it important that an ammeter has very low resistance and is connected in series, while a voltmeter has very high resistance and is connected in parallel? What would happen if they were connected incorrectly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 16.2",
+     "q": "If a copper wire is replaced with an aluminum wire of the same dimensions, how would the current and power consumption change in the same circuit? Explain using the concept of resistivity.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 16.1",
+     "q": "Explain the concept of electric current. How is it related to the movement of charges, and how is it measured in a circuit?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 16.2",
+     "q": "Define electromotive force (e.m.f.) and potential difference. How does a battery create a potential difference, and what is the role of e.m.f. in maintaining the flow of current?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 16.3",
+     "q": "State and explain Ohm's law. How does the resistance of a conductor affect the flow of current, and how can Ohm's law be applied in practical electrical circuits?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 16.5",
+     "q": "What is meant by resistivity of a material? How does it depend on the material, and what role does temperature play in changing the resistivity of conductors and semiconductors?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 16.1",
+     "q": "A charge of 25 coulombs passes through a circuit in 10 seconds. Calculate the current flowing through the circuit.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 16.4",
+     "q": "Four 1.5 V batteries are connected in series in a flashlight. Determine the total electromotive force (e.m.f.) supplied to the circuit.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 16.5",
+     "q": "A circuit has a 5 A current passing through a 7 Ω resistor. Calculate the power dissipated in the resistor and the energy consumed in 10 minutes.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 17: Electromagnetism (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 34,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A 17.1",
+     "q": "Which statement is true about the magnetic poles?",
+     "opts": [
+      "Unlike poles repel",
+      "Like poles attract",
+      "Magnetic poles do not affect each other",
+      "A single magnetic pole does not exist"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 17.4",
+     "q": "The two main layers of the Earth's core that contribute to the generation of the magnetic field are:",
+     "opts": [
+      "crust and mantle",
+      "inner core and outer core",
+      "lithosphere and asthenosphere",
+      "troposphere and stratosphere"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 17.5",
+     "q": "What does a steady electric current in a conductor generate around it?",
+     "opts": [
+      "Electric field",
+      "Light",
+      "Magnetic field",
+      "Sound waves"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 17.6",
+     "q": "What happens to the magnetic field direction when the direction of the current is reversed?",
+     "opts": [
+      "The magnetic field remains unchanged",
+      "The magnetic field also reverses direction",
+      "The magnetic field becomes stronger",
+      "The magnetic field disappears"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 17.1",
+     "q": "What is the direction of the magnetic field around a straight current carrying wire?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 17.2",
+     "q": "What happens to the magnetic field if the magnitude of the current in a wire is increased?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 17.4",
+     "q": "What rule determines the direction of force on a current-carrying conductor placed in a magnetic field? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 17.6",
+     "q": "What is the source of the Earth's magnetic field according to the theory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 17.1",
+     "q": "Why does a magnetic field form around a conductor when current flows through it, but not when the current is OFF? What does this reveal about the nature of electricity and magnetism?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 17.1",
+     "q": "How is a magnetic field created around a current-carrying wire, and what factors affect its strength?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 17.2",
+     "q": "Explain the concept of the right-hand grip rule and how it helps determine the direction of the magnetic field around a current-carrying conductor.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 17.3",
+     "q": "Describe an experiment that demonstrates the magnetic field produced by a current-carrying conductor using a compass or iron filings.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 17.4",
+     "q": "Discuss the theory behind the Earth's magnetic field and the role of the Earth's molten core in generating it.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 18: Electromagnetic Induction and Electromagnetic Waves (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 43,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A 18.1",
+     "q": "What happens to the induced e.m.f. in a coil if the rate of change of the magnetic field increases?",
+     "opts": [
+      "Decreases",
+      "Remains the same",
+      "Increases",
+      "Becomes zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 18.4",
+     "q": "Light can be considered as massless particles called:",
+     "opts": [
+      "electrons",
+      "protons",
+      "photons",
+      "neutrons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 18.5",
+     "q": "In a transformer, energy is transferred from the primary coil to the secondary coil through:",
+     "opts": [
+      "direct electrical connection",
+      "a magnetic field in the iron core",
+      "electrons flowing through the core",
+      "heat conduction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 18.1",
+     "q": "What is the direction of induced current in Lenz's law?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 18.5",
+     "q": "What is a transformer and on what principle does it work?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 18.1",
+     "q": "If a magnet is moved quickly into a coil, a larger e.m.f. is induced. Why does speed affect the magnitude of the induced current?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 18.2",
+     "q": "Why is an iron core used in transformers instead of wood or plastic? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 18.4",
+     "q": "Why can a transformer work only on alternating current and not on direct current?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 18.1",
+     "q": "Describe how Lenz's Law supports the law of conservation of energy. Give one real-life example to support your explanation.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 18.2",
+     "q": "Compare step-up and step-down transformers. Include the difference in number of turns, voltage output, and where is each used.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 18.1",
+     "q": "A coil consisting of 50 tightly wound turns experiences a change in magnetic flux from 0.3 Wb to 0.8 Wb over a time interval of 0.4 s. Determine the average induced electromotive force (e.m.f.) generated in the coil during this time.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 18.3",
+     "q": "A transformer has 500 primary turns and 100 secondary turns. If the primary voltage is 220 V, find: (a) secondary voltage",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 18.3",
+     "q": "A transformer has 500 primary turns and 100 secondary turns. If the primary voltage is 220 V, find: (b) is this a step-up or step-down transformer?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 18.4",
+     "q": "A step-up transformer has a turns ratio of 2:100. If an alternating voltage of 25 V is applied to the primary coil, what will be the secondary voltage?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 19: Electronics (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 36,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A 19.1",
+     "q": "A diode allows current to flow in:",
+     "opts": [
+      "both directions",
+      "neither direction",
+      "one direction only",
+      "random directions"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 19.2",
+     "q": "What is the primary function of a light-emitting diode?",
+     "opts": [
+      "To block current in both directions",
+      "To emit light when current passes in one direction",
+      "To amplify electrical signals",
+      "To convert light into electrical energy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 19.3",
+     "q": "The output of a two inputs NOR gate is '1', when:",
+     "opts": [
+      "A is '1' and B is '0'",
+      "A is '0' and B is '1'",
+      "both A and B are '0'",
+      "both A and B are '1'"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 19.4",
+     "q": "The output of a NAND gate is '0', when:",
+     "opts": [
+      "both of its inputs are '0'",
+      "both of its inputs are '1'",
+      "any of its inputs is '0'",
+      "any of its inputs is '1'"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 19.1",
+     "q": "What is the function of a semiconductor diode?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 19.2",
+     "q": "What happens when a diode is forward biased?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 19.3",
+     "q": "What is the function of an LED?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 19.4",
+     "q": "Why does an LED emit light when current passes through it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 19.1",
+     "q": "Why would a diode be damaged if it is connected in reverse bias with a very high voltage? What does this tell us about the diode's physical limits?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 19.2",
+     "q": "What makes an LED glow brighter or dimmer depending on the voltage applied? How is this property used in adjustable display brightness?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 19.1",
+     "q": "Explain how the depletion region of a diode changes in forward and reverse bias. What effect does this have on current flow?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 19.2",
+     "q": "Describe how an LED produces light. Also explain how the type of semiconductor material affects the colour of the light.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 19.4",
+     "q": "What are logic gates? Describe the working of NAND and OR gates with the help of truth tables and circuit symbols.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 19.5",
+     "q": "How does a NOR gate work, and how can it be used to build other basic logic gates?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 20: Atomic and Nuclear Physics (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 43,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A 20.3",
+     "q": "Which type of radiation is positively charged and consists of two protons and two neutrons?",
+     "opts": [
+      "Alpha (α)",
+      "Beta (β)",
+      "Gamma (γ)",
+      "Neutron emission"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 20.4",
+     "q": "The process by which an unstable nucleus emits radiation and transforms into a more stable nucleus is called:",
+     "opts": [
+      "nuclear fusion",
+      "nuclear fission",
+      "radioactive decay",
+      "isotopic exchange"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 20.5",
+     "q": "Nuclear fission involves:",
+     "opts": [
+      "combining light nuclei to form heavier ones",
+      "splitting heavy atomic nuclei into smaller ones",
+      "absorbing gamma radiation to increase stability",
+      "none of the above"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 20.6",
+     "q": "What does Einstein's equation; E = mc²; explain?",
+     "opts": [
+      "The energy released in chemical reactions",
+      "The equivalence of mass and energy",
+      "The rate of radioactive decay",
+      "The conversion of mass into momentum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 20.3",
+     "q": "How does alpha radiation differ from beta radiation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 20.4",
+     "q": "What is the primary energy source of the Sun and other stars?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 20.5",
+     "q": "Name the equation proposed by Einstein that relates energy and mass.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 20.6",
+     "q": "What is the principle behind carbon dating and its applications?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 20.7",
+     "q": "Define nuclear fusion with an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 20.2",
+     "q": "Imagine a new radioactive element is discovered. How could scientists estimate its half-life without waiting thousands of years?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 20.5",
+     "q": "What is the difference between nuclear fission and nuclear fusion in terms of process and energy release?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 20.2",
+     "q": "Explain Einstein's equation; E = mc², and its significance. How does this equation relate to nuclear reactions?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 20.5",
+     "q": "Explain how carbon dating uses carbon-14 to estimate the age of artifacts. Discuss its reliability, considering the influence of carbon-14's half-life?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 20.2",
+     "q": "A fossil is found to have 25% of the carbon-14 compared to a living sample. How old is the fossil?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 20.5",
+     "q": "In a nuclear reaction, 4 μg of mass is converted into energy. Find the energy.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise E 20.6",
+     "q": "In 420 days, one-eighth of polonium (Po) remains un-decayed. Calculate the half-life of polonium?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 21: Space and Environment (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 25,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A 21.4",
+     "q": "Which of the following gas contributes the most to global warming?",
+     "opts": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 21.6",
+     "q": "A major cause of rising sea levels is:",
+     "opts": [
+      "increased volcanic activity",
+      "the Earth moving closer to the Sun",
+      "melting glaciers and ice sheets",
+      "decreased solar radiation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A 21.7",
+     "q": "A significant source of background radiation is:",
+     "opts": [
+      "oxygen in the air",
+      "cosmic rays from space",
+      "sound waves in the atmosphere",
+      "light from the Sun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 21.3",
+     "q": "Explain how global warming increases the intensity of hurricanes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 21.4",
+     "q": "What is background radiation, and what are its natural sources?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 21.5",
+     "q": "Name three safety measures used to handle radioactive materials safely.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B 21.8",
+     "q": "What is the primary cause of rising sea levels due to global warming?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 21.4",
+     "q": "Compare the ways radiation, conduction, and convection each contribute to geothermal activity. Why is convection considered the primary driver of tectonic plate motion?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise C 21.5",
+     "q": "Explain why background radiation is always present in our environment and how cosmic and terrestrial sources balance each other despite fluctuations in human activity.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 21.4",
+     "q": "What are the major sources of background radiation, and how does human activities contribute to it?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise D 21.5",
+     "q": "Explain how radiation exposure can be harmful and describe three key safety measures used to minimize its risks.",
+     "marks": 5
     }
    ]
   }

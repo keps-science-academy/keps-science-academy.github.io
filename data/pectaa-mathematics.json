@@ -9,7 +9,7 @@
    "questions": [
     {
      "type": "mcq",
-     "q": "i^2 + i^4 =?",
+     "q": "i² + i⁴ =?",
      "opts": [
       "-1",
       "0",
@@ -75,12 +75,12 @@
     },
     {
      "type": "short",
-     "q": "Express 3 - √-7 in the form a + bi.",
+     "q": "Express 3 - √(−7) in the form a + bi.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: (-i)^-19",
+     "q": "Simplify: (-i)⁻¹⁹",
      "marks": 2
     },
     {
@@ -100,12 +100,12 @@
     },
     {
      "type": "short",
-     "q": "Find the modulus of the following complex number: 5 - 5 i [math lines: 3 4 / 5]",
+     "q": "Find the modulus of the following complex number: (3)/(5) − (4)/(5)i",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the real and imaginary parts of the following number: (4 - 5i)^-1",
+     "q": "Find the real and imaginary parts of the following number: (4 - 5i)⁻¹",
      "marks": 2
     },
     {
@@ -120,7 +120,7 @@
     },
     {
      "type": "short",
-     "q": "Simplify: i^37",
+     "q": "Simplify: i³⁷",
      "marks": 2
     },
     {
@@ -135,7 +135,7 @@
     },
     {
      "type": "long",
-     "q": "Find the real and imaginary parts of the following complex number. (3 + 2i)^-1",
+     "q": "Find the real and imaginary parts of the following complex number. (3 + 2i)⁻¹",
      "marks": 4
     }
    ]
@@ -147,7 +147,7 @@
    "questions": [
     {
      "type": "mcq",
-     "q": "If b^2 - 4ac = 0, what can be said about the roots of ax 2 + bx + c = 0, a ≠ 0?",
+     "q": "If b² - 4ac = 0, what can be said about the roots of ax² + bx + c = 0, a ≠ 0?",
      "opts": [
       "Unequal",
       "Irrational",
@@ -158,7 +158,7 @@
     },
     {
      "type": "mcq",
-     "q": "The product of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "q": "The product of the roots of 3x² + 5x - 12 = 0 is:",
      "opts": [
       "- 4",
       "3",
@@ -169,7 +169,7 @@
     },
     {
      "type": "mcq",
-     "q": "The sum of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "q": "The sum of the roots of 3x² + 5x - 12 = 0 is:",
      "opts": [
       "5/3",
       "- 5/ 3",
@@ -180,7 +180,7 @@
     },
     {
      "type": "mcq",
-     "q": "The solution set of 3x^2 - 9 = 0 is:",
+     "q": "The solution set of 3x² - 9 = 0 is:",
      "opts": [
       "{3}",
       "{±3}",
@@ -191,7 +191,7 @@
     },
     {
      "type": "mcq",
-     "q": "What is the discriminant of x^2 + 5x - 5 = 0?",
+     "q": "What is the discriminant of x² + 5x - 5 = 0?",
      "opts": [
       "- 20",
       "20",
@@ -213,22 +213,22 @@
     },
     {
      "type": "short",
-     "q": "Solve by factorization. x^2 + 3x - 28 = 0",
+     "q": "Solve by factorization. x² + 3x - 28 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve by completing the square. (1 + x) - (3 - x) = 35, x ≠ -1, 3 [math lines: 1 1 6 / (1 + x)]",
+     "q": "Solve by completing the square. 1/(1 + x) − 1/(3 − x) = (6)/(35), x ≠ −1, 3",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following quadratic equation by factorization: x^2 - x - 6 = 0",
+     "q": "Solve the following quadratic equation by factorization: x² - x - 6 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following quadratic equation by completing the square: 12x^2 + 7x = 12",
+     "q": "Solve the following quadratic equation by completing the square: 12x² + 7x = 12",
      "marks": 2
     },
     {
@@ -238,12 +238,12 @@
     },
     {
      "type": "short",
-     "q": "Find the condition for the roots of ax 2 + bx + c = 0 to be reciprocals of each other.",
+     "q": "Find the condition for the roots of ax² + bx + c = 0 to be reciprocals of each other.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find a quadratic equation whose roots are twice the corresponding roots of x^2 - px + q = 0.",
+     "q": "Find a quadratic equation whose roots are twice the corresponding roots of x² - px + q = 0.",
      "marks": 2
     },
     {
@@ -253,7 +253,7 @@
     },
     {
      "type": "short",
-     "q": "Examine the nature of roots of the following quadratic equation: 2x^2 + 4x + 5 = 0",
+     "q": "Examine the nature of roots of the following quadratic equation: 2x² + 4x + 5 = 0",
      "marks": 2
     },
     {
@@ -268,12 +268,12 @@
     },
     {
      "type": "long",
-     "q": "Use the quadratic formula to solve the following equation. (x - 4) + (x - 3) = 3, x ≠ 4, 3 + = [math lines: (x + 4) (x - 2) 19 / (x - 4) (x - 3)^3]",
+     "q": "Use the quadratic formula to solve the following equation. (x + 4)/(x − 4) + (x − 2)/(x − 3) = (19)/(3), x ≠ 4, 3",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "If the equation x^2 + 2(1 + k)x + k^2 = 0 has equal roots, then find the value of k. [math lines: (x + 4) (x - 2) 19]",
+     "q": "If the equation x² + 2(1 + k)x + k² = 0 has equal roots, then find the value of k.",
      "marks": 4
     }
    ]
@@ -285,29 +285,29 @@
    "questions": [
     {
      "type": "mcq",
-     "q": "if [a+2 7; 3 3] = [a+2 7; 3 3] then a =?",
+     "q": "if ⎡a + 2⎤ = ⎡7⎤ then a =?\n⎣3⎦     ⎣3⎦",
      "opts": [
       "3",
       "5",
       "6",
-      "3/3/7"
+      "7"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "B = [ ] is a............. matrix. [2 / denominator in stem]",
+     "q": "B = ⎡2⎤ is a ............. matrix.\n⎣3⎦",
      "opts": [
       "Identity",
       "Square",
       "Row",
-      "3/Column"
+      "Column"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "If A^T = -A, then A is a... matrix.",
+     "q": "If Aᵀ = -A, then A is a... matrix.",
      "opts": [
       "Symmetric",
       "Row",
@@ -329,12 +329,12 @@
     },
     {
      "type": "mcq",
-     "q": "If A = [3 1 3; 2 0 2] then order of AT is:",
+     "q": "If A = ⎡3  1  3⎤ then order of Aᵀ is:\n⎣2  0  2⎦",
      "opts": [
-      "3 -by-2",
-      "2 -by-3",
-      "3 -by-3",
-      "2/ 0/ 2/2 -by-2"
+      "3-by-2",
+      "2-by-3",
+      "3-by-3",
+      "2-by-2"
      ],
      "marks": 1
     },
@@ -351,67 +351,67 @@
     },
     {
      "type": "short",
-     "q": "Write the order of the following matrix: C = [matrix rows: 3 5 / 5 6 / 6 1]",
+     "q": "Write the order of the following matrix: C = ⎡3  5⎤\n⎣5  6⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Write the order of the following matrix.E = [4 2] [matrix rows: 8 3 / 6 1 / 6]",
+     "q": "Write the order of the following matrix. E = ⎡6  1⎤\n⎢4  2⎥\n⎣8  3⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Identify the type of the following matrix.E = [0] [matrix rows: 8 / 6 / 3 0 1]",
+     "q": "Identify the type of the following matrix. E = ⎡6⎤\n⎢0⎥\n⎣8⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Classify the following matrix as a row, column, square or rectangular matrix: G = [1 3 4 ]. [matrix rows: 5 2 -3 / 3 0 1 / 3]",
+     "q": "Classify the following matrix as a row, column, square or rectangular matrix: G = ⎡3  0  1⎤\n⎢1  3  4⎥\n⎣5  2  −3⎦.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the transpose of the following matrix: B = [7] [matrix rows: 6 / 3 / 11 7]",
+     "q": "Find the transpose of the following matrix: B = ⎡3⎤\n⎢7⎥\n⎣6⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Is the following matrix conformable for addition with a^2 × 3 matrix? Give a reason.D = [matrix rows: 2 5 / 11 7 / 1 2 3 0]",
+     "q": "Is the following matrix conformable for addition with a 2 × 3 matrix? Give a reason. D = ⎡11  7⎤\n⎣2  5⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If Y = and Z = then find: Y + 7Z [math lines: 3 4 0 -2 / 3 0 1 2 / 0 -2 3 4]",
+     "q": "If Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦ then find: Y + 7Z",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the additive inverse of the following matrix: S = [matrix rows: 1 0 / 0 1 / 7 21]",
+     "q": "Find the additive inverse of the following matrix: S = ⎡1  0⎤\n⎣0  1⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find whether the following matrix are singular or non-singular: B = 4 2 5 5 [matrix rows: 2 6 / 7 21]",
+     "q": "Find whether the following matrix are singular or non-singular: B = ⎡7  21⎤\n⎣2  6⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "if A =,B = then find: 2A + 3B^7 6 8 8 [math lines: 5 5 4 2 / 8 8 7 6]",
+     "q": "if A = ⎡4  2⎤\n⎣7  6⎦, B = ⎡5  5⎤\n⎣8  8⎦ then find: 2A + 3B",
      "marks": 2
     },
     {
      "type": "long",
-     "q": "Solve by matrix inversion method, if possible: [matrix rows: X - 2y = 9 / 2X + 7y = -4]",
+     "q": "Solve by matrix inversion method, if possible:\nX − 2y = 9\n2X + 7y = −4",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible: [math lines: X + 4y = 4 / 2X - y = 5]",
+     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible:\nX + 4y = 4\n2X − y = 5",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible: [math lines: 3x + 2y = -1 / 5x + 6y = 5]",
+     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible:\n3x + 2y = −1\n5x + 6y = 5",
      "marks": 4
     }
    ]
@@ -439,7 +439,7 @@
       "3x",
       "3x + 4",
       "4",
-      "2x^2 + 3"
+      "2x² + 3"
      ],
      "marks": 1
     },
@@ -448,7 +448,7 @@
      "q": "If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =?",
      "opts": [
       "3x",
-      "5x^2 - 4",
+      "5x² - 4",
       "3x + 4",
       "-3x - 4"
      ],
@@ -459,9 +459,9 @@
      "q": "If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =?",
      "opts": [
       "6x + 2x",
-      "5x^2 + 1",
+      "5x² + 1",
       "x + 1",
-      "6x^2 + 2x"
+      "6x² + 2x"
      ],
      "marks": 1
     },
@@ -478,7 +478,7 @@
     },
     {
      "type": "mcq",
-     "q": "If f(x) = x^3, then f(-2) =?",
+     "q": "If f(x) = x³, then f(-2) =?",
      "opts": [
       "-8",
       "8",
@@ -494,7 +494,7 @@
     },
     {
      "type": "short",
-     "q": "If f(x) = 2 + x and g(x) = 2x^2 - 1, find (f ∘ g)(x), (g ∘ f)(x), (f ∘ f)(x) and (g ∘ g)(x).",
+     "q": "If f(x) = 2 + x and g(x) = 2x² - 1, find (f ∘ g)(x), (g ∘ f)(x), (f ∘ f)(x) and (g ∘ g)(x).",
      "marks": 2
     },
     {
@@ -504,17 +504,17 @@
     },
     {
      "type": "short",
-     "q": "Find f -1 (x) of the following: f(x) = √x - 1, x ≥ 1",
+     "q": "Find f⁻¹(x) of the following: f(x) = √x - 1, x ≥ 1",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Verify that f(f -1 (x)) = f -1 (f(x)) = x: f(x) = x - 6",
+     "q": "Verify that f(f⁻¹(x)) = f -1 (f(x)) = x: f(x) = x - 6",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Without finding f -1 (x), find domain and range of f -1 (x): f(x) = 12x - 3",
+     "q": "Without finding f⁻¹(x), find domain and range of f⁻¹(x): f(x) = 12x - 3",
      "marks": 2
     },
     {
@@ -529,22 +529,22 @@
     },
     {
      "type": "short",
-     "q": "If f(x) = 25 - x^2 and g(x) = 5 + x, then find: f(x). g(x)",
+     "q": "If f(x) = 25 - x² and g(x) = 5 + x, then find: f(x). g(x)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If f(x) = x^3 and g(x) = 14 + 2x, find (f ∘ g)(x).",
+     "q": "If f(x) = x³ and g(x) = 14 + 2x, find (f ∘ g)(x).",
      "marks": 2
     },
     {
      "type": "long",
-     "q": "Solve and express the solution on number line: 1 - 2 |2 x - 5| > -3 [math lines: 3]",
+     "q": "Solve and express the solution on number line: 1 − 2|(3)/(2)x − 5| > −3",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Find f -1 (x), if: f(x) = 2 [math lines: 3-x / 2]",
+     "q": "Find f⁻¹(x), if: f(x) = (3 − x)/(2)",
      "marks": 4
     },
     {
@@ -561,7 +561,7 @@
    "questions": [
     {
      "type": "mcq",
-     "q": "The expression x^2 +4 (2x-1)/(2x-1) is:",
+     "q": "The expression x² +4 (2x-1)/(2x-1) is:",
      "opts": [
       "A polynomial",
       "An algebraic fraction",
@@ -583,12 +583,12 @@
     },
     {
      "type": "mcq",
-     "q": "(x^3 - y^3) ÷ (x - y) in simplified form is:",
+     "q": "(x³ - y³) ÷ (x - y) in simplified form is:",
      "opts": [
-      "x^2 - xy + y^2",
-      "x^2 + xy + y^2",
-      "x^2 - y^2",
-      "x^2 + y^2"
+      "x² - xy + y²",
+      "x² + xy + y²",
+      "x² - y²",
+      "x² + y²"
      ],
      "marks": 1
     },
@@ -596,16 +596,16 @@
      "type": "mcq",
      "q": "Which equation is biquadratic?",
      "opts": [
-      "5x^4 - 19x^2 + 12 = 0",
-      "x^2 - 4 = 0",
-      "x^3 - 8 = 0",
+      "5x⁴ - 19x² + 12 = 0",
+      "x² - 4 = 0",
+      "x³ - 8 = 0",
       "2x + 1 = 0"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "Roots of y^2 - 24y + 128 = 0 are:",
+     "q": "Roots of y² - 24y + 128 = 0 are:",
      "opts": [
       "8, -16",
       "8, 16",
@@ -616,7 +616,7 @@
     },
     {
      "type": "mcq",
-     "q": "Linear factors of 3x^2 + 10x + 3 = 0 are:",
+     "q": "Linear factors of 3x² + 10x + 3 = 0 are:",
      "opts": [
       "(x + 3), (3x + 1)",
       "(x + 3), (3x - 1)",
@@ -627,67 +627,67 @@
     },
     {
      "type": "short",
-     "q": "Reduce the following rational expression to lowest form: 100(a^2 -a^2 b) [math lines: 15a^2 b^2 c]",
+     "q": "Reduce the following rational expression to lowest form: (15a²b²c)/(100(a² − a²b))",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Reduce the following rational expression to lowest form: x^2 -4x-5 [math lines: x^2 -5x]",
+     "q": "Reduce the following rational expression to lowest form: (x² − 5x)/(x² − 4x − 5)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: X-y + y-X X-y [math lines: 3 1]",
+     "q": "Simplify: 3/(X − y) + 1/(y − X)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: X+1 - x+2 - x^2 +3x+2 [math lines: 1 1 2x+3 / X+1]",
+     "q": "Simplify: 1/(X + 1) − 1/(x + 2) − (2x + 3)/(x² + 3x + 2)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: x^2 -x-12 - x^2 +3x+2 [math lines: x+2 x / x^2 -x-12]",
+     "q": "Simplify: (x + 2)/(x² − x − 12) − (x)/(x² + 3x + 2)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: (a+c)^2 - b^2 × (a+c)^2 - c^2 [math lines: (a+b)^2 - c^2 a^2 - (b-c)^2 / (a+c)^2 - b^2]",
+     "q": "Simplify: ((a + b)² − c²)/((a + c)² − b²) × (a² − (b − c)²)/((a + c)² − c²)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation: 5x^4 - 22x^2 + 8 = 0",
+     "q": "Solve the following equation: 5x⁴ - 22x² + 8 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Reduce the following to the lowest form: x^2 -6x+9 [math lines: x^2 -7x+12 / x^2 -6x+9]",
+     "q": "Reduce the following to the lowest form: (x² − 7x + 12)/(x² − 6x + 9)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation: x^4 - 16x^2 + 63 = 0 [math lines: x^2 -7x+12]",
+     "q": "Solve the following equation: x⁴ − 16x² + 63 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation. 4x^4 - 27x^2 + 18 = 0",
+     "q": "Solve the following equation. 4x⁴ - 27x² + 18 = 0",
      "marks": 2
     },
     {
      "type": "long",
-     "q": "Simplify: x^2 -x-20 ÷ { x^2 +4x × }",
+     "q": "Simplify: x² -x-20 ÷ { x² +4x × }",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Simplify: X+1 - x+2 - x^2 +3x+2 [math lines: x^2 -12x+35 / x^2 -x-6 x^3 - 3x^2 x^3 - 5x2 -14x / x^2 -x-20 x^2 -12x+35 / 1 1 2x+3 / X+1]",
+     "q": "Simplify: 1/(X + 1) − 1/(x + 2) − (2x + 3)/(x² + 3x + 2)",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Solve the following equation. 5x^4 - 19x^2 + 12 = 0",
+     "q": "Solve the following equation. 5x⁴ - 19x² + 12 = 0",
      "marks": 4
     }
    ]
@@ -805,7 +805,7 @@
     },
     {
      "type": "short",
-     "q": "Find a unit vector in the direction of a = i+ j [math lines: 5 1 / 3 3]",
+     "q": "Find a unit vector in the direction of a = (5)/(3)i + (1)/(3)j",
      "marks": 2
     },
     {
@@ -1071,7 +1071,7 @@
     },
     {
      "type": "short",
-     "q": "Find the perpendicular distance from the centre to a^10 cm chord of a circle of radius 6 cm.",
+     "q": "Find the perpendicular distance from the centre to a¹⁰ cm chord of a circle of radius 6 cm.",
      "marks": 2
     },
     {
@@ -1086,7 +1086,7 @@
     },
     {
      "type": "long",
-     "q": "A line from the centre of a circle cuts a^10 cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
+     "q": "A line from the centre of a circle cuts a¹⁰ cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
      "marks": 4
     },
     {
@@ -1204,7 +1204,7 @@
     },
     {
      "type": "short",
-     "q": "Express 5 radians in degrees. [math lines: 2π]",
+     "q": "Express (2π)/(5) radians in degrees.",
      "marks": 2
     },
     {
@@ -1602,7 +1602,7 @@
     },
     {
      "type": "mcq",
-     "q": "What is the discriminant of x^2 + 5x - 5 = 0?",
+     "q": "What is the discriminant of x² + 5x - 5 = 0?",
      "opts": [
       "-20",
       "20",
@@ -1613,7 +1613,7 @@
     },
     {
      "type": "mcq",
-     "q": "Product of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "q": "Product of the roots of 3x² + 5x - 12 = 0 is:",
      "opts": [
       "- 4",
       "3",
@@ -1624,7 +1624,7 @@
     },
     {
      "type": "mcq",
-     "q": "If b^2 - 4ac > 0 and is a perfect square, then the roots of ax^2 + bx + c = 0 are:",
+     "q": "If b² - 4ac > 0 and is a perfect square, then the roots of ax² + bx + c = 0 are:",
      "opts": [
       "Equal",
       "Unequal",
@@ -1645,22 +1645,22 @@
     },
     {
      "type": "short",
-     "q": "Find the real and imaginary parts of the following number: (4 - 3i)^-2",
+     "q": "Find the real and imaginary parts of the following number: (4 - 3i)⁻²",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the real and imaginary parts of the following complex number. (5 + 3i)^-1",
+     "q": "Find the real and imaginary parts of the following complex number. (5 + 3i)⁻¹",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following quadratic equation by factorization: x^2 - x - 6 = 0",
+     "q": "Solve the following quadratic equation by factorization: x² - x - 6 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Use the quadratic formula to solve the following equation: 2x^2 - 5x + 3 = 0",
+     "q": "Use the quadratic formula to solve the following equation: 2x² - 5x + 3 = 0",
      "marks": 2
     },
     {
@@ -1670,22 +1670,22 @@
     },
     {
      "type": "short",
-     "q": "Form a quadratic equation with the following roots: 5, 5. [math lines: -7 -6]",
+     "q": "Form a quadratic equation with the following roots: (−7)/(5), (−6)/(5).",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the value of k, given that one root of x^2 - (2k + 4)x + (7k + 1) = 0 is 3.",
+     "q": "Find the value of k, given that one root of x² - (2k + 4)x + (7k + 1) = 0 is 3.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Use the quadratic formula to solve the following equation. 2x^2 - 7x - 15 = 0",
+     "q": "Use the quadratic formula to solve the following equation. 2x² - 7x - 15 = 0",
      "marks": 2
     },
     {
      "type": "long",
-     "q": "Find the real and imaginary parts of the following complex number. ((3 + 2i)/(4 + 3i))^-1",
+     "q": "Find the real and imaginary parts of the following complex number. ((3 + 2i)/(4 + 3i))⁻¹",
      "marks": 4
     },
     {
@@ -1718,23 +1718,23 @@
     },
     {
      "type": "mcq",
-     "q": "If A = [3 4], B = [7 8] then A + B =?",
+     "q": "B = ⎡2⎤ is a ............. matrix.\n⎣3⎦",
      "opts": [
-      "[21 32]",
-      "[24 28]",
-      "[10 12]",
-      "[11 11]"
+      "Identity",
+      "Square",
+      "Row",
+      "Column"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "If A = [3 1 3; 2 0 2] then order of At is:",
+     "q": "If A = ⎡3  1  3⎤ then order of Aᵀ is:\n⎣2  0  2⎦",
      "opts": [
-      "3 -by-2",
-      "2 -by-3",
-      "3 -by-3",
-      "2/ 0/ 2/2 -by-2"
+      "3-by-2",
+      "2-by-3",
+      "3-by-3",
+      "2-by-2"
      ],
      "marks": 1
     },
@@ -1754,7 +1754,7 @@
      "q": "If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =?",
      "opts": [
       "3x",
-      "5x^2 - 4",
+      "5x² - 4",
       "3x + 4",
       "-3x - 4"
      ],
@@ -1773,32 +1773,32 @@
     },
     {
      "type": "short",
-     "q": "If = then find the values of a, b, c and d. b-1 d+4 6 4 [math lines: a+2 c-3 5 8 / b-1 d+4 6 4 / 1 6]",
+     "q": "If ⎡a + 2  c − 3⎤\n⎣b − 1  d + 4⎦ = ⎡5  8⎤\n⎣6  4⎦ then find the values of a, b, c and d.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Identify type of the given matrix as row, column, square and rectangular matrix: B = B=[ [matrix rows: 4 1 / 1 6 / 2 3]",
+     "q": "Identify type of the given matrix as row, column, square and rectangular matrix: B = ⎡1  6⎤\n⎣4  1⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the transpose of the following matrix: A = 1 -1 1 2 [matrix rows: 4 5 / 2 3]",
+     "q": "Find the transpose of the following matrix: A = ⎡2  3⎤\n⎣4  5⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If X = and Y = then find: X + Y -2 2 3 4 [math lines: 1 2 1 -1 / 3 4 -2 2 / 1 2 3 2]",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦ and Y = ⎡1  2⎤\n⎣3  4⎦ then find: X + Y",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find AB and BA, if possible: A=,B = [math lines: -1 0 1 -1]",
+     "q": "Find AB and BA, if possible: A = ⎡1  2⎤\n⎣−1  0⎦, B = ⎡3  2⎤\n⎣1  −1⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If A =,B = then find: (A - B)t [math lines: 4 2 5 5 / 7 6 8 8 / 5 5 4 2 / 8 8 7 6]",
+     "q": "If A = ⎡4  2⎤\n⎣7  6⎦, B = ⎡5  5⎤\n⎣8  8⎦ then find: (A − B)ᵗ",
      "marks": 2
     },
     {
@@ -1808,22 +1808,22 @@
     },
     {
      "type": "short",
-     "q": "Find f -1 (x) of the following: f(x) = 2x - 3",
+     "q": "Find f⁻¹(x) of the following: f(x) = 2x - 3",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Without finding f -1 (x), find domain and range of f -1 (x): f(x) = √x - 2, x ≥ 2",
+     "q": "Without finding f⁻¹(x), find domain and range of f⁻¹(x): f(x) = √x - 2, x ≥ 2",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If f(x) = x^3 and g(x) = 14 + 2x, find (f ∘ g)(x).",
+     "q": "If f(x) = x³ and g(x) = 14 + 2x, find (f ∘ g)(x).",
      "marks": 2
     },
     {
      "type": "long",
-     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible: [math lines: 3x + 2y = -1 / 5x + 6y = 5]",
+     "q": "Use Cramer’s rule to solve the following pair of linear equations, if possible:\n3x + 2y = −1\n5x + 6y = 5",
      "marks": 4
     },
     {
@@ -1856,18 +1856,18 @@
     },
     {
      "type": "mcq",
-     "q": "(x^3 - y^3) ÷ (x - y) in simplified form is:",
+     "q": "(x³ - y³) ÷ (x - y) in simplified form is:",
      "opts": [
-      "x^2 - xy + y^2",
-      "x^2 + xy + y^2",
-      "x^2 - y^2",
-      "x^2 + y^2"
+      "x² - xy + y²",
+      "x² + xy + y²",
+      "x² - y²",
+      "x² + y²"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "Roots of y^2 - 24y + 128 = 0 are:",
+     "q": "Roots of y² - 24y + 128 = 0 are:",
      "opts": [
       "8, -16",
       "8, 16",
@@ -1911,27 +1911,27 @@
     },
     {
      "type": "short",
-     "q": "Reduce x^2 + 4x + 4 to lowest terms.",
+     "q": "Reduce x² + 4x + 4 to lowest terms.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: x^2 +x-6 - 2x^2 -7x+6 [math lines: 3x^2 + 6x / 5 1 / x^2 +x-6]",
+     "q": "Simplify: (5)/(x² + x − 6) − (1)/(2x² − 7x + 6)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: × [math lines: (a+b)^2 - c^2 a^2 -(b-c)^2 / (a+c)^2 - b^2 (a+c)^2 - c^2 / (a+c)^2 - b^2]",
+     "q": "Simplify: ((a + b)² − c²)/((a + c)² − b²) × (a² − (b − c)²)/((a + c)² − c²)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation. 5x^4 - 22x^2 + 8 = 0",
+     "q": "Solve the following equation. 5x⁴ - 22x² + 8 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation: 4x^4 - 16x^2 + 15 = 0",
+     "q": "Solve the following equation: 4x⁴ - 16x² + 15 = 0",
      "marks": 2
     },
     {
@@ -1946,7 +1946,7 @@
     },
     {
      "type": "short",
-     "q": "If a = 7i - 3j and b = i + 5 j then find the following vector: 2 a - b [math lines: 3]",
+     "q": "If a = 7i − 3j and b = i + 5j then find the following vector: (3)/(2)a − b",
      "marks": 2
     },
     {
@@ -1961,12 +1961,12 @@
     },
     {
      "type": "long",
-     "q": "Solve the following equation. 4x^4 - 27x^2 + 18 = 0",
+     "q": "Solve the following equation. 4x⁴ - 27x² + 18 = 0",
      "marks": 4
     },
     {
      "type": "long",
-     "q": "Solve the following equation. 5x^4 - 19x^2 + 12 = 0",
+     "q": "Solve the following equation. 5x⁴ - 19x² + 12 = 0",
      "marks": 4
     },
     {
@@ -1996,10 +1996,10 @@
      "type": "mcq",
      "q": "Which expression gives cos γ according to the law of cosines?",
      "opts": [
-      "b^2 + a^2 - c 2/2ab cos α =",
-      "b^2 + a^2 - c 2/2ab cos β =",
-      "b^2 + a^2 - c 2/2ab cos γ =",
-      "a^2 + b^2 + c 2/2ab cos γ ="
+      "b² + a² - c 2/2ab cos α =",
+      "b² + a² - c 2/2ab cos β =",
+      "b² + a² - c 2/2ab cos γ =",
+      "a² + b² + c 2/2ab cos γ ="
      ],
      "marks": 1
     },
@@ -2109,7 +2109,7 @@
     },
     {
      "type": "long",
-     "q": "A line from the centre of a circle cuts a^10 cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
+     "q": "A line from the centre of a circle cuts a¹⁰ cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
      "marks": 4
     }
    ]
@@ -2237,7 +2237,7 @@
     },
     {
      "type": "long",
-     "q": "A minor sector has perimeter 14 cm and area 10 cm^2. Find the radius and central angle in radians.",
+     "q": "A minor sector has perimeter 14 cm and area 10 cm². Find the radius and central angle in radians.",
      "marks": 4
     },
     {
@@ -2419,7 +2419,7 @@
     },
     {
      "type": "mcq",
-     "q": "The type of the equation 2x^2 - x + 1 = 0 is:",
+     "q": "The type of the equation 2x² - x + 1 = 0 is:",
      "opts": [
       "Quadratic",
       "Linear",
@@ -2432,10 +2432,10 @@
      "type": "mcq",
      "q": "3 and 2 are the roots of:",
      "opts": [
-      "x^2 + 5x + 6 = 0",
-      "x^2 + 6x + 5 = 0",
-      "x^2/0 - 5x + 6 =",
-      "x^2 + 6x - 5 = 0"
+      "x² + 5x + 6 = 0",
+      "x² + 6x + 5 = 0",
+      "x²/0 - 5x + 6 =",
+      "x² + 6x - 5 = 0"
      ],
      "marks": 1
     },
@@ -2468,13 +2468,13 @@
       "Rectangular",
       "Identity",
       "Column",
-      "1/0/0/Row"
+      "Row"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "If f(x) = x^3, then f(-2) =?",
+     "q": "If f(x) = x³, then f(-2) =?",
      "opts": [
       "- 8",
       "8",
@@ -2488,7 +2488,7 @@
      "q": "If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =?",
      "opts": [
       "3x",
-      "5x^2 - 4",
+      "5x² - 4",
       "3x + 4",
       "-3x - 4"
      ],
@@ -2499,18 +2499,18 @@
      "q": "If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =?",
      "opts": [
       "6x + 2x",
-      "5x^2 + 1",
+      "5x² + 1",
       "x + 1",
-      "6x^2 + 2x"
+      "6x² + 2x"
      ],
      "marks": 1
     },
     {
      "type": "mcq",
-     "q": "What is the simplified form of x - 2, where x ≠ 2? [x^2 - 4 / denominator in stem]",
+     "q": "What is the simplified form of (x² − 4)/(x − 2), where x ≠ 2?",
      "opts": [
       "x - 2",
-      "x^2 + 2",
+      "x² + 2",
       "x + 2",
       "2x"
      ],
@@ -2518,7 +2518,7 @@
     },
     {
      "type": "mcq",
-     "q": "Lowest form of (18a^2 bc^2)/(12ac) is:",
+     "q": "Lowest form of (18a² bc²)/(12ac) is:",
      "opts": [
       "9ac/6",
       "3abc/2",
@@ -2577,27 +2577,27 @@
     },
     {
      "type": "short",
-     "q": "Solve the following quadratic equation by factorization: x^2 - x - 6 = 0",
+     "q": "Solve the following quadratic equation by factorization: x² - x - 6 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Use the quadratic formula to solve the following equation: x^2 + 11 = 7x",
+     "q": "Use the quadratic formula to solve the following equation: x² + 11 = 7x",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following system of linear equation graphically: [math lines: y = 2x + 2 / 3x + 2y = 4]",
+     "q": "Solve the following system of linear equation graphically:\ny = 2x + 2\n3x + 2y = 4",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Use the quadratic formula to solve the following equation. 2x^2 + 7x = 15",
+     "q": "Use the quadratic formula to solve the following equation. 2x² + 7x = 15",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve by factorization. 6x^2 + 13x - 5 = 0",
+     "q": "Solve by factorization. 6x² + 13x - 5 = 0",
      "marks": 2
     },
     {
@@ -2607,32 +2607,32 @@
     },
     {
      "type": "short",
-     "q": "Simplify each entry of the following matrix: C = [2 × 2 4 - 2]. [matrix rows: 2×3 2-1 / 4+4 3+0 / 3 5 8]",
+     "q": "Simplify each entry of the following matrix: C = ⎡2 × 3  2 − 1⎤\n⎢2 × 2  4 − 2⎥\n⎣4 + 4  3 + 0⎦.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Classify the following matrix as a row, column, square or rectangular matrix: C =. [matrix rows: 0 4 -2 / 3 5 8 / 2 5]",
+     "q": "Classify the following matrix as a row, column, square or rectangular matrix: C = ⎡3  5  8⎤\n⎣0  4  −2⎦.",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the transpose of the following matrix: D = [3 6] 1 -1 1 2 [matrix rows: 4 7 / 2 5]",
+     "q": "Find the transpose of the following matrix: D = ⎡2  5⎤\n⎢3  6⎥\n⎣4  7⎦",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If X = and Y = then find: X + Y -2 2 3 4 [math lines: 1 2 1 -1 / 3 4 -2 2 / 3 8]",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦ and Y = ⎡1  2⎤\n⎣3  4⎦ then find: X + Y",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the value of the following determinant: [matrix rows: 0 2 / 3 8 / 7 3 5 3]",
+     "q": "Find the value of the following determinant: |3  8|\n|0  2|",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "If A =,B = then find: |B| [math lines: 2 1 2 4 / 5 3 7 3 / 2 4 2 1]",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦ then find: |B|",
      "marks": 2
     },
     {
@@ -2647,17 +2647,17 @@
     },
     {
      "type": "short",
-     "q": "If f(x) = x^3, find (f ∘ f)(x).",
+     "q": "If f(x) = x³, find (f ∘ f)(x).",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Reduce the following rational expression to lowest form: acX+cX 2 [math lines: abX+bX 2 / acX+cX 2]",
+     "q": "Reduce the following rational expression to lowest form: (abX + bX²)/(acX + cX²)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Reduce the following rational expression to lowest form: x^3- y^3 x+y x-y [math lines: x^2 +xy-2y^2 / x^3- y^3]",
+     "q": "Reduce the following rational expression to lowest form: (x² + xy − 2y²)/(x³ − y³)",
      "marks": 2
     },
     {
@@ -2667,12 +2667,12 @@
     },
     {
      "type": "short",
-     "q": "Solve the following equation. 4x^4 - 27x^2 + 18 = 0 [math lines: 12x-6y]",
+     "q": "Solve the following equation. 4x⁴ − 27x² + 18 = 0",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation: x^4 - 16x^2 + 63 = 0",
+     "q": "Solve the following equation: x⁴ - 16x² + 63 = 0",
      "marks": 2
     },
     {
@@ -2697,17 +2697,17 @@
     },
     {
      "type": "long",
-     "q": "(a) Simplify: x^2 -x-20 ÷ { x^2+4x × x^2-12x +35 } (b) Solve the following equation. 5x^4 - 19x^2 + 12 = 0 [math lines: x^2 -x-6 x^3 - 3x2 x^3 - 5x2 -14x / x^2 -x-6 x^3 - 3x^2 x^3 - 5x2 -14x / x^2 -x-20 / 15a^2 b^2 c]",
+     "q": "(a) Simplify: (x² − x − 6)/(x² − x − 20) ÷ { (x³ − 3x²)/(x² + 4x) × (x³ − 5x² − 14x)/(x² − 12x + 35) }\n(b) Solve the following equation. 5x⁴ − 19x² + 12 = 0",
      "marks": 8
     },
     {
      "type": "long",
-     "q": "(a) Reduce the following rational expression to lowest form: 100(a^2 -a^2 b) (b) Simplify: x^2-x-12 - x^2 +3x+2",
+     "q": "(a) Reduce the following rational expression to lowest form: 100(a² -a² b) (b) Simplify: x²-x-12 - x² +3x+2",
      "marks": 8
     },
     {
      "type": "long",
-     "q": "(a) Solve the following equation. 5x^4 - 22x^2 + 8 = 0 (b) Simplify: (a+c)^2- b^2 × (a+c)^2 - c^2 [math lines: x+2 x / x^2 -x-12 / (a+b)^2 - c^2 a^2 - (b-c)^2 / (a+c)^2 - b^2]",
+     "q": "(a) Solve the following equation. 5x⁴ − 22x² + 8 = 0\n(b) Simplify: ((a + b)² − c²)/((a + c)² − b²) × (a² − (b − c)²)/((a + c)² − c²)",
      "marks": 8
     },
     {
@@ -3024,7 +3024,7 @@
     },
     {
      "type": "long",
-     "q": "(a) Calculate the area of the following triangle ABC: a = 5.3cm, b = 4.7cm, c = 8.2cm (b) A line from the centre of a circle cuts a^10 cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
+     "q": "(a) Calculate the area of the following triangle ABC: a = 5.3cm, b = 4.7cm, c = 8.2cm (b) A line from the centre of a circle cuts a¹⁰ cm chord at right angle where radius of the circle is 6cm. What is the length from the centre to the chord?",
      "marks": 8
     },
     {
@@ -3067,7 +3067,7 @@
     },
     {
      "type": "mcq",
-     "q": "Sum of the roots of 3x^2 + 5x - 12 = 0 is:",
+     "q": "Sum of the roots of 3x² + 5x - 12 = 0 is:",
      "opts": [
       "5/3",
       "- 5/ 3",
@@ -3078,7 +3078,7 @@
     },
     {
      "type": "mcq",
-     "q": "If A^T = -A, then A is a... matrix.",
+     "q": "If Aᵀ = -A, then A is a... matrix.",
      "opts": [
       "Symmetric",
       "Row",
@@ -3100,7 +3100,7 @@
     },
     {
      "type": "mcq",
-     "q": "The expression x^2 +4 is: [2x-1 / denominator in stem]",
+     "q": "The expression (2x − 1)/(x² + 4) is :",
      "opts": [
       "A polynomial",
       "An algebraic fraction",
@@ -3158,8 +3158,8 @@
      "q": "What is the area of a sector of radius r and central angle θ measured in radians?",
      "opts": [
       "1/2 rθ",
-      "3/2 r^2 θ",
-      "1/2 r^2 θ",
+      "3/2 r² θ",
+      "1/2 r² θ",
       "3/2 rθ"
      ],
      "marks": 1
@@ -3226,17 +3226,17 @@
     },
     {
      "type": "short",
-     "q": "Find the real and imaginary parts of the following complex number. (8 - 3i)^2",
+     "q": "Find the real and imaginary parts of the following complex number. (8 - 3i)²",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Use the quadratic formula to solve the following equation: x^2 + 11 = 7x",
+     "q": "Use the quadratic formula to solve the following equation: x² + 11 = 7x",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the quadratic equation with new roots is greater than by 2 than those of roots x^2 + 9x + 20 = 0.",
+     "q": "Find the quadratic equation with new roots is greater than by 2 than those of roots x² + 9x + 20 = 0.",
      "marks": 2
     },
     {
@@ -3246,12 +3246,12 @@
     },
     {
      "type": "short",
-     "q": "If X =,Y = and Z = then find: 4X - Z -2 2 3 4 0 -2 [math lines: 3 0 1 -1 1 2 / 0 -2 -2 2 3 4 / 10 5]",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦ then find: 4X − Z",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Find the value of the following determinant: [matrix rows: 4 6 / 10 5]",
+     "q": "Find the value of the following determinant: |10  5|\n|4  6|",
      "marks": 2
     },
     {
@@ -3261,17 +3261,17 @@
     },
     {
      "type": "short",
-     "q": "If f(x) = x^3, find (f ∘ f)(x).",
+     "q": "If f(x) = x³, find (f ∘ f)(x).",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Simplify: x^2 -3x+2 - 1-x - x-2 [math lines: 4x^4 5 / x^2 -3x+2]",
+     "q": "Simplify: (4x)/(x² − 3x + 2) − (4)/(1 − x) − (5)/(x − 2)",
      "marks": 2
     },
     {
      "type": "short",
-     "q": "Solve the following equation: 5x^4 - 19x^2 + 12 = 0",
+     "q": "Solve the following equation: 5x⁴ - 19x² + 12 = 0",
      "marks": 2
     },
     {
@@ -3356,17 +3356,17 @@
     },
     {
      "type": "long",
-     "q": "(a) If z1 = 2 + 5i, z2 = 1 - 3i and z3 = 2 + i then verify that: (z1 + z2) + z3 = z1 + (z2 + z3) (b) The formula for the volume of a cone is V = 3 πr^2 h. Make h the subject of the formula, assuming r > 0.",
+     "q": "(a) If z1 = 2 + 5i, z2 = 1 - 3i and z3 = 2 + i then verify that: (z1 + z2) + z3 = z1 + (z2 + z3) (b) The formula for the volume of a cone is V = 3 πr² h. Make h the subject of the formula, assuming r > 0.",
      "marks": 8
     },
     {
      "type": "long",
-     "q": "(a) Use matrix inversion method and Cramer’s rule to solve the following pair of linear equations, if possible: 2x + 6y = -3 (b) Solve and express the solution on number line: 1 - 2 |2 x - 5| > -3 [matrix rows: 1 / x - 6y = -15 / 2x + 6y = -3 / 3]",
+     "q": "(a) Use matrix inversion method and Cramer’s rule to solve the following pair of linear equations, if possible:\nx − 6y = −15\n2x + 6y = −3\n(b) Solve and express the solution on number line: 1 − 2|(3)/(2)x − 5| > −3",
      "marks": 8
     },
     {
      "type": "long",
-     "q": "(a) Solve the following equation. 4x^4 - 27x^2 + 18 = 0 (b) A surveyor spots the top of a tower at an elevation angle of 28°. He is standing 60 metres from the base. Find the height of the tower.",
+     "q": "(a) Solve the following equation. 4x⁴ - 27x² + 18 = 0 (b) A surveyor spots the top of a tower at an elevation angle of 28°. He is standing 60 metres from the base. Find the height of the tower.",
      "marks": 8
     },
     {
@@ -3378,6 +3378,4800 @@
      "type": "long",
      "q": "(a) Draw a circle of radius 1.6 cm and construct two tangents that meet at an angle of 30°. (b) A card is drawn from a standard deck of 52 cards. Find the probability of drawing a king or a jack, and the probability of drawing neither.",
      "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 1: Complex Numbers (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 164,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (i) i⁵",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (ii) i¹⁶",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (iii) (−i)⁻¹⁹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (iv) 27i⁻²⁶",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (v) i¹¹ + i⁵",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (vi) (i⁴ + i³ + i² + i)²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (vii) ((i⁸)/(i⁵))⁻⁵",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Simplify the following: (viii) i¹³ × i²⁹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Write in terms of i: (i) 2 + √−4",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Write in terms of i: (ii) 3 − √−7",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Write in terms of i: (iii) (2)/(5) + (√−16)/(5)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Write in terms of i: (iv) √2 − √−3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Find the values of x and y: (i) (2x + 5) + (y − 3)i = 1 + 2i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Find the values of x and y: (ii) (3x + 2) − (4 − y)i = 5 + 3i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Find the values of x and y: (iii) (2 + i)x + (1 − 2i)y = 3 + 4i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Find the values of x and y: (iv) (1 − i)x + (2 + i)y = 4 − i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.1",
+     "q": "Find the values of x and y: (v) (3x − 1) + (2y − 3)i = 8 + 7i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (i) (2 + 5i) + (3 − 2i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (ii) (16 − 3i) + (9 + 2i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (iii) (9 − 2i) − (7 − 3i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (iv) (11 + 9i) − (9 − 7i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (v) (3 + 4i)(2 − 3i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (vi) (5 − 2i)(3 − 4i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (vii) (3 − 5i) ÷ (2 − 4i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Simplify and write in the form a + bi: (viii) (5 + 2i) ÷ (6 − 3i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Write additive inverse for each complex number: (i) 3 + 2i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Write additive inverse for each complex number: (ii) 4 − 3i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Write additive inverse for each complex number: (iii) 5 − 7i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Write additive inverse for each complex number: (iv) −(2)/(3) + (5)/(4)i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Find multiplicative inverse for each complex number: (i) 4 + 5i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Find multiplicative inverse for each complex number: (ii) 6 + 2i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Find multiplicative inverse for each complex number: (iii) 7 − 3i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "Find multiplicative inverse for each complex number: (iv) √5 − 4i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "If z₁ = 2 + 5i, z₂ = 1 − 3i and z₃ = 2 + i, then verify that (i) z₁ + z₂ = z₂ + z₁",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "If z₁ = 2 + 5i, z₂ = 1 − 3i and z₃ = 2 + i, then verify that (ii) z₁z₂ = z₂z₁",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "If z₁ = 2 + 5i, z₂ = 1 − 3i and z₃ = 2 + i, then verify that (iii) (z₁ + z₂) + z₃ = z₁ + (z₂ + z₃)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "If z₁ = 2 + 5i, z₂ = 1 − 3i and z₃ = 2 + i, then verify that (iv) (z₁z₂)z₃ = z₁(z₂z₃)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.2",
+     "q": "If z₁ = 2 + 5i, z₂ = 1 − 3i and z₃ = 2 + i, then verify that (v) z₁ + (−z₁) = (−z₁) + z₁ = 0",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 1.2",
+     "q": "If ((1 + i)²)/(2 − i) = x + iy, then find the values of x and y.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 1.2",
+     "q": "If (2x + iy)(1 − i) = 4 + 2i, then find the values of x and y.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 1.2",
+     "q": "Find the values of a and b, if (a + bi)(1 + 3i) = −8 + 11i.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.3",
+     "q": "Find the modulus of the following complex numbers: (i) 4 + 3i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.3",
+     "q": "Find the modulus of the following complex numbers: (ii) −5 − 4i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.3",
+     "q": "Find the modulus of the following complex numbers: (iii) (3)/(5) − (4)/(5)i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.3",
+     "q": "Find the modulus of the following complex numbers: (iv) −√2 − √3i",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.3",
+     "q": "If z₁ = 2 + 3i, z₂ = −1 + i, then evaluate: (i) Re(z₁z₂)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.3",
+     "q": "If z₁ = 2 + 3i, z₂ = −1 + i, then evaluate: (ii) Im(z₁z₂)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (i) (8 − 3i)²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (ii) (5 + 3i)⁻¹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (iii) (4 − 5i)⁻¹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (iv) (4 − 3i)⁻²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (v) ((3 + 2i)/(4 + 3i))⁻¹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (vi) ((2 − i)/(2 + i))⁻²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 1.4",
+     "q": "Find the real and imaginary parts of the following complex numbers: (vii) ((1 − 2i)/(1 + i))²",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(i) i² + i⁴ =",
+     "opts": [
+      "−1",
+      "0",
+      "1",
+      "2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(ii) Real part of (2 − 3i)(2 + 3i) is:",
+     "opts": [
+      "−3",
+      "1",
+      "4",
+      "13"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(iii) Imaginary part of (2 − i)(2 + i) is:",
+     "opts": [
+      "0",
+      "1",
+      "7",
+      "9"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(iv) x + iy will be pure imaginary number, when:",
+     "opts": [
+      "y = 0",
+      "x = 0",
+      "i = 0",
+      "x = 0, y = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(v) What is additive inverse of 5 − 2i?",
+     "opts": [
+      "5 + 2i",
+      "−5 − 2i",
+      "5 − 2i",
+      "−5 + 2i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(vi) What is multiplicative inverse of z = 1 + i?",
+     "opts": [
+      "1 − i",
+      "i",
+      "(1)/(2) − (1)/(2)i",
+      "−(1)/(√2) + (1)/(√2)i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(vii) If z = 4 − 3i, then zz̅ =",
+     "opts": [
+      "3",
+      "9",
+      "16",
+      "25"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(viii) Conjugate of 9 − 4i is:",
+     "opts": [
+      "−9 − 4i",
+      "9 + 4i",
+      "9 + 9i",
+      "4 − 9i"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(ix) If z = 4 + 4i, then z + z̅ =",
+     "opts": [
+      "8",
+      "8 + 8i",
+      "8i",
+      "0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 1",
+     "q": "(x) If z = 5 + 4i, then |z| =",
+     "opts": [
+      "9",
+      "25",
+      "41",
+      "√41"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "(i) Is “0” a complex number? Explain.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "(ii) What is the result of multiplying a complex number by its conjugate?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "(iii) State the condition for two complex numbers to be equal.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "Simplify: (i) i³⁷",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "Simplify: (ii) i¹³ × i¹¹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "Simplify: (iii) (−i)⁻⁹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "Simplify: (iv) (3 − 4i)(5 − 6i)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "Simplify: (v) (3 + 4i) ÷ (5 − 7i)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 1",
+     "q": "Find additive and multiplicative inverse of z = 8 + 9i.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "If z₁ = 5 + 4i, z₂ = 3 + 2i, then find (i) z₁z₂",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "If z₁ = 5 + 4i, z₂ = 3 + 2i, then find (ii) (z₁)/(z₂)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "If z₁ = 5 + 4i, z₂ = 3 + 2i, then find (iii) z̅₁z̅₂",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 1",
+     "q": "If z₁ = 5 + 4i, z₂ = 3 + 2i, then find (iv) |z₁z₂|",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 1",
+     "q": "Find real and imaginary parts of z = (2 + 7i)⁻¹.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 1",
+     "q": "Solve (3 − 4i)(a + bi) = 1 + 0i and find the values of a and b.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 1",
+     "q": "Solve the equation for x and y: (3 − 2i)(x + yi) = 2(x − 2yi) + 2i − 1",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 2: Quadratic Equations and Inequalities (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 198,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Write the following quadratic equations in standard form: (i) 3x − 1 = 2x²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Write the following quadratic equations in standard form: (ii) 2x(x + 1) = 4(2x + 3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Write the following quadratic equations in standard form: (iii) 2x² − 4x = 4x + 7",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Write the following quadratic equations in standard form: (iv) 4(3x − 2) = 9x²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Write the following quadratic equations in standard form: (v) 2x + (1)/(x) = 5 − (1)/(x), x ≠ 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Write the following quadratic equations in standard form: (vi) (6x + 6)/(20 − x) = (1)/(x), x ≠ 0, 20",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by factorization method: (i) x² − x − 6 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by factorization method: (ii) x² + 3x − 28 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by factorization method: (iii) 6x² + 13x − 5 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by factorization method: (iv) x² − (3)/(2)x = (9)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by factorization method: (v) (3x − 8)/(x − 2) = (5x − 2)/(x + 5), x ≠ 2, −5",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by factorization method: (vi) (1)/(x − 1) − (1)/(x + 3) = (1)/(35), x ≠ 1, −3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by completing square method: (i) 2x² + 5x + 2 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by completing square method: (ii) x² + x = 42",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by completing square method: (iii) 12x² + 7x = 12",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by completing square method: (iv) (x + 3)/(2x − 7) = (2x − 1)/(x − 3), x ≠ (7)/(2), 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by completing square method: (v) (1)/(1 + x) − (1)/(3 − x) = (6)/(35), x ≠ −1, 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Solve the following quadratic equations by completing square method: (vi) (3x − 1)/(4x + 7) = 1 − (6)/(x + 7), x ≠ (−7)/(4), −7",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Use quadratic formula to solve the following equations: (i) 2x² − 5x + 3 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Use quadratic formula to solve the following equations: (ii) 2x² − 7x − 15 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Use quadratic formula to solve the following equations: (iii) 2x² + 7x = 15",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Use quadratic formula to solve the following equations: (iv) x² + 11 = 7x",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Use quadratic formula to solve the following equations: (v) (x + 4)/(x − 4) + (x − 2)/(x − 3) = 6(1)/(3), x ≠ 4, 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.1",
+     "q": "Use quadratic formula to solve the following equations: (vi) (3x − 3)/(x + 1) = (2x − 1)/(x − 1), x ≠ −1, 1",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Find the points of intersection of the following linear equations with coordinate axes graphically: (i) x + y = 8",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Find the points of intersection of the following linear equations with coordinate axes graphically: (ii) x − y = 1",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Find the points of intersection of the following linear equations with coordinate axes graphically: (iii) x − 2y = 1",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Find the points of intersection of the following linear equations with coordinate axes graphically: (iv) x − 2y + 2 = 0",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Find the points of intersection of the following linear equations with coordinate axes graphically: (v) 5x − 5y = 1",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Solve the following system of linear equations graphically: (i) x + y = 8, 3x − y = 4",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Solve the following system of linear equations graphically: (ii) x − y = 1, x + 2y = 7",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Solve the following system of linear equations graphically: (iii) x − 2y = 1, 2x + y = 2",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Solve the following system of linear equations graphically: (iv) y = 2x + 2, 3x + 2y = 4",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.2",
+     "q": "Solve the following system of linear equations graphically: (v) 3y = 2x + 8, x + y = 1",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Form a quadratic equation whose roots are given below: (i) −4, 9",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Form a quadratic equation whose roots are given below: (ii) 5, −7",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Form a quadratic equation whose roots are given below: (iii) (−7)/(5), (−6)/(5)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Form a quadratic equation whose roots are given below: (iv) (−3)/(2), (7)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Form a quadratic equation whose roots are given below: (v) 3 + √5, 3 − √5",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Form a quadratic equation whose roots are given below: (vi) −2 + √3, −2 − √3",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.3",
+     "q": "Find the quadratic equation with roots exceeding by 2 than those of roots of x² + 9x + 20 = 0.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.3",
+     "q": "Find the equation whose roots are double the roots of x² − px + q = 0.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.3",
+     "q": "Find the condition that roots of ax² + bx + c = 0 should be reciprocals of each other.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Find the value of k, given that one root of x² − (2k + 4)x + (7k + 1) = 0 is 3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.3",
+     "q": "Find the value of m in the equation 2x² + 3x + m = 0 when sum of its roots is equal to double the product of its roots.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.4",
+     "q": "Examine the nature of roots of the following quadratic equations: (i) 3x² − 9x − 2 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.4",
+     "q": "Examine the nature of roots of the following quadratic equations: (ii) x² + 6x + 9 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.4",
+     "q": "Examine the nature of roots of the following quadratic equations: (iii) x² + 4x + 5 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.4",
+     "q": "Examine the nature of roots of the following quadratic equations: (iv) 7x² − 6x − 1 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.4",
+     "q": "Examine the nature of roots of the following quadratic equations: (v) 5x² − 2x + 10 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.4",
+     "q": "Examine the nature of roots of the following quadratic equations: (vi) x² − 8x + 16 = 0",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.4",
+     "q": "For what values of t, the roots of 3x² + x + 9t = 0 are real and unequal?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.4",
+     "q": "If the quadratic equation 16x² + 7px + 49 = 0 has equal roots, then find the values of p.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.4",
+     "q": "If the quadratic equation 4u² + 8u + q = 0 has unequal and real roots, find the possible values for q.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 2.4",
+     "q": "Find the value for m, if the quadratic equation mx² − 8x + 1 = 0 has real and equal roots.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "Make F the subject of the formula, C° = (5)/(9)(F° − 32).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "The formula for finding simple interest is I = PRT. (a) Make P the subject of the formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "The formula for finding simple interest is I = PRT. (b) Make T the subject of the formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "Make ‘a’ the subject of the formula S = 2a + (n − 1)d.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "The volume of a cylinder is given by the formula, V = πr²h. Make ‘h’ the subject of the formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "The area of a trapezoid is A = (1)/(2)h(b₁ + b₂), make h the subject of the formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "If y = mx + c, then make ‘x’ the subject of this equation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "Perimeter (P) of a rectangle is P = 2(ℓ + w), make ℓ as the subject of this formula.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "The equation of a parabola is y² = 4ax, make ‘x’ as a subject of this equation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "If P = S − C, where S is selling price and C is cost price. Make S as subject of the equation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 2.6",
+     "q": "Volume of the cone is V = (1)/(3)πr²h, make ‘h’ as subject of this formula.",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(i) The type of the equation 2x² − x + 1 = 0 is:",
+     "opts": [
+      "quadratic",
+      "linear",
+      "third degree",
+      "Pure quadratic"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(ii) What is the discriminant of x² + 5x − 5 = 0?",
+     "opts": [
+      "−20",
+      "20",
+      "25",
+      "45"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(iii) The solution set of 3x² − 9 = 0 is:",
+     "opts": [
+      "{3}",
+      "{±3}",
+      "{±√3}",
+      "{√3}"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(iv) Sum of the roots of 3x² + 5x − 12 = 0 is:",
+     "opts": [
+      "(5)/(3)",
+      "−(5)/(3)",
+      "(12)/(3)",
+      "(3)/(5)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(v) Product of the roots of 3x² + 5x − 12 = 0 is:",
+     "opts": [
+      "−4",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(vi) What are the roots of (x − 3)(x + 3) = 0?",
+     "opts": [
+      "3, −3",
+      "3, 3",
+      "−3, −3",
+      "9, 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(vii) 3 and 2 are the roots of:",
+     "opts": [
+      "x² + 5x + 6 = 0",
+      "x² + 6x + 5 = 0",
+      "x² − 5x + 6 = 0",
+      "x² + 6x − 5 = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(viii) If b² − 4ac > 0 and is a perfect square, then the roots of ax² + bx + c = 0 are:",
+     "opts": [
+      "equal",
+      "unequal",
+      "imaginary",
+      "irrational"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(ix) If b² − 4ac = 0, then the roots of ax² + bx + c = 0 are:",
+     "opts": [
+      "unequal",
+      "irrational",
+      "imaginary",
+      "equal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 2",
+     "q": "(x) Subject “c” of x − 2c = b is:",
+     "opts": [
+      "x + b",
+      "b − x",
+      "(x − b)/(2)",
+      "(b − x)/(2)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 2",
+     "q": "Solve the following quadratic equations by factorization method, by completing square method and by quadratic formula: (i) 8x² = x + 7",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 2",
+     "q": "Solve the following quadratic equations by factorization method, by completing square method and by quadratic formula: (ii) 2x² − x − 10 = 0",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 2",
+     "q": "Form a quadratic equation whose roots are; 6, (3)/(2).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 2",
+     "q": "Examine the nature of the roots of the following equations: (i) 15x² + 11x + 2 = 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 2",
+     "q": "Examine the nature of the roots of the following equations: (ii) x² − x − 1 = 0",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 2",
+     "q": "If a ball is thrown upward with a velocity v, the maximum height it reaches can be determined by using a formula h = (v²)/(2g). Rearrange the formula to make v the subject.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 2",
+     "q": "If the equation x² + 2(1 + k)x + k² = 0 has equal roots, then find the value of k.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 3: Matrices and Determinants (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 246,
+   "questions": [
+    {
+     "type": "long",
+     "section": "Exercise 3.1",
+     "q": "Write the number of rows and number of columns in each matrix. A = ⎡0  0⎤\n⎣0  0⎦, B = ⎡3⎤\n⎢4⎥\n⎣7⎦, C = ⎡8  −10  11⎤, D = ⎡3  2  1⎤\n⎢1  0  3⎥\n⎣4  5  6⎦, E = ⎡5  9  −2⎤\n⎣−3  4  5⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.1",
+     "q": "Write the order of each matrix. A = ⎡1⎤\n⎣0⎦, B = ⎡3  4⎤, C = ⎡3  5⎤\n⎣5  6⎦, D = ⎡0  3  4⎤\n⎣5  0  9⎦, E = ⎡0  1⎤\n⎢3  4⎥\n⎣5  6⎦, F = ⎡5⎤",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.1",
+     "q": "Which of the following matrices are equal? A = ⎡0  3⎤\n⎣4  1⎦, B = ⎡9⎤\n⎣−7⎦, C = ⎡2×3  2−1⎤\n⎢2×2  4−2⎥\n⎣4+4  3+0⎦, D = ⎡5+4⎤\n⎣−8+1⎦, E = ⎡6  1⎤\n⎢4  2⎥\n⎣8  3⎦, F = ⎡3−3  3⎤\n⎣3+1  1⎦",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.1",
+     "q": "If ⎡a+2  c−3⎤\n⎣b−1  d+4⎦ = ⎡5  8⎤\n⎣6  4⎦, then find the values of a, b, c and d.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.1",
+     "q": "If ⎡2x+1  4⎤\n⎣7  5⎦ = ⎡9  4⎤\n⎣7  y⎦, then find the values of x and y.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.1",
+     "q": "If ⎡a+b  2d−1⎤\n⎣3b+2  4⎦ = ⎡10  5⎤\n⎣11  c⎦, then find the values of a, b, c and d.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.1",
+     "q": "If ⎡p+q  5⎤\n⎣11  p−2q⎦ = ⎡6  5⎤\n⎣11  0⎦, then find the values of p and q.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.2",
+     "q": "From the following matrices identify unit matrices, row matrices, column matrices and null matrices. A = ⎡5  7  8⎤, B = ⎡0⎤, C = ⎡1  0⎤\n⎣0  1⎦, D = ⎡0  0⎤\n⎣0  0⎦, E = ⎡6⎤\n⎢0⎥\n⎣8⎦, F = ⎡7⎤\n⎢1⎥\n⎣9⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.2",
+     "q": "Identify type of the given matrices as row, column, square and rectangular matrices. A = ⎡5⎤\n⎢3⎥\n⎣4⎦, B = ⎡1  6⎤\n⎣4  1⎦, C = ⎡3  5  8⎤\n⎣0  4  −2⎦, D = ⎡5  −5⎤\n⎣2  7⎦, E = ⎡3  2⎤\n⎢4  1⎥\n⎣5  0⎦, F = ⎡5  −3  7⎤, G = ⎡3  0  1⎤\n⎢1  3  4⎥\n⎣5  2  −3⎦, H = ⎡3  5⎤\n⎢4  4⎥\n⎣5  2⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.2",
+     "q": "Identify diagonal, scalar and unit matrices. A = ⎡1  0⎤\n⎣0  1⎦, B = ⎡5  0⎤\n⎣0  5⎦, C = ⎡3  0⎤\n⎣0  0⎦, D = ⎡7  0⎤\n⎣0  6⎦, E = ⎡2  0⎤\n⎣0  2⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.2",
+     "q": "Find transpose of each of the following matrices: A = ⎡2  3⎤\n⎣4  5⎦, B = ⎡3⎤\n⎢7⎥\n⎣6⎦, C = ⎡5  −2  4⎤, D = ⎡2  5⎤\n⎢3  6⎥\n⎣4  7⎦",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.2",
+     "q": "Find negative of the following matrices: A = ⎡−3  0⎤\n⎣5  6⎦, B = ⎡−3  3⎤\n⎣−2  2⎦, C = ⎡−9  1⎤\n⎣1  −7⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.2",
+     "q": "If A = ⎡2  3⎤\n⎣4  5⎦ and B = ⎡7  6⎤\n⎣5  8⎦, then verify that (i) (Aᵗ)ᵗ = A",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.2",
+     "q": "If A = ⎡2  3⎤\n⎣4  5⎦ and B = ⎡7  6⎤\n⎣5  8⎦, then verify that (ii) (Bᵗ)ᵗ = B",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.2",
+     "q": "Show that L = ⎡2  3  4⎤\n⎢3  −2  5⎥\n⎣4  5  0⎦ is a symmetric matrix.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.3",
+     "q": "Which of the following matrices are conformable for addition and subtraction? A = ⎡3  4⎤\n⎣−2  1⎦, B = ⎡3⎤\n⎣4⎦, C = ⎡5  2⎤, D = ⎡1  7⎤\n⎣2  5⎦, E = ⎡2⎤, F = ⎡7  11⎤, G = ⎡a⎤\n⎣b⎦, H = ⎡3⎤, M = ⎡l⎤\n⎣m⎦",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦, then find the following: (i) X + Y",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦, then find the following: (ii) Y + 7Z",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦, then find the following: (iii) 4X − Z",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦, then find the following: (iv) X + 2Y + 3Z",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦, then find the following: (v) X − 4Y + Z",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If X = ⎡1  −1⎤\n⎣−2  2⎦, Y = ⎡1  2⎤\n⎣3  4⎦ and Z = ⎡3  0⎤\n⎣0  −2⎦, then find the following: (vi) Z − Z",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "Find the additive inverse of the following matrices: (i) P = ⎡5⎤\n⎣−7⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "Find the additive inverse of the following matrices: (ii) Q = ⎡9  −3⎤",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "Find the additive inverse of the following matrices: (iii) R = ⎡2  −1⎤\n⎣−2  3⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "Find the additive inverse of the following matrices: (iv) S = ⎡1  0⎤\n⎣0  1⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡2  3⎤\n⎣−3  2⎦, B = ⎡3  4⎤\n⎣5  6⎦ and C = ⎡1  −2⎤\n⎣0  5⎦, then verify the following: (i) A + B = B + A",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡2  3⎤\n⎣−3  2⎦, B = ⎡3  4⎤\n⎣5  6⎦ and C = ⎡1  −2⎤\n⎣0  5⎦, then verify the following: (ii) (A + B) + C = A + (B + C)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡2  3⎤\n⎣−3  2⎦, B = ⎡3  4⎤\n⎣5  6⎦ and C = ⎡1  −2⎤\n⎣0  5⎦, then verify the following: (iii) (2A + B) + C = 2A + (B + C)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡2  3⎤\n⎣−3  2⎦, B = ⎡3  4⎤\n⎣5  6⎦ and C = ⎡1  −2⎤\n⎣0  5⎦, then verify the following: (iv) 3(A + B) = 3A + 3B",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡5  6⎤\n⎣7  −2⎦ and B = ⎡−5  −6⎤\n⎣−7  2⎦, then show that B is additive inverse of A and A is additive inverse of B.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡6  −2⎤\n⎣0  3⎦ and B = ⎡8  −1⎤\n⎣3  0⎦, then verify that (i) (A + B)ᵗ = Aᵗ + Bᵗ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.3",
+     "q": "If A = ⎡6  −2⎤\n⎣0  3⎦ and B = ⎡8  −1⎤\n⎣3  0⎦, then verify that (ii) (A − B)ᵗ = Aᵗ − Bᵗ",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Find AB and BA, if possible. (i) A = ⎡1  2⎤\n⎣−1  0⎦, B = ⎡3  2⎤\n⎣1  −1⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Find AB and BA, if possible. (ii) A = ⎡1  −2⎤, B = ⎡3⎤\n⎣−4⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Find AB and BA, if possible. (iii) A = ⎡4⎤\n⎣4⎦, B = ⎡2  5⎤",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Find AB and BA, if possible. (iv) A = ⎡1  2⎤\n⎢−1  1⎥\n⎣3  0⎦, B = ⎡−1  4  1⎤\n⎣2  3  1⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Find AB and BA, if possible. (v) A = ⎡1  2  2⎤\n⎣3  1  1⎦, B = ⎡1  5⎤\n⎢2  4⎥\n⎣1  6⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Verify each statement, using A = ⎡5  1⎤\n⎣−1  4⎦, B = ⎡2  −1⎤\n⎣0  3⎦ and C = ⎡5  1⎤\n⎣1  4⎦. (i) AB ≠ BA",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "Verify each statement, using A = ⎡5  1⎤\n⎣−1  4⎦, B = ⎡2  −1⎤\n⎣0  3⎦ and C = ⎡5  1⎤\n⎣1  4⎦. (iv) (BC)ᵗ = CᵗBᵗ",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "If ⎡4  a⎤\n⎣b  3⎦⎡6⎤\n⎣6⎦ = ⎡6⎤\n⎣3⎦, then find the values of a and b.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.4",
+     "q": "If ⎡x  1⎤\n⎣y  2⎦⎡1  0⎤\n⎣3  −1⎦ = ⎡7  −1⎤\n⎣4  −2⎦, then find the values of x and y.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find the values of each of the determinant. (i) | 10  5 |\n| 4  6 |",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find the values of each of the determinant. (ii) | −5  8 |\n| −3  −7 |",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find the values of each of the determinant. (iii) | 3  8 |\n| 0  2 |",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.5",
+     "q": "Find whether the following matrices are singular or non-singular. A = ⎡5  3⎤\n⎣3  2⎦, B = ⎡7  21⎤\n⎣2  6⎦, C = ⎡13  5⎤\n⎣7  3⎦, D = ⎡2  0⎤\n⎣0  0⎦",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find the value of x when A = ⎡x  6⎤\n⎣5  15⎦ is a singular matrix.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find the adjoint of the following matrices: A = ⎡a  b⎤\n⎣c  d⎦, B = ⎡5  −2⎤\n⎣3  7⎦, C = ⎡−3  5⎤\n⎣−3  2⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find multiplicative inverse of the following matrices: (i) ⎡5  0⎤\n⎣0  5⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find multiplicative inverse of the following matrices: (ii) ⎡−4  8⎤\n⎣7  2⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find multiplicative inverse of the following matrices: (iii) ⎡40  8⎤\n⎣5  2⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find multiplicative inverse of the following matrices: (iv) ⎡3  5⎤\n⎣5  −3⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find multiplicative inverse of the following matrices: (v) ⎡10  8⎤\n⎣3  3⎦",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 3.5",
+     "q": "Find multiplicative inverse of the following matrices: (vi) ⎡−2  −3⎤\n⎣4  5⎦",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.5",
+     "q": "If A = ⎡5  −3⎤\n⎣2  −1⎦, then find A⁻¹ and prove that AA⁻¹ = A⁻¹A = I.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.5",
+     "q": "Show that the following matrices are multiplicative inverse of each other. (i) ⎡2  −1⎤\n⎣−3  2⎦, ⎡2  1⎤\n⎣3  2⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.5",
+     "q": "Show that the following matrices are multiplicative inverse of each other. (ii) ⎡4  15⎤\n⎣2  8⎦, ⎡4  −(15)/(2)⎤\n⎣−1  2⎦",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Solve by matrix inversion method, if possible. (i) 2x + 5y = 19, 4x − 3y = −1",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Solve by matrix inversion method, if possible. (ii) 3x + 2y = 7, 5x − y = 16",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Solve by matrix inversion method, if possible. (iii) x − 2y = 9, 2x + 7y = −4",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Solve by matrix inversion method, if possible. (iv) 3x + 2y = 2, x − 2y = −2",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Use Cramer's rule to solve the following pair of linear equations, if possible. (i) x + 4y = 4, 2x − y = 5",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Use Cramer's rule to solve the following pair of linear equations, if possible. (ii) x + 2y = 7, 3x − 2y = −3",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Use Cramer's rule to solve the following pair of linear equations, if possible. (iii) 2x − 5y = −6, 4x − 3y = −12",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 3.6",
+     "q": "Use Cramer's rule to solve the following pair of linear equations, if possible. (iv) 3x + 2y = −1, 5x + 6y = 5",
+     "marks": 4
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(i) If ⎡a+2⎤\n⎣3⎦ = ⎡7⎤\n⎣3⎦, then a =",
+     "opts": [
+      "3",
+      "5",
+      "6",
+      "7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(ii) A = ⎡3  5  0⎤ is a ______ matrix.",
+     "opts": [
+      "row",
+      "square",
+      "column",
+      "null"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(iii) B = ⎡2⎤\n⎣3⎦ is a ______ matrix.",
+     "opts": [
+      "identity",
+      "square",
+      "row",
+      "column"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(iv) M = ⎡1  0  0⎤\n⎢0  1  0⎥\n⎣0  0  1⎦ is a/an ______ matrix.",
+     "opts": [
+      "rectangular",
+      "identity",
+      "column",
+      "row"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(v) If Aᵗ = −A, then A is ______ matrix.",
+     "opts": [
+      "symmetric",
+      "row",
+      "rectangular",
+      "skew-symmetric"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(vi) If A = ⎡3  4⎤, B = ⎡7  8⎤, then A + B =",
+     "opts": [
+      "⎡21  32⎤",
+      "⎡24  28⎤",
+      "⎡10  12⎤",
+      "⎡11  11⎤"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(vii) If A = ⎡3  4⎤, B = ⎡7  8⎤, then B − A =",
+     "opts": [
+      "⎡10  12⎤",
+      "⎡11  11⎤",
+      "⎡4  4⎤",
+      "⎡−4  −4⎤"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(viii) What is the additive inverse of ⎡3⎤\n⎣4⎦?",
+     "opts": [
+      "⎡−3⎤\n⎣4⎦",
+      "⎡−3⎤\n⎣−4⎦",
+      "⎡3⎤\n⎣4⎦",
+      "⎡−1⎤\n⎣1⎦"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(ix) If A = ⎡3  1  3⎤\n⎣2  0  2⎦, then order of Aᵗ is:",
+     "opts": [
+      "3-by-2",
+      "2-by-3",
+      "3-by-3",
+      "2-by-2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 3",
+     "q": "(x) | 3  1 |\n| 0  4 | =",
+     "opts": [
+      "11",
+      "12",
+      "13",
+      "−11"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡4  2⎤\n⎣7  6⎦, B = ⎡5  5⎤\n⎣8  8⎦, then find (i) (A − B)ᵗ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡4  2⎤\n⎣7  6⎦, B = ⎡5  5⎤\n⎣8  8⎦, then find (ii) Bᵗ − Aᵗ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡4  2⎤\n⎣7  6⎦, B = ⎡5  5⎤\n⎣8  8⎦, then find (iii) 2A + 3B",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡2  3⎤\n⎣4  5⎦, B = ⎡5  6⎤\n⎣2  1⎦, C = ⎡3  2⎤\n⎣1  7⎦, then verify that (i) 2(A + B) = 2A + 2B",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡2  3⎤\n⎣4  5⎦, B = ⎡5  6⎤\n⎣2  1⎦, C = ⎡3  2⎤\n⎣1  7⎦, then verify that (ii) (A + B) + C = A + (B + C)",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡2  3⎤\n⎣4  5⎦, B = ⎡5  6⎤\n⎣2  1⎦, C = ⎡3  2⎤\n⎣1  7⎦, then verify that (vi) AA⁻¹ = A⁻¹A = I",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡2  3⎤\n⎣4  5⎦, B = ⎡5  6⎤\n⎣2  1⎦, C = ⎡3  2⎤\n⎣1  7⎦, then verify that (vii) (AB)ᵗ = BᵗAᵗ",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦, then find (i) |B|",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦, then find (ii) Adj B",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦, then find (iii) A⁻¹",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦, then find (iv) A⁻¹A",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦, then find (v) (AB)ᵗ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 3",
+     "q": "If A = ⎡7  3⎤\n⎣2  1⎦, B = ⎡5  3⎤\n⎣2  4⎦, then find (vi) (Bᵗ)ᵗ",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "Use matrix inversion method and Cramer's rule to solve the following pair of linear equations, if possible: (i) 3x + 4y = 7, 5x − y = 2",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "Use matrix inversion method and Cramer's rule to solve the following pair of linear equations, if possible: (ii) x − 6y = −15, 2x + 6y = −3",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 3",
+     "q": "Use matrix inversion method and Cramer's rule to solve the following pair of linear equations, if possible: (iii) 2x + y = 5, x + 3y = 3",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 4: Functions and Graphs (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 188,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "If f(x) = 2x + 5, g(x) = 3x − 2, then find (i) f(x) + g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "If f(x) = 2x + 5, g(x) = 3x − 2, then find (ii) f(x) − g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "If f(x) = x + 2, g(x) = 2x + 4, then find (i) f(x)·g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "If f(x) = x + 2, g(x) = 2x + 4, then find (ii) g(x)·f(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "If f(x) = x + 2, g(x) = 2x + 4, then find (iii) (f(x))/(g(x))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "If f(x) = x + 2, g(x) = 2x + 4, then find (iv) (g(x))/(f(x))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (a) (f∘g)(x), where (i) f(x) = 2x + 3 ; g(x) = x³",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (b) (g∘f)(x), where (i) f(x) = 2x + 3 ; g(x) = x³",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (c) (f∘f)(x), where (i) f(x) = 2x + 3 ; g(x) = x³",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (d) (g∘g)(x), where (i) f(x) = 2x + 3 ; g(x) = x³",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (a) (f∘g)(x), where (ii) f(x) = (2)/(x), x ≠ 0 ; g(x) = 2x² − 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (b) (g∘f)(x), where (ii) f(x) = (2)/(x), x ≠ 0 ; g(x) = 2x² − 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (c) (f∘f)(x), where (ii) f(x) = (2)/(x), x ≠ 0 ; g(x) = 2x² − 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (d) (g∘g)(x), where (ii) f(x) = (2)/(x), x ≠ 0 ; g(x) = 2x² − 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (a) (f∘g)(x), where (iii) f(x) = 2x − 1 ; g(x) = (x + 1)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (b) (g∘f)(x), where (iii) f(x) = 2x − 1 ; g(x) = (x + 1)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (c) (f∘f)(x), where (iii) f(x) = 2x − 1 ; g(x) = (x + 1)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "For the functions f and g, find (d) (g∘g)(x), where (iii) f(x) = 2x − 1 ; g(x) = (x + 1)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.1",
+     "q": "Find the value of k, such that (f∘g)(x) = (g∘f)(x), where f(x) = 3x + 2, g(x) = 6x − k.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Given that f(x) = 3x + 2 and g(x) = 2x + 3. Find (i) g(f(4))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Given that f(x) = 3x + 2 and g(x) = 2x + 3. Find (ii) f(f(3))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Given that f(x) = 3x + 2 and g(x) = 2x + 3. Find (iii) f(g(−2))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Find f⁻¹(x) in each of the following: (i) f(x) = 2x − 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Find f⁻¹(x) in each of the following: (ii) f(x) = 4x³ − 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Find f⁻¹(x) in each of the following: (iii) f(x) = √(x − 1), x ≥ 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Find f⁻¹(x) in each of the following: (iv) f(x) = (x + 1)/(3x − 2), x ≠ (2)/(3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "The functions f and g are defined such that f(x) = 4x + 2 and g(x) = 6x − 18. (i) Find f⁻¹(x) and g⁻¹(x).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "The functions f and g are defined such that f(x) = 4x + 2 and g(x) = 6x − 18. (ii) Find x if f⁻¹(x) = g⁻¹(x).",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.1",
+     "q": "Verify that f(f⁻¹(x)) = f⁻¹(f(x)) = x (i) f(x) = x − 6",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.1",
+     "q": "Verify that f(f⁻¹(x)) = f⁻¹(f(x)) = x (ii) f(x) = 7x − 4",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.1",
+     "q": "Verify that f(f⁻¹(x)) = f⁻¹(f(x)) = x (iii) f(x) = (x − 3)/(4)",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.1",
+     "q": "Verify that f(f⁻¹(x)) = f⁻¹(f(x)) = x (iv) f(x) = (x − 4)/(x + 2), x ≠ −2",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Without finding f⁻¹(x), find domain and range of f⁻¹(x): (i) f(x) = 12x − 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Without finding f⁻¹(x), find domain and range of f⁻¹(x): (ii) f(x) = (1)/(2)x + 8",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Without finding f⁻¹(x), find domain and range of f⁻¹(x): (iii) f(x) = (x)/(1 + x), x ≠ −1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.1",
+     "q": "Without finding f⁻¹(x), find domain and range of f⁻¹(x): (iv) f(x) = √(x − 2), x ≥ 2",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.1",
+     "q": "Given that f(x) = x² + 9 and g(x) = x + 21. Find the values of a such that: f(a) = g(a)",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.2",
+     "q": "Plot graph for the following absolute valued functions: (i) f(x) = |x − 2|",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.2",
+     "q": "Plot graph for the following absolute valued functions: (ii) f(x) = 3|x + 3| − 4",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.2",
+     "q": "Plot graph for the following absolute valued functions: (iii) f(x) = 5|x|",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.2",
+     "q": "Plot graph for the following absolute valued functions: (iv) f(x) = |x + 2| + 3",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.2",
+     "q": "Plot graph for the following absolute valued functions: (v) f(x) = 2|x + 4| − 3",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 4.2",
+     "q": "Plot graph for the following absolute valued functions: (vi) f(x) = 2|x + 1| − 6",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (i) |x − 2| = 6",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (ii) |2x + 1| = 7",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (iii) |4x − 9| = 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (iv) |7 − 2x| = 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (i) |5x + 8| ≤ 3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (ii) |4x − 12| ≤ 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (iii) |3 − 4x| > 0",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (iv) 1 − 2|(3)/(2)x − 5| > −3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (v) |3x − 2| ≤ 12",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 4.2",
+     "q": "Solve and express the solution on number line: (vi) |1 − 2x| > 5",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(i) If f(x) = (5x − 6)/(3), then what is the value of f(3)?",
+     "opts": [
+      "−1",
+      "3",
+      "9",
+      "15"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(ii) A function f from X to Y is represented by:",
+     "opts": [
+      "f : XY",
+      "f : Y → X",
+      "f : X → Y",
+      "f : (X)/(Y)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(iii) (f∘g)(x) =",
+     "opts": [
+      "(f + g)(x)",
+      "(f − g)(x)",
+      "f(g(x))",
+      "f(x) ÷ g(x)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(iv) If f(x) = 2x + 3, g(x) = x + 1, then f(x) + g(x) =",
+     "opts": [
+      "3x",
+      "3x + 4",
+      "4",
+      "2x² + 3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(v) If f(x) = 5x + 2, h(x) = 2x − 2, then f(x) − h(x) =",
+     "opts": [
+      "3x",
+      "5x² − 4",
+      "3x + 4",
+      "−3x − 4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(vi) If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =",
+     "opts": [
+      "6x + 2x",
+      "5x² + 1",
+      "x + 1",
+      "6x² + 2x"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(vii) If f(x) = x² − 4, g(x) = x + 2, x ≠ −2, then (f(x))/(g(x)) =",
+     "opts": [
+      "(1)/(x − 2)",
+      "(1)/(x + 2)",
+      "x + 2",
+      "x − 2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(viii) What is the shape of the graph of an absolute value function?",
+     "opts": [
+      "U-shaped",
+      "V-shaped",
+      "L-shaped",
+      "M-shaped"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(ix) If a graph represents a function, then every vertical line must intersect it at:",
+     "opts": [
+      "4 points",
+      "3 points",
+      "2 points",
+      "1 point"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 4",
+     "q": "(x) If f(x) = x³, then f(−2) =",
+     "opts": [
+      "−8",
+      "8",
+      "4",
+      "−6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = 25 − x² and g(x) = 5 + x, then find (i) f(x) + g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = 25 − x² and g(x) = 5 + x, then find (ii) f(x) − g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = 25 − x² and g(x) = 5 + x, then find (iii) f(x)·g(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = 25 − x² and g(x) = 5 + x, then find (iv) (f(x))/(g(x))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = 25 − x² and g(x) = 5 + x, then find (v) f(7)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = 25 − x² and g(x) = 5 + x, then find (vi) g(−8)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = x³ and g(x) = 14 + 2x, then find (i) (f∘g)(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = x³ and g(x) = 14 + 2x, then find (ii) (g∘f)(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = x³ and g(x) = 14 + 2x, then find (iii) (f∘f)(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "If f(x) = x³ and g(x) = 14 + 2x, then find (iv) (g∘g)(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Find f⁻¹(x), if (i) f(x) = 9x − 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Find f⁻¹(x), if (ii) f(x) = (5)/(x − 1), x ≠ 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Find f⁻¹(x), if (iii) f(x) = √(x − 5), x ≥ 5",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Find f⁻¹(x), if (iv) f(x) = (3 − x)/(2)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 4",
+     "q": "Plot graph for the following absolute valued functions: (i) f(x) = 7|x|",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 4",
+     "q": "Plot graph for the following absolute valued functions: (ii) f(x) = |x + 6| − 2",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Solve and express the solution on number line: (i) |3x − 2| = 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Solve and express the solution on number line: (ii) |6x + 1| = 9",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Solve and express the solution on number line: (i) |7 − 2x| ≤ 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Solve and express the solution on number line: (ii) |6x + 18| ≤ 24",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Given that f(x) = 3x + 7, find (i) f⁻¹(x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 4",
+     "q": "Given that f(x) = 3x + 7, find (ii) the value of x for which f(x) = f⁻¹(x)",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 5: Algebraic Fractions (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 104,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (i) (3a² − 6ab)/(2a²b − 4ab²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (ii) (abx + bx²)/(acx + cx²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (iii) (ac)/(a²x² − ax)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (iv) (15a²b²c)/(100(a² − a²b))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (v) (4x² − 9y²)/(4x² + 6xy)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (vi) (20(x³ − y³))/(5x² + 5xy + 5y²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (vii) (x(2a² − 3ax))/(a(4a²x − 9x³))",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (viii) (x² − 5x)/(x² − 4x − 5)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (ix) (3x² + 6x)/(x² + 4x + 4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (x) (x² + xy − 2y²)/(x³ − y³)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.1",
+     "q": "1. Reduce the following rational expressions to lowest forms: (xi) (2x² + 17x + 21)/(3x² + 26x + 35)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (i) (3)/(x − y) + (1)/(y − x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (ii) (4x)/(x² − 3x + 2) − (4)/(1 − x) − (5)/(x − 2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (iii) (x + y)/(12x − 6y) + (x − y)/(18x − 9y)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (iv) (2)/(x + 2y) − (x − 6y)/(x² − 4y²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (v) (1)/(x + 1) − (2)/(x + 2) − (2x + 3)/(x² + 3x + 2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (vi) (5)/(x² + x − 6) − (1)/(2x² − 7x + 6)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (vii) (2x)/(x + y) − (y)/(x − y) − (2y²)/(x² − y²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (viii) (7)/(2x² − x − 6) − (8)/(3x² − 4x − 4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (ix) (x + 2)/(x² − x − 12) − (x)/(x² + 6x + 9)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (x) (1)/(x² − 4x + 3) + (1)/(x² − 3x + 2) − (1)/(x² − 5x + 6)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "1. Simplify: (xi) (x³)/(x − y) + (y³)/(y − x)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.2",
+     "q": "2. Subtract (1)/(x² + 2) from (2x³ + x² + 3)/((x² + 2)²).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (i) (24lm)/(5l + 10m) × (5l² − 20m²)/(16mn)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (ii) (x² − 3x + 2)/(x² + 3x − 4) × (2x² + 8x)/(3x + 6)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (iii) (a² − 4b²)/(a² + 2ba) × (2a² + 10ab)/(a² + 3ab − 10b²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (iv) ((a + b)² − c²)/((a + c)² − b²) × (a² − (b − c)²)/((a + c)² − c²)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (v) (x³ − 8)/(x² − 4) ÷ (x² + 2x + 4)/(x² + 4x + 4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (vi) ((a² + ab)²)/((a² − ab)²) ÷ ((a + b)/(a − b))²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (vii) (x² − x − 6)/(x² − x − 20) ÷ { (x³ − 3x²)/(x² + 4x) × (x³ − 5x² − 14x)/(x² − 12x + 35) }",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (viii) (3x² − 3xy)/(10x² + 10xy − 20y²) × (5xy + 10y²)/(6x² + 6xy + 6y²) ÷ (2x² − 2y²)/(4x³ − 4y³)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (ix) (2x² − 98)/(x³ − 125) × (x² − 3x − 10)/(3x − 21) ÷ (x² + 5x − 14)/(x² + 5x + 25)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 5.3",
+     "q": "1. Simplify: (x) (x² − 2x)/(2x + 6) × (x² + x − 6)/(x² − 5x) × (6x − 30)/(x² − 2x)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 5.4",
+     "q": "1. Solve the following equations: (i) 5x⁴ − 19x² + 12 = 0",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 5.4",
+     "q": "1. Solve the following equations: (ii) 4x⁴ − 27x² + 18 = 0",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 5.4",
+     "q": "1. Solve the following equations: (iii) 5x⁴ − 22x² + 8 = 0",
+     "marks": 4
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. Four possible answers are given for the following questions. Choose the correct answer: (i) The expression (2x − 1)/(x² + 4) is:",
+     "opts": [
+      "a polynomial",
+      "an algebraic fraction",
+      "a numerical fraction",
+      "an equation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (ii) Lowest form of (18a²bc²)/(12ac) is:",
+     "opts": [
+      "(9abc)/(6)",
+      "(3abc)/(2)",
+      "(18b)/(12)",
+      "(3)/(2)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (iii) Lowest form of (15xyz)/(10) is:",
+     "opts": [
+      "(3xyz)/(2)",
+      "(3)/(2)",
+      "xyz",
+      "(xyz)/(2)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (iv) Simplified form of (3x + 1)/(5) + (2x + 3)/(5) is:",
+     "opts": [
+      "(5x + 4)/(10)",
+      "(5x + 4)/(5)",
+      "(5x + 4)/(25)",
+      "5x + 4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (v) Simplified form of ((x² − y²)/(x + y))(x − y) is:",
+     "opts": [
+      "(x + y)²",
+      "x² + y²",
+      "x − y",
+      "(x − y)²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (vi) (x³ − y³) ÷ (x − y) in simplified form is:",
+     "opts": [
+      "x² − xy + y²",
+      "x² + xy + y²",
+      "x² − y²",
+      "x² + y²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (ix) Roots of y² − 24y + 128 = 0 are:",
+     "opts": [
+      "8, −16",
+      "8, 16",
+      "−8, 16",
+      "−8, −16"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 5",
+     "q": "1. (x) Linear factors of 3x² + 10x + 3 = 0 are:",
+     "opts": [
+      "(x + 3), (3x + 1)",
+      "(x + 3), (3x − 1)",
+      "(x − 3), (3x + 1)",
+      "(x − 3), (3x − 1)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 5",
+     "q": "2. Reduce the following to the lowest form: (i) (x² − 7x + 12)/(x² − 6x + 9)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 5",
+     "q": "2. Reduce the following to the lowest form: (ii) (x² + 3x − 18)/(7x − 21)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 5",
+     "q": "3. Simplify: (i) (5)/(x² + x − 6) − (1)/(2x² − 7x + 6)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 5",
+     "q": "3. Simplify: (ii) (x³ − 27)/(x² − 9) ÷ (x² + 3x + 9)/(x² + 6x + 9)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 5",
+     "q": "3. Simplify: (iii) (a² − (b − c)²)/((a + b)² − c²) × (a² − (b + c)²)/((a − b)² − c²)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 5",
+     "q": "4. Solve the following equations: (i) x⁴ − 16x² + 63 = 0",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 5",
+     "q": "4. Solve the following equations: (ii) 4x⁴ − 16x² + 15 = 0",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 6: Vectors in Plane (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 119,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "1. Name the quadrant in which each point lies. (i) (4, 3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "1. Name the quadrant in which each point lies. (ii) (5, −4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "1. Name the quadrant in which each point lies. (iii) (−6, 2)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "1. Name the quadrant in which each point lies. (iv) (−4, −4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "2. Plot the following points on the coordinate plane: (i) A(3, −3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "2. Plot the following points on the coordinate plane: (ii) B(−3, 3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "2. Plot the following points on the coordinate plane: (iii) C(5, 7)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "2. Plot the following points on the coordinate plane: (iv) D(−2, −4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "3. Name the tail and tip of the following vectors: (i) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "3. Name the tail and tip of the following vectors: (ii) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "3. Name the tail and tip of the following vectors: (iii) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "3. Name the tail and tip of the following vectors: (iv) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "3. Name the tail and tip of the following vectors: (v) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "3. Name the tail and tip of the following vectors: (vi) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "4. Write the vector A̅B̅ in the form xi̲ + yj̲: (i) A(1, −7), B(−2, 4)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "4. Write the vector A̅B̅ in the form xi̲ + yj̲: (ii) A(8, 9), B(12, 3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "5. Find the magnitude of the a̲: (i) a̲ = −3i̲ + 2j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "5. Find the magnitude of the a̲: (ii) a̲ = 4i̲ − 3j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "5. Find the magnitude of the a̲: (iii) a̲ = (1)/(2)i̲ + (3)/(2)j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "6. Find a unit vector in the direction of the vector given below: (i) a̲ = −4i̲ + 5j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "6. Find a unit vector in the direction of the vector given below: (ii) a̲ = 6i̲ + 8j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "6. Find a unit vector in the direction of the vector given below: (iii) a̲ = (1)/(√6)i̲ + (1)/(√6)j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "6. Find a unit vector in the direction of the vector given below: (iv) a̲ = (1)/(2)i̲ − (3)/(4)j̲",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 6.1",
+     "q": "7. If a̲ = 5i̲ − 7j̲, b̲ = −i̲ − j̲ and c̲ = 2i̲ + 3j̲, then find unit vector parallel to a̲ + b̲ − 3c̲.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 6.1",
+     "q": "8. If a̲ = 3i̲ − j̲, b̲ = −2i̲ + 4j̲ and c̲ = i̲ + 2j̲, then find unit vector parallel to 3a̲ − 2c̲ + 4b̲.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "9. Which of the following vectors are parallel? (i) a̲ = 6i̲ + j̲, b̲ = 12i̲ + 2j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "9. Which of the following vectors are parallel? (ii) a̲ = −2i̲ + 3j̲, b̲ = 6i̲ − 9j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "9. Which of the following vectors are parallel? (iii) a̲ = 5i̲ − 4j̲, b̲ = 6i̲ − 3j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "9. Which of the following vectors are parallel? (iv) a̲ = 3i̲ − 7j̲, b̲ = 6i̲ − 14j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "10. Find a vector thrice in length of 3i̲ − 2j̲, but opposite in direction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.1",
+     "q": "11. Find two vectors that are double in magnitude of 3i̲ − 5j̲, one in the same direction of it and other in its opposite direction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "1. If a̲ = 7i̲ − 3j̲ and b̲ = i̲ + 5j̲, then find the following vectors: (i) a̲ + b̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "1. If a̲ = 7i̲ − 3j̲ and b̲ = i̲ + 5j̲, then find the following vectors: (ii) a̲ + 3b̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "1. If a̲ = 7i̲ − 3j̲ and b̲ = i̲ + 5j̲, then find the following vectors: (iii) 3a̲ + (1)/(2)b̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "1. If a̲ = 7i̲ − 3j̲ and b̲ = i̲ + 5j̲, then find the following vectors: (iv) b̲ − a̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "1. If a̲ = 7i̲ − 3j̲ and b̲ = i̲ + 5j̲, then find the following vectors: (v) 4b̲ − 5a̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "1. If a̲ = 7i̲ − 3j̲ and b̲ = i̲ + 5j̲, then find the following vectors: (vi) (3)/(2)a̲ − b̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "2. If a̲ = 6i̲ − j̲, b̲ = i̲ + 5j̲ and c̲ = 3i̲ + 5j̲, then find the magnitudes of the following vectors: (i) b̲ − c̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "2. If a̲ = 6i̲ − j̲, b̲ = i̲ + 5j̲ and c̲ = 3i̲ + 5j̲, then find the magnitudes of the following vectors: (ii) a̲ − 2b̲ + c̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "2. If a̲ = 6i̲ − j̲, b̲ = i̲ + 5j̲ and c̲ = 3i̲ + 5j̲, then find the magnitudes of the following vectors: (iii) c̲ − b̲ − a̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "3. Find the values of x and y in each of the following equations: (i) (xi̲ + yj̲) + (2i̲ + 3j̲) = 7i̲ + 6j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "3. Find the values of x and y in each of the following equations: (ii) (xi̲ − 5j̲) + (3i̲ + 5j̲) = −8i̲ + yj̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "3. Find the values of x and y in each of the following equations: (iii) (yi̲ + 3j̲) + (−5i̲ + 2xj̲) = 9i̲ + 7j̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "4. If a̲ = i̲ + 3j̲, c̲ = 2i̲ + j̲ and a̲ + 2b̲ = c̲, then find |b̲|.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "5. If a̲ = −2i̲ + 7j̲ and b̲ = 3i̲ − 5j̲, then find the vector components of a̲ + 5b̲.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 6.2",
+     "q": "6. If 5i̲ − 3j̲ = m(i̲ − 10j̲) + n(4i̲ − 3j̲), then find the values of m and n.",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. Four possible answers are given for the following questions. Choose the correct answer. (i) x-axis and y-axis divide a coordinate plane into ______ parts.",
+     "opts": [
+      "one",
+      "two",
+      "three",
+      "four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (ii) P(4, −4) lies in ______ quadrant.",
+     "opts": [
+      "first",
+      "second",
+      "third",
+      "fourth"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (iii) A vector having magnitude 1, is called:",
+     "opts": [
+      "equal vector",
+      "parallel vector",
+      "unit vector",
+      "zero vector"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (iv) What is the value of |3i̲ + 4j̲|?",
+     "opts": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (v) If a̲ = λb̲, then a̲ and b̲ are:",
+     "opts": [
+      "equal",
+      "parallel",
+      "perpendicular",
+      "non-parallel"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (vi) If O̅A̅ = a̲, O̅B̅ = b̲, then A̅B̅ is:",
+     "opts": [
+      "b̲ − a̲",
+      "a̲ − b̲",
+      "a̲ + b̲",
+      "b̲ + a̲"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (viii) Sum of two vectors is:",
+     "opts": [
+      "a triangle",
+      "a vector",
+      "a scalar",
+      "a length"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (ix) The position vector of point P(3, −2) with respect to O is:",
+     "opts": [
+      "3i̲ + 2j̲",
+      "3i̲ − 2j̲",
+      "−3i̲ + 2j̲",
+      "2i̲ − 3j̲"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 6",
+     "q": "1. (x) Vector from point P(3, 4) to origin is:",
+     "opts": [
+      "3i̲ + 4j̲",
+      "−3i̲ + 4j̲",
+      "−3i̲ − 4j̲",
+      "3i̲ − 4j̲"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "2. Find magnitude of the A̅B̅: (i) A(7, 7), B(−12, 0)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "2. Find magnitude of the A̅B̅: (ii) A(9, 3), B(2, 11)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "3. Find a unit vector in the direction of a̲ = (5)/(3)i̲ + (1)/(3)j̲.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "4. If a̲ = 2i̲ − j̲, b̲ = 3i̲ + j̲ and c̲ = 4i̲ + j̲, then find the following vectors: (i) 5b̲ − a̲ + c̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "4. If a̲ = 2i̲ − j̲, b̲ = 3i̲ + j̲ and c̲ = 4i̲ + j̲, then find the following vectors: (ii) 8a̲ + b̲ + 5c̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "4. If a̲ = 2i̲ − j̲, b̲ = 3i̲ + j̲ and c̲ = 4i̲ + j̲, then find the following vectors: (iii) c̲ + b̲ − 4a̲",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 6",
+     "q": "5. Find the values of x and y in the following equation. (2xi̲ + yj̲) + (−i̲ + 5j̲) = (1)/(4)i̲ − 8j̲",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 7: Trigonometry (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 124,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "1. Find the signs of the following: (i) sin 55°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "1. Find the signs of the following: (ii) cos 145°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "1. Find the signs of the following: (iii) tan 111°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "1. Find the signs of the following: (iv) sec 179°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "1. Find the signs of the following: (v) cosec 88°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "1. Find the signs of the following: (vi) cot 14°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "2. Fill in the blanks: (i) tan (180° − θ) = … tan θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "2. Fill in the blanks: (ii) sin (180° − θ) = … sin θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "2. Fill in the blanks: (iii) tan (90° + θ) = … cot θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "2. Fill in the blanks: (iv) cos (90° + θ) = … sin θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "2. Fill in the blanks: (v) cosec (180° − θ) = … cosec θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "2. Fill in the blanks: (vi) sec (90° − θ) = … cosec θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (i) sin 150°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (ii) tan 150°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (iii) sec 150°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (iv) cosec 120°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (v) cos 120°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (vi) cot 120°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (vii) sin 135°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (viii) sec 135°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.1",
+     "q": "3. Without using calculator, find the exact values of the following trigonometric functions: (ix) cot 135°",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (i) a = 6.1 cm, b = 8.4 cm, α = 42°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (ii) a = 12.2 cm, c = 15.8 cm, γ = 50°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (iii) b = 5.2 cm, c = 5 cm, γ = 48°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (iv) b = 4.8 cm, a = 4 cm, β = 71°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (v) β = 70°, b = 8 cm, α = 100°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (vi) a = 6 cm, α = 55°, γ = 60°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (vii) c = 7 cm, β = 34°, γ = 64°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 7.2",
+     "q": "1. Solve the triangle ABC, in which (viii) b = 12 cm, α = 92°, β = 77°",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (i) a = 7 cm, b = 8 cm, γ = 38°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (ii) a = 11 cm, c = 14 cm, β = 51°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (iii) b = 3 cm, c = 9 cm, α = 78°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (iv) a = 10 cm, α = 62°, β = 69°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (v) c = 4 cm, β = 36°, γ = 80°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (vi) c = 6.6 cm, α = 23°, γ = 89°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (vii) a = 5.3 cm, b = 4.7 cm, c = 8.2 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.2",
+     "q": "2. Calculate area of each triangle ABC. (viii) a = 6.12 cm, b = 8.34 cm, c = 7.12 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.3",
+     "q": "6. In an isometric game, the camera is placed at a 45° angle from the ground. If the player is 10 units in front and 10 units above, what is the direct line of sight distance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.3",
+     "q": "7. A surveyor spots the top of a tower at an elevation angle of 28°. He is standing 60 metres from the base. Find the height of the tower.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.3",
+     "q": "8. A boat crosses a river 80 m wide, at a 60° angle to the current. What distance does the boat actually travel?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.3",
+     "q": "9. A listener hears a sound from two speakers. One is 6 m directly ahead and the other is at 30° to the side, 6 m away. Find the distance between the speakers.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.3",
+     "q": "10. A 10 m ladder leans against a wall making an angle of 75° with the ground. How high does it reach up the wall?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 7.3",
+     "q": "11. A lighthouse is located on a cliff 80 m above sea level. A ship is spotted at an angle of depression of 12°. How far is the ship from the base of the cliff?",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. Four possible answers are given for the following questions. Choose the correct answer. (i) What is the value of cot 60°?",
+     "opts": [
+      "0",
+      "1",
+      "√3",
+      "(1)/(√3)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (ii) All trigonometric ratios are positive in:",
+     "opts": [
+      "I-quadrant",
+      "II-quadrant",
+      "III-quadrant",
+      "IV-quadrant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (iii) cosec θ is positive in:",
+     "opts": [
+      "I & III-quadrants",
+      "II & IV-quadrants",
+      "I & II-quadrants",
+      "I & IV-quadrants"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (iv) sin (90° + θ) =",
+     "opts": [
+      "sin θ",
+      "−sin θ",
+      "cos θ",
+      "−cos θ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (v) tan (180° − θ) =",
+     "opts": [
+      "tan θ",
+      "cot θ",
+      "−cot θ",
+      "−tan θ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (vi) The law of sines is:",
+     "opts": [
+      "(b)/(sin α) = (a)/(sin β) = (c)/(sin γ)",
+      "(a)/(sin α) = (c)/(sin β) = (b)/(sin γ)",
+      "(a)/(sin α) = (b)/(sin β) = (c)/(sin γ)",
+      "(a)/(sin α) = (a)/(sin β) = (a)/(sin γ)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (vii) The law of cosines is:",
+     "opts": [
+      "cos α = (b² + a² − c²)/(2ab)",
+      "cos β = (c² + b² − a²)/(2cb)",
+      "cos γ = (a² + b² − c²)/(2ab)",
+      "cos γ = (ca² + b² − c²)/(2ab)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 7",
+     "q": "1. (viii) Area of ΔABC =",
+     "opts": [
+      "(1)/(2)ab sin α",
+      "(1)/(2)bc sin β",
+      "(1)/(2) sin γ",
+      "(1)/(2)ac sin β"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 7",
+     "q": "2. Calculate the area of ΔABC, in which (i) a = 4 cm, b = 6 cm, c = 8 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 7",
+     "q": "2. Calculate the area of ΔABC, in which (ii) b = 2.1 cm, c = 5 cm, γ = 45°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 7",
+     "q": "2. Calculate the area of ΔABC, in which (iii) c = 3.1 cm, γ = 44°, α = 36°",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 7",
+     "q": "3. Solve the triangle ABC, in which (i) a = 5.4 cm, b = 3.4 cm, α = 49°",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 7",
+     "q": "3. Solve the triangle ABC, in which (ii) α = 32°, γ = 48°, c = 81 cm",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 8: Chords and Arcs of a Circle (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 34,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "1. Calculate the length of a chord which stands at a distance of 5 cm from the centre of a circle whose radius is 13 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "2. In construction, three steel rods are fixed at points A, B, and C (not in a straight line). A circular hoop needs to pass through all three. How many hoops can be used?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "3. In a park, lamp posts are 14 m apart on the edge of a circular part of radius 10 m as shown in figure. Find the distance of the chord from the centre of the park. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "4. In a circle, chords AB and CD both have length 10 cm. If the distance from the centre to A̅B̅ is 6 cm, what is the distance from centre to C̅D̅?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "5. Two holes A and B are drilled 12 cm apart on a circular tabletop of radius 10 cm. Find the perpendicular distance from the centre to A̅B̅.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "6. A chord 8 cm long is at a distance of 3 cm from the centre. Calculate the radius of the circle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "7. In the given figure, mC̅D̅ = 121 units and mB̅C̅ = 3x units. Find the value of x. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "8. In a circle with centre at O, the perpendicular distance of the each chord PQ and RS from the centre is 6 cm. If the length of chord PQ is 18 cm, find the length of the other chord.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "9. A line from the centre of a circle cuts a 10 cm chord at right angle where radius of the circle is 6 cm. What is the length from the centre to the chord?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 8.1",
+     "q": "10. In a circle, a perpendicular is drawn from the centre to chord AB. If mA̅B̅ = 12 cm, what is the length of each segment after bisecting?",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. Four possible answers are given for the following questions. Choose the correct answer. (i) Distance of a point on the circumference to the centre of the circle is called:",
+     "opts": [
+      "radius",
+      "arc",
+      "chord",
+      "tangent"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (ii) Radii of same circles are:",
+     "opts": [
+      "all unequal",
+      "all equal",
+      "half of each chord",
+      "double of the diameter"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (iii) The boundary of the circle is called:",
+     "opts": [
+      "chord",
+      "segment",
+      "circumference",
+      "diameter"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (iv) Any part of a circumference is called:",
+     "opts": [
+      "chord",
+      "diameter",
+      "radius",
+      "arc"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (v) A chord passing through the centre of the circle is called:",
+     "opts": [
+      "radius",
+      "diameter",
+      "secant",
+      "circumference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (vi) In the given figure, what is AB? (figure in book)",
+     "opts": [
+      "diameter",
+      "tangent",
+      "chord",
+      "arc"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (vii) In the given figure, major arc is: (figure in book)",
+     "opts": [
+      "m arc AB",
+      "m arc BC",
+      "m arc BDC",
+      "m arc AD"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (viii) ______ circle(s) can pass through the three non-collinear points.",
+     "opts": [
+      "one",
+      "two",
+      "three",
+      "many"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (ix) Perpendicular bisector of a chord always passes through the ______ of circle.",
+     "opts": [
+      "arc",
+      "radius",
+      "centre",
+      "circumference"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 8",
+     "q": "1. (x) The sum of the measures of central angles of a circle is:",
+     "opts": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 8",
+     "q": "2. On a circular clock with a radius of 6 cm, the points from 2 to 10 form a chord that is 10 cm long. Find the perpendicular distance from the centre of clock to the chord.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 8",
+     "q": "3. A chord 6 cm long is at a distance of 4 cm from the centre. Calculate the radius of the circle.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 9: Tangent and Angles of a Circle (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 64,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "Find the value of x. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "Find the angle ABC. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "A, B and C are points on the circumference of a circle with centre at O. AC is the diameter of the circle and DE is the tangent to the circle at the point C and m∠BCD = 62°. Find (i) m∠BCA. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "A, B and C are points on the circumference of a circle with centre at O. AC is the diameter of the circle and DE is the tangent to the circle at the point C and m∠BCD = 62°. Find (ii) m∠BAC. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "In a historical monument, a circular fountain with a radius of 3 m is built. A flagpole is erected 7 m away from the centre of the fountain. Two ropes from the pole are tied to the edge of the fountain, just touching it. Find the length of each rope.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "Two circular gears touch each other externally for proper rotation in a machine. The radii of the two circular gears are 5 cm and 7 cm. What is the distance between their centres if they touch externally?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.1",
+     "q": "A small sensor lies inside a satellite dish and touches its wall internally. If the dish has radius 15 cm and the sensor has radius 2.5 cm, find the distance between their centres.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "A, B, C and D are points on circumference of a circle with centre at O as shown in figure. Find the angle x. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "In the adjoining figure m∠BDC = 74°, find m∠BAC, m∠BOC and m∠OBC. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find the angles x and y in the following figures. (i) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find the angles x and y in the following figures. (ii) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find the angles x and y in the following figures. (iii) (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find θ, when (i) ℓ = 3 cm, r = 2.2 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find θ, when (ii) ℓ = 5.6 cm, r = 2 cm",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find r, when (i) ℓ = 5.5 cm, θ = 40°20′",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find r, when (ii) ℓ = 13 cm, θ = 70°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find ℓ and area of sector, when (i) r = 1.7 cm, θ = 0.25 radian",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Find ℓ and area of sector, when (ii) r = 3 cm, θ = 45°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 9.2",
+     "q": "Uzma cut a pizza of radius 14 cm into 8 equal slices. What is the area of one slice (sector).",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 9.2",
+     "q": "The perimeter and area of a sector are 14 cm and 10 cm² respectively. Find the radius of the circle and the central angle of the sector.",
+     "marks": 4
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "Tangent is a line that touches the circumference of the circle at:",
+     "opts": [
+      "many points",
+      "three points",
+      "two points",
+      "one point"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "__________ tangents can be drawn to a circle from a point outside the circle.",
+     "opts": [
+      "one",
+      "two",
+      "three",
+      "many"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "__________ tangents can be drawn to a circle from centre of the circle.",
+     "opts": [
+      "zero",
+      "one",
+      "two",
+      "three"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "In circle, radius and tangent are:",
+     "opts": [
+      "parallel",
+      "equal",
+      "perpendicular",
+      "zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "An angle in a segment greater than a semicircle is __________ angle:",
+     "opts": [
+      "an acute",
+      "right",
+      "an obtuse",
+      "straight"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "The angle subtended by the arc at the centre of the circle is called:",
+     "opts": [
+      "acute angle",
+      "central angle",
+      "right angle",
+      "complete angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "What is the measure of an angle inscribed in a semi-circle?",
+     "opts": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "Any two angles in the same segment of the circle are:",
+     "opts": [
+      "supplementary",
+      "complementary",
+      "equal",
+      "zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "Area of the sector of the circle = __________",
+     "opts": [
+      "(1)/(2) rθ",
+      "(3)/(2) r²θ",
+      "(1)/(2) r²θ",
+      "(3)/(2) rθ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 9",
+     "q": "If r = 6 cm and θ = 2 radians, then arc length is:",
+     "opts": [
+      "12 cm",
+      "8 cm",
+      "6 cm",
+      "3 cm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 9",
+     "q": "In the adjoining figure, find the radius of the circle. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 9",
+     "q": "Find the angles a, b, c and d in the given figure, if O is the centre of the circle. (figure in book)",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 9",
+     "q": "A triangular frame within a semicircular gate joins the ends of the diameter to the peak. What is the angle formed at the peak?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 9",
+     "q": "A circular birthday cake has a radius of 15 cm. A slice has an arc length of 10 cm. What is the area of this slice?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 9",
+     "q": "A sector cut from a circle of radius 5 cm has a perimeter of 16 cm. Find area of this sector.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 10: Practical Geometry of Circles (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 66,
+   "questions": [
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "Construct a circle with the help of given radius and verify its centre by construction: (i) r = 1.5 cm",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "Construct a circle with the help of given radius and verify its centre by construction: (ii) r = 1.7 cm",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "Construct a circle with the help of given radius and verify its centre by construction: (iii) r = 2 cm",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "Take any three non-collinear points P, Q, R and construct a circle passing through these points.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "Draw an arc ABC and complete a circle by finding its centre.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "Take any three non-collinear points (locations of the lamp posts in the park), construct a circle passing through all these points.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.1",
+     "q": "A part of the Ferris wheel rim is visible as an arc. Using any three points on the arc, construct the circle by finding its centre.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.2",
+     "q": "Draw a circle of radius 1.5 cm and draw a tangent at point P, when P is at a distance of 8 cm from its centre.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.2",
+     "q": "Draw a circle of radius 1.6 cm. Draw two tangents that meet an angle of 30°.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.2",
+     "q": "Draw a tangent to any point on a circular part of the track having radius = 2 cm.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 10.2",
+     "q": "From a pulley point, construct two tangents to a machine wheel having r = 2.1 cm, such that the angle between them is 30°.",
+     "marks": 4
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "In the adjacent figure, ABC is: (figure in book)",
+     "opts": [
+      "a chord",
+      "an arc",
+      "a tangent",
+      "a secant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "There are __________ types of arcs.",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "Right bisector of the chord of a circle always passes through the:",
+     "opts": [
+      "diameter",
+      "non-collinear points",
+      "radius",
+      "centre"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "A circle has only one:",
+     "opts": [
+      "chord",
+      "centre",
+      "diameter",
+      "secant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "The point where two tangents meet outside a circle forms:",
+     "opts": [
+      "a semicircle",
+      "a diameter",
+      "a radius",
+      "an angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "Two equal tangents from a point to a circle can be drawn when the point is __________ the circle.",
+     "opts": [
+      "on",
+      "inside",
+      "outside",
+      "at centre of"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "Tangents drawn from a single external point to a circle are:",
+     "opts": [
+      "unequal in length",
+      "perpendicular to each other",
+      "equal in length",
+      "inside the circle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "At least how many chords are needed to locate the centre of the circle?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "To draw a tangent at middle point of an arc, first step is to:",
+     "opts": [
+      "join endpoints of an arc",
+      "draw radius",
+      "draw a line perpendicular to chord",
+      "draw an angle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 10",
+     "q": "The angle between the radius and a tangent at the point of contact is:",
+     "opts": [
+      "30°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 10",
+     "q": "Draw a circle of radius 1.4 cm and draw a tangent at point P, when P lies on its circumference.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 10",
+     "q": "Draw a circle of radius 1.2 cm and draw a tangent at point P, when P is at a distance of 5 cm from the centre.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 10",
+     "q": "Draw a circle of radius 1.7 cm. Draw two tangents that meet an angle of 30°.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 11: Information Handling (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "long",
+     "section": "Exercise 11.1",
+     "q": "Find Q₁, Q₃, median, range, IQR and extreme values plot for the following data: 102, 98, 95, 100, 93, 110, 108, 104, 97, 96, 92, 101, 99, 105, 107. Also draw a box-and-whisker plot.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 11.1",
+     "q": "Draw the box-and-whisker plot, if min. value = 12, max. value = 26, median = 19, Q₁ = 14 and Q₃ = 24.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Exercise 11.1",
+     "q": "Construct a scatter diagram and draw a line of best fit for the following quiz scores for 8 students in a class: 1st quiz: 14, 28, 34, 36, 43, 45, 46, 49; 2nd quiz: 16, 20, 33, 35, 38, 39, 42, 43. Describe correlation between 1st and 2nd quiz scores also.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Find the range of the following data sets: (i) 63, 89, 98, 125, 79, 108, 117, 60",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Find the range of the following data sets: (ii) 43.5, 13.6, 18.9, 38.4, 61.4, 29.4",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "If the range and the lowest value of a set of data are 46.7 and 13.4 respectively, then find the highest value.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Calculate the range of the following data: Income (in Rs.): 4000–4500, 4500–5000, 5000–5500, 5500–6000, 6000–6500; No. of workers: 8, 12, 30, 21, 6.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "A group of 7 workers reported the number of items they assembled in a day as: 52, 55, 50, 53, 54, 56, 52. Find the standard deviation and variance of the items assembled.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "A librarian recorded the number of visitors during 5 days of a week. 120, 135, 130, 125, 140. Calculate the variance and standard deviation of visitors.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Machine A Output (units): 98, 100, 102, 101, 99. Machine B Output (units): 95, 100, 105, 90, 110. (i) Which machine has better performance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Machine A Output (units): 98, 100, 102, 101, 99. Machine B Output (units): 95, 100, 105, 90, 110. (ii) Which machine is more consistent?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise 11.2",
+     "q": "The monthly sales (rupees in lacs) for two salespersons over 6 months are: Person A: 5.5, 5.7, 5.4, 5.6, 5.8, 5.6. Person B: 5.5, 6.5, 4.5, 6.0, 5.0, 6.0. Compare their performance and consistency.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "A company forecasts monthly sales (rupees in millions): 15, 18, 14, 20, 13. Find variability in sales predictions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Unemployment rates (%) in five provinces are 5.2, 6.0, 4.8, 5.5, 6.2. Calculate standard deviation and describe is there balanced unemployment rate?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 11.2",
+     "q": "Find variance and standard deviation: (i) Σx = 45, Σx² = 421, n = 5",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "__________ is used to get the cumulative frequencies.",
+     "opts": [
+      "Addition",
+      "square root",
+      "multiplication",
+      "division"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "Second quartile represents:",
+     "opts": [
+      "mean",
+      "mode",
+      "median",
+      "variance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "First quartile divides the data into __________ equal parts.",
+     "opts": [
+      "Two",
+      "Three",
+      "four",
+      "ten"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "Difference between the highest and the lowest values is called:",
+     "opts": [
+      "mean",
+      "variance",
+      "range",
+      "standard deviation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "Scatter diagram represents a relationship between __________ variables.",
+     "opts": [
+      "five",
+      "two",
+      "three",
+      "four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "__________ is measure of dispersion:",
+     "opts": [
+      "mean",
+      "median",
+      "mode",
+      "variance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "Positive square root of variance is called:",
+     "opts": [
+      "mean",
+      "median",
+      "standard deviation",
+      "range"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "__________ is not measure of dispersion.",
+     "opts": [
+      "range",
+      "arithmetic mean",
+      "variance",
+      "standard deviation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "Variance of the data 8, 8, 8, 8, 8, 8 is:",
+     "opts": [
+      "0",
+      "16",
+      "8",
+      "48"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 11",
+     "q": "Range of first 20 natural numbers is:",
+     "opts": [
+      "20",
+      "10",
+      "19",
+      "30"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 11",
+     "q": "The summary statistics for a data set is given below. Show it with a box-and-whisker plot. Min. Value = 5, Max. Value = 70, Q₁ = 12.6, Median = 43, Q₃ = 55.6.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 11",
+     "q": "Find the range for the given data, 25, 30, 35, 40, 50, 60, 65, 75",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Review Exercise 11",
+     "q": "The sum of 5 numbers is 45 and the sum of their squares is 421. Find the mean and standard deviation of the data.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 11",
+     "q": "The monthly household expenses (rupees in thousands) of two families for 6 months were: Family A: 45, 47, 46, 48, 46, 47. Family B: 38, 52, 40, 50, 42, 49. Calculate the mean and standard deviation of the monthly expenses. Which family spends more on average? Which family has more stable expenses?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Book — Unit 12: Probability (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 96,
+   "questions": [
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Find the sample space for tossing three coins using tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A teacher randomly selects one boy and one girl from a group of 2 boys (Hamid, Ahmad) and 2 girls (Zainab, Samia). Draw a tree diagram and list the sample space for all possible outcomes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "If A is an event of a random experiment such that P(A) : P(Ā) = 17 : 15 and n(S) = 640, then find (i) P(Ā)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "If A is an event of a random experiment such that P(A) : P(Ā) = 17 : 15 and n(S) = 640, then find (ii) n(A)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A coin is tossed thrice. What is the probability of getting two consecutive tails?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A dice is rolled and coin is tossed together. (i) Find sample space by drawing possibility diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A dice is rolled and coin is tossed together. (ii) Find sample space by sketching tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A dice is rolled and coin is tossed together. (iii) What is a probability of getting a tail and an even number?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Two unbiased dice are rolled once. (i) Find sample space by sketching tree diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Two unbiased dice are rolled once. (ii) Find sample space by drawing possibility diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Two unbiased dice are rolled once. (iii) Find the probability of getting (a) same number on both dice.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Two unbiased dice are rolled once. (iii) Find the probability of getting (b) the product as a prime number.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Two unbiased dice are rolled once. (iii) Find the probability of getting (c) the sum as an even number.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Two unbiased dice are rolled once. (iii) Find the probability of getting (d) the sum as 13.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Three fair coins are tossed together. Find the probability of getting (i) all tails",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Three fair coins are tossed together. Find the probability of getting (ii) at least one head",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Three fair coins are tossed together. Find the probability of getting (iii) at most two tails",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Three fair coins are tossed together. Find the probability of getting (iv) 2 heads",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Three fair coins are tossed together. Find the probability of getting (v) at most 2 heads",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "Three fair coins are tossed together. Find the probability of getting (vi) no head",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ball at random from the bag. Find the probability that the ball drawn is (i) white",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ball at random from the bag. Find the probability that the ball drawn is (ii) red",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ball at random from the bag. Find the probability that the ball drawn is (iii) not white",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ball at random from the bag. Find the probability that the ball drawn is (iv) not black",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A number is selected at random from the set of whole numbers 1 to 15, both inclusive. Find the probability that the number selected is: (i) odd",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A number is selected at random from the set of whole numbers 1 to 15, both inclusive. Find the probability that the number selected is: (ii) a multiple of 5",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A number is selected at random from the set of whole numbers 1 to 15, both inclusive. Find the probability that the number selected is: (iii) the square of 2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A number is selected at random from the set of whole numbers 1 to 15, both inclusive. Find the probability that the number selected is: (iv) prime",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A number is selected at random from the set of whole numbers 1 to 15, both inclusive. Find the probability that the number selected is: (v) 20",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "If the probability of an event A is (7)/(10), then find the probability of the event “not A”.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.1",
+     "q": "A dice is rolled twice. Find the probability of having a number greater than 4 on each roll.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "The probability of a team winning any match is (3)/(10) and the probability of losing any match is (2)/(10). What is the probability that (i) the team wins or loses a particular match.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "The probability of a team winning any match is (3)/(10) and the probability of losing any match is (2)/(10). What is the probability that (ii) the team neither wins nor loses a match.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "In a single throw of two dice, find the probability of having sum of 7 or 11.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "Find the probability of getting a sum of 5 or 7 in a throw of two dice.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "A card is taken out at random from a standard pack of 52 cards. Find the probability of taking out. (i) A king or a Jack.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "A card is taken out at random from a standard pack of 52 cards. Find the probability of taking out. (ii) Neither a king nor a Jack.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "There are 15 cards in a bag marked as 1, 2, 3, …, 15. Find the probability of picking a card at random, the number written on which is a multiple of 5 or of 7.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "At a busy intersection, 50% of vehicles turn right, 30% turn left and 20% go straight. What is the probability that a randomly selected vehicle turn left or right?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "Two fair coins are tossed. What is the probability of getting either two heads or two tails?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise 12.2",
+     "q": "If A and B are two mutually exclusive events of a random experiment and P(not A) = 0.45, P(A ∪ B) = 0.65, then find P(B).",
+     "marks": 2
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "The probability of impossible event is:",
+     "opts": [
+      "0",
+      "1",
+      "2",
+      "−1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "What is the probability of getting a head when a fair coin is tossed once?",
+     "opts": [
+      "0",
+      "0.25",
+      "0.5",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "The sum of probabilities of all possible outcomes of an experiment is:",
+     "opts": [
+      "0.5",
+      "0.25",
+      "1",
+      "0.4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "If P(A) = 0.6, then the probability of event A not happening is:",
+     "opts": [
+      "0.4",
+      "0.6",
+      "1",
+      "1.6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "Two events are said to be mutually exclusive if:",
+     "opts": [
+      "they can happen at the same time.",
+      "one affects the other.",
+      "they cannot happen together.",
+      "they are always equal."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "If one coin is tossed and one dice is rolled, then the number of sample point are:",
+     "opts": [
+      "3",
+      "6",
+      "2",
+      "12"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "What is the probability of sure event?",
+     "opts": [
+      "1",
+      "0",
+      "(2)/(3)",
+      "(4)/(5)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "The probability of getting a number greater than 6 on dice is:",
+     "opts": [
+      "0.33",
+      "1",
+      "0",
+      "0.5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "__________ outcomes are possible when we draw a card from deck of cards.",
+     "opts": [
+      "13",
+      "1",
+      "52",
+      "26"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Review Exercise 12",
+     "q": "If P(E) = 0.07, then the probability of ‘not E’ is:",
+     "opts": [
+      "0.95",
+      "0.89",
+      "0.93",
+      "0.90"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Review Exercise 12",
+     "q": "Arshia selects a day from (Tuesday, Wednesday) and a time from (Morning, Evening). Draw a possibility diagram. Also sketch a tree diagram.",
+     "marks": 4
     }
    ]
   }

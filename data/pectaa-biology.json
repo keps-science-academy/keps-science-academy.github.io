@@ -3835,6 +3835,1678 @@
      "marks": 4
     }
    ]
+  },
+  {
+   "test": "Book — Chapter 1: Human Digestive System (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The three portions of the small intestine, in the correct order, are;",
+     "opts": [
+      "Duodenum, jejunum, ileum",
+      "Ileum, duodenum, jejunum",
+      "Colon, caecum, rectum",
+      "Caecum, colon, rectum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The wavelike movement of muscles that pushes food through the digestive system is called;",
+     "opts": [
+      "Chemical digestion",
+      "Mechanical digestion",
+      "Peristalsis",
+      "Absorption"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The part of the digestive system where no chemical digestion takes place is;",
+     "opts": [
+      "Oral cavity",
+      "Oesophagus",
+      "Stomach",
+      "Duodenum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which group of enzymes breaks up starches?",
+     "opts": [
+      "Proteases",
+      "Lipases",
+      "Amylases",
+      "Pepsin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The pancreas produces digestive enzymes and releases them into;",
+     "opts": [
+      "Colon",
+      "Gall bladder",
+      "Liver",
+      "Duodenum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In stomach, pepsinogen is converted into pepsin by the action of;",
+     "opts": [
+      "Bile salts",
+      "Hormones",
+      "HCl",
+      "Bicarbonate"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In which part are the carbohydrates, lipids and proteins digested?",
+     "opts": [
+      "Oral cavity",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The enzyme trypsin is found in;",
+     "opts": [
+      "Pancreatic juice",
+      "Bile",
+      "Gastric juice",
+      "Saliva"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The common bile duct carries bile from gall bladder to;",
+     "opts": [
+      "Stomach",
+      "Duodenum",
+      "Colon",
+      "Pancreas"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Why the small intestine has many folds and contains villi and microvilli?",
+     "opts": [
+      "To slow down the passage of food.",
+      "To promote food absorption.",
+      "To prevent the backflow of chyme.",
+      "To produce enzymes."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "State the role of salivary glands in digestion.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What do the terms swallowing and peristalsis mean?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What are the functions of HCl in gastric juice?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "State the role of pancreatic juice in digestion of food.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Write a brief note on the structure of villi.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the absorption of food in small intestine.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain the role of oral cavity in the digestive system.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain the structure and functions of stomach.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Justify the importance of liver and pancreas in digestion.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 2: Human Respiratory System (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 34,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Breathing means;",
+     "opts": [
+      "Breakdown of C-H bonds to produce energy",
+      "Movements that take air in and out of body",
+      "Getting oxygen from the air and removing carbon dioxide",
+      "Transport of oxygen through blood to different parts of the body"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which path does air take immediately after passing through the larynx?",
+     "opts": [
+      "Pharynx",
+      "Bronchi",
+      "Trachea",
+      "Alveoli"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Why are alveoli surrounded by capillaries?",
+     "opts": [
+      "To absorb water",
+      "To exchange gases",
+      "To produce mucus",
+      "To trap dust particles"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which feature of alveoli helps in rapid gas exchange?",
+     "opts": [
+      "Thick walls",
+      "Large diameter",
+      "Moist surface",
+      "Strong muscles"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which action increases lung volume during breathing?",
+     "opts": [
+      "Relaxing the diaphragm",
+      "Contracting intercostal muscles",
+      "Closing the trachea",
+      "Stiffening alveolar walls"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Inhaled air contains 21% oxygen. What is its percentage in exhaled air?",
+     "opts": [
+      "0%",
+      "16%",
+      "21%",
+      "42%"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which factor controls the breathing rate?",
+     "opts": [
+      "Carbon dioxide in blood",
+      "Oxygen in blood",
+      "Carbon dioxide in muscles",
+      "Oxygen in muscles"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between gaseous exchange and breathing.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between breathing and cellular respiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What is the function of cartilages present in the walls of trachea and bronchi?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What is the average breathing rate in human at rest and during exercise?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "How does the structure of alveoli maximize gas exchange?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Complete the following table: Feature / Inspired Air / Expired Air — Oxygen: 21% / ______; Carbon dioxide: ______ / 4%; Nitrogen: 79% / ______ (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain the process of inhalation and exhalation step by step.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Write a short note on the major parts of the human air passageway.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the functions and locations of the bronchus, trachea, and alveoli.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 3: Human Blood Circulatory System (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 37,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which component of blood is mainly responsible for carrying oxygen?",
+     "opts": [
+      "White blood cells",
+      "Platelets",
+      "Red blood cells",
+      "Plasma"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "A person with low platelet count is likely to face difficulty in:",
+     "opts": [
+      "Fighting infections",
+      "Breathing",
+      "Clotting blood",
+      "Transporting oxygen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of the following layer is found in all blood vessels?",
+     "opts": [
+      "Smooth muscle",
+      "Endothelium",
+      "Skeletal muscle",
+      "Connective tissue"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of the following contains deoxygenated blood in an adult human?",
+     "opts": [
+      "Left atrium",
+      "Pulmonary artery",
+      "Pulmonary vein",
+      "Aorta"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "When fibrinogen makes blood clot it separates from blood and the rest is;",
+     "opts": [
+      "Plasma",
+      "Lymph",
+      "Serum",
+      "Pus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which heart chamber has the thickest walls?",
+     "opts": [
+      "Right atrium",
+      "Left atrium",
+      "Left ventricle",
+      "Right ventricle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The exchange of materials between the blood and tissues occurs in;",
+     "opts": [
+      "Arteries",
+      "Veins",
+      "Capillaries",
+      "Arteries and veins"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "All veins carry deoxygenated blood except the ______ vein.",
+     "opts": [
+      "Vena cava",
+      "Hepatic portal",
+      "Pulmonary",
+      "Renal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "If the bicuspid valve is damaged, which flow of blood will be affected?",
+     "opts": [
+      "From left atrium to left ventricle",
+      "From right atrium to right ventricle",
+      "From left ventricle to aorta",
+      "From lungs to left atrium"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "List the types of cells present in blood along with their functions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between atria and ventricles.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Trace the flow of blood from the vena cava to various body parts.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Colour the following diagram of heart to show oxygenated and deoxygenated blood. Label the different structures as marked. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the functions of the components of blood.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain how blood transports materials throughout the human body.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain the structure of the heart with a diagram.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Compare the structure and function of an artery, a vein and a capillary.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 4: Human Urinary System (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 43,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The process of regulating the amount of water in body fluid is called;",
+     "opts": [
+      "Filtration",
+      "Reabsorption",
+      "Tubular secretion",
+      "Osmoregulation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What happens in the proximal convoluted tubule of nephron?",
+     "opts": [
+      "Blood is filtered by glomerulus",
+      "Reabsorption of water and nutrients occurs",
+      "Urine is stored",
+      "Water is secreted into the bloodstream"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which structure is responsible for filtering blood to produce urine?",
+     "opts": [
+      "Nephron",
+      "Renal pelvis",
+      "Ureter",
+      "Renal capsule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which structure in nephron is responsible for filtering blood?",
+     "opts": [
+      "Loop of Henle",
+      "Glomerulus",
+      "Proximal convoluted tubule",
+      "Distal convoluted tubule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In which part of nephron, the reabsorption of nutrients occurs?",
+     "opts": [
+      "Glomerulus",
+      "Proximal convoluted tubule",
+      "Loop of Henle",
+      "Distal convoluted tubule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which process in nephron involves the active transport of materials from blood into nephron?",
+     "opts": [
+      "Filtration",
+      "Reabsorption",
+      "Secretion",
+      "Excretion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which is NOT present in the filtrate entering the Bowman's capsule of nephron?",
+     "opts": [
+      "Water",
+      "Calcium ions",
+      "Blood cells",
+      "Urea"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Enlist the main parts of the human urinary system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Briefly describe how kidneys control the composition of blood.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Name the major parts of a nephron.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: i. Excretion and osmoregulation",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: ii. Renal cortex and renal medulla",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: iii. Renal corpuscle and renal tubule",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: iv. Pressure filtration and tubular secretion",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Label the parts of the diagrams (A) and (B): (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Write a note on the structure of kidney.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the structure of a nephron and draw a labelled diagram.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the process of pressure filtration and re-absorption in kidneys.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "What is tubular secretion? How it helps in removing wastes from blood?",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 5: Coordination (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 54,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Schwann cells are the supporting cells for neurons. They make:",
+     "opts": [
+      "Cell body",
+      "Axon",
+      "Myelin sheath",
+      "Dendrites"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which part of the brain controls balance while riding a bicycle?",
+     "opts": [
+      "Cerebrum",
+      "Medulla",
+      "Cerebellum",
+      "Spinal cord"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which part is responsible for sensations of temperature, hunger, thirst, and sleep?",
+     "opts": [
+      "Hypothalamus",
+      "Thalamus",
+      "Pons",
+      "Cerebellum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "If a patient cannot remember things, which part of their brain may be affected?",
+     "opts": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla",
+      "Spinal cord"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "During danger, which system activates quickly?",
+     "opts": [
+      "Parasympathetic",
+      "Skeletal",
+      "Endocrine",
+      "Sympathetic"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Why are reflex actions faster than normal actions?",
+     "opts": [
+      "Brain processes them quickly",
+      "Brain is not involved",
+      "Signals move slower",
+      "They need thinking"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of these acts as exocrine as well as endocrine gland?",
+     "opts": [
+      "Pituitary",
+      "Thyroid",
+      "Adrenal",
+      "Pancreas"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The chemical messengers of the endocrine system are called;",
+     "opts": [
+      "Neurotransmitters",
+      "Hormones",
+      "Neurons",
+      "Enzymes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What could happen if hormone of parathyroid gland were missing?",
+     "opts": [
+      "Low calcium levels",
+      "High blood sugar",
+      "Weak muscles",
+      "Poor digestion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which endocrine gland prepares the body for \"fight or flight\" response?",
+     "opts": [
+      "Thyroid",
+      "Pituitary",
+      "Adrenal",
+      "Pancreas"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between sensory, motor, and inter-neurons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Define reflex action and the reflex arc.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between the following: (a) Dendrite and axon",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between the following: (b) Cerebrum and Cerebellum",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between the following: (c) Thalamus and Hypothalamus",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Identify the diagram and label the different parts. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Identify the following diagram, and locate the white matter, grey matter, three types of neuron, and ganglia. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the structure of a neuron and support your answer with a labelled diagram.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "What are the differences and similarities among the three types of neurons?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Write the major functions of the forebrain, midbrain, and hindbrain.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "What is meant by reflex action? Describe an example of reflex action and identify the reflex arc in this example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "State the hormones of the pituitary gland and write their functions.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Write notes on adrenal glands, pancreas, ovaries and testes.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 6: Reproduction (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In which part of the body oogenesis takes place?",
+     "opts": [
+      "Oviduct",
+      "Ovary",
+      "Uterus",
+      "Fallopian tube"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of the following is NOT a part of the male reproductive system?",
+     "opts": [
+      "Testes",
+      "Uterus",
+      "Epididymis",
+      "Prostate gland"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What is the function of acrosome?",
+     "opts": [
+      "Guides the sperm towards egg cell",
+      "Releases enzymes that help sperm penetrate the egg's outer layers",
+      "Activates the egg for fertilization",
+      "Helps in the fusion of sperm and egg nuclei"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What is the function of the Fallopian tubes?",
+     "opts": [
+      "Site of fertilization",
+      "Storage of eggs",
+      "Secretion of oestrogen",
+      "Transport of sperm to testes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Complete the chart of spermatogenesis by mentioning the names of cells and number of chromosomes (2n or 1n). (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Complete the chart of oogenesis by mentioning the names of cells and number of chromosomes (2n or 1n). (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Name the parts of the testis and ovary where gamete formation takes place.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What happens to the egg after it is released from the ovary?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Compare spermatogenesis and oogenesis in terms of the number of gametes produced.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Describe two major ways through which HIV can be transmitted.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between; ii. Spermatogenesis and oogenesis",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between; iii. Spermatocyte and oocyte",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the process of spermatogenesis.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the functions of the major parts of male reproductive system.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the functions the parts of female reproductive system.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain AIDS as an example of sexually transmitted diseases.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 7: Inheritance (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 51,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What is the relationship between a gene and an allele?",
+     "opts": [
+      "Alleles are alternative forms of a gene",
+      "Genes are alternative forms of an allele",
+      "Genes mask the effects of genes",
+      "Alleles and genes are unrelated"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which molecule is formed during transcription?",
+     "opts": [
+      "DNA",
+      "Protein",
+      "mRNA",
+      "Ribosome"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The central dogma of molecular biology is best represented by;",
+     "opts": [
+      "DNA + RNA = Protein",
+      "DNA -----> RNA + Protein",
+      "DNA -----> RNA -----> Protein",
+      "Protein -----> RNA -----> DNA"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What happens during transcription?",
+     "opts": [
+      "A new polypeptide is created",
+      "RNA is scanned by a ribosome.",
+      "A new copy of DNA is produced",
+      "A copy of RNA is made"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What is the role of DNA in protein synthesis?",
+     "opts": [
+      "Produces amino acids",
+      "Provides the template for mRNA formation",
+      "Transports proteins",
+      "Stores proteins"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The allele that is expressed, when two separate alleles are inherited;",
+     "opts": [
+      "Dominant",
+      "Recessive",
+      "Homozygous",
+      "Heterozygous"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of these is a reason why pea plants were suitable for Mendel's experiments?",
+     "opts": [
+      "Long life cycle",
+      "Easy to cross-pollinate",
+      "Few seeds produced per plant",
+      "No variation in traits"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What does Mendel's Law of Segregation state?",
+     "opts": [
+      "Genes are linked together",
+      "Each allele separates during gamete formation",
+      "Dominant traits appear in all generations",
+      "Alleles blend together"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In peas, allele for purple flower (P) is dominant over the allele for white flower (p). If a white flower is crossed with a heterozygous purple flower (Pp), what will be the ratio of offspring?",
+     "opts": [
+      "100% purple",
+      "75% purple & 25% white",
+      "50% purple & 50% white",
+      "100% white"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Write down the combination of alleles in the gametes of a plant, which has genotype Rryy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "State Mendel's law of segregation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "State Mendel's law of independent assortment.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Define monohybrid cross and a dihybrid cross and give an example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Draw a cross between two pea plants. One of them has round green seeds (RRyy) while the other has wrinkled yellow seeds (rrYY).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: Gene and allele",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: F1 and F2 generations",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: Dominant and recessive",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: Homozygous and heterozygous",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between: Genotype and phenotype",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "In the following diagram of a cell, label the components and the processes. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Why did Mendel choose pea plants for his genetic experiments?",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe Mendel's experiment on two-character inheritance and state the law he proposed.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe Mendel's Law of Segregation? Give an example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe how DNA and RNA take part in the synthesis of a protein.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 8: Biotechnology (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 39,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In genetic engineering, the first step is:",
+     "opts": [
+      "Inserting DNA into the organism",
+      "Cutting the desired gene from DNA",
+      "Growing the modified organism",
+      "Making proteins from the gene"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of these is often used as a vector in genetic engineering?",
+     "opts": [
+      "Virus",
+      "Fungi",
+      "Yeast",
+      "Blood cell"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In genetic engineering, the desired gene is usually inserted into a bacterium by using:",
+     "opts": [
+      "Protein",
+      "Another bacterium",
+      "Vector",
+      "Enzyme"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In genetic engineering, after inserting the gene, the host cell is allowed to:",
+     "opts": [
+      "Mutate randomly",
+      "Die naturally",
+      "Multiply and express the gene",
+      "Produce waste"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "In genetic engineering, \"recombinant DNA\" means:",
+     "opts": [
+      "Natural DNA",
+      "DNA copied by mistake",
+      "DNA joined from two sources",
+      "DNA destroyed by enzymes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "A gene for toxin production is inserted into a plant for:",
+     "opts": [
+      "Reducing water need",
+      "Increasing vitamin content",
+      "Resisting insect attacks",
+      "Speeding up flowering"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Genetically modified bacteria produce the following products, except;",
+     "opts": [
+      "Hepatitis B vaccine",
+      "Growth hormone",
+      "Insulin",
+      "Interferon"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which biotechnology products help against viral infections?",
+     "opts": [
+      "Antibiotics",
+      "Vaccines",
+      "Clotting factors",
+      "Growth hormone"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Golden rice is a genetically modified plant to increase:",
+     "opts": [
+      "Protein",
+      "Vitamin A",
+      "Iron",
+      "Calcium"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What is a plasmid? Why biologists use plasmids in genetic engineering?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "The following diagram shows how a gene is transferred to bacterial cell. Identify the structures labelled as 1 to 5. (figure in book)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "What do you mean by genetically modified organism?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "List two types of medical products that can be produced using genetic engineering.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "List two ways by which genetic engineering may improve crops.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain with examples that food biotechnology has advanced agriculture.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain with examples that medical biotechnology has advanced healthcare in diabetes and cancer.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Enlist the steps for transferring a human gene into a bacterial cell.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the advantages of gene editing.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 9: Diseases and Immunity (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "A doctor finds bacteria in a patient's blood sample. What type of disease is the patient suffering from?",
+     "opts": [
+      "Infectious disease",
+      "Non-infectious disease",
+      "Genetic disorder",
+      "Nutritional deficiency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of the following is an example of an infectious disease?",
+     "opts": [
+      "Diabetes",
+      "Hypertension",
+      "Influenza",
+      "Osteoporosis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "A person develops rabies after being bitten by a dog. This is an example of:",
+     "opts": [
+      "Non-infectious disease",
+      "Food-borne illness",
+      "Zoonotic disease",
+      "Genetic disorder"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of the following is a vector-borne disease?",
+     "opts": [
+      "AIDS",
+      "Malaria",
+      "Tuberculosis",
+      "Diabetes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "A person develops dengue fever after a mosquito bite. In this case, the mosquito acts as:",
+     "opts": [
+      "Host",
+      "Pathogen",
+      "Vector",
+      "Reservoir"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of the following is the first line of defence against pathogens?",
+     "opts": [
+      "Antibodies",
+      "Skin and mucous membranes",
+      "T cells",
+      "B cells"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Skin is categorized as;",
+     "opts": [
+      "Non-specific defence",
+      "Specific defence",
+      "Acquired immunity",
+      "Passive Immunity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "What triggers an allergic reaction?",
+     "opts": [
+      "Pathogens",
+      "Allergens",
+      "Antigens",
+      "Antibodies"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Define infectious diseases.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Define zoonotic diseases. Also give examples",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Enlist allergies with some common types.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Differentiate between innate and acquired immunity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Describe the role of skin as a component of defence system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "State the role of mucous membranes in defence.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe infectious and non-infectious diseases and their types with examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe vector borne diseases with examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the roles of T-cells and B-cells in immunity.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Write a note on blood clotting.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Book — Chapter 10: Evolution (ALP)",
+   "syllabus": "Exercise questions, ALP-filtered",
+   "marks": 39,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "The survival and reproduction of individuals with advantageous traits is called:",
+     "opts": [
+      "Mutations",
+      "Gene flow",
+      "Natural selection",
+      "Asexual reproduction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which characteristics in whales supports that their ancestors lived on land?",
+     "opts": [
+      "Big body",
+      "Fins",
+      "Pelvic bones",
+      "Stream-lined body"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Farmers choose best cows to breed. It is an example of:",
+     "opts": [
+      "Natural selection",
+      "Selective breeding",
+      "Adaptation",
+      "Genetic mutation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "A new variation appears suddenly and helps survival. What happens next?",
+     "opts": [
+      "It disappears",
+      "It spreads through population",
+      "It causes disease",
+      "It's removed by natural selection"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which of these is a vestigial structure?",
+     "opts": [
+      "Human ear muscles",
+      "Wings of Sparrow",
+      "Beak of duck",
+      "Tail of cat"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Which pair are homologous structures?",
+     "opts": [
+      "Bird wings and butterfly wings",
+      "Dolphin fins and shark fins",
+      "Human arms and dolphin fins",
+      "bat wings and bird wings"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Human appendix is a vestigial organ because it:",
+     "opts": [
+      "Has a major digestive function",
+      "Is part of the immune system",
+      "Is no longer useful for digestion",
+      "Helps in absorbing nutrients"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Exercise A",
+     "q": "Artificial selection is similar to natural selection because;",
+     "opts": [
+      "Environmental conditions play role in both",
+      "Both occur over millions of years",
+      "Both are carried out by humans",
+      "Both depend upon variations among individuals"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Write a short note on selective breeding.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "Provide examples of homologous structures.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Exercise B. Write short answers",
+     "q": "List the steps in the process of natural selection.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Explain the theory of evolution by natural selection.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Describe the sources of variation.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Justify how fossil record provides an evidence of evolution.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "Write a note on homologous structures as an evidence of evolution.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "section": "Exercise C. Write answers in detail",
+     "q": "What are vestigial structures? Explain how they provide evidence of evolution.",
+     "marks": 5
+    }
+   ]
   }
  ]
 }
