@@ -289,7 +289,7 @@ body.kpg-locked .wrap,body.kpg-locked footer.appfoot,body.kpg-locked #userBar,bo
 .statrow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 2px}
 /* ===== PRINT ===== */
 #printRoot{display:none}
-@page{size:A4;margin:11mm}
+@page{size:A4 portrait;margin:11mm}
 @page twoup{size:A4 landscape;margin:6mm}
 @media print{
   body>*:not(#printRoot){display:none !important}
@@ -502,7 +502,7 @@ body.kpg-locked .wrap,body.kpg-locked footer.appfoot,body.kpg-locked #userBar,bo
 
     <div class="card" id="pectaaCard">
       <h2>🏦 PECTAA Item Bank — Grade 9 &amp; 10</h2>
-      <p class="hint" style="margin-top:0">All questions from the PECTAA Grade 10 Student Preparation Item Bank (Smart Syllabus ALP 2026–27). <b>Pick a Subject → pick a Test/Chapter → tick questions → “Add Selected to Paper”</b>, then check the paper preview below and Print / save PDF. For an Urdu paper, set Medium to “Urdu” in Paper Setup and use the AI Translate button.</p>
+      <p class="hint" style="margin-top:0">PECTAA Grade 10 Item Bank tests plus full BOOK exercise questions chapter-wise (Smart Syllabus ALP 2026–27) — book chapters appear in the Test list as “Book — Chapter/Unit … (ALP)”. <b>Pick a Subject → pick a Test/Chapter → tick questions → “Add Selected to Paper”</b>, then check the paper preview below and Print / save PDF. For an Urdu paper, set Medium to “Urdu” in Paper Setup and use the AI Translate button.</p>
       <div class="row3">
         <div><label class="fl" for="pbGrade">Grade</label>
           <select id="pbGrade"><option value="10">Grade 10</option><option value="9">Grade 9</option></select></div>
@@ -707,7 +707,7 @@ body.kpg-locked .wrap,body.kpg-locked footer.appfoot,body.kpg-locked #userBar,bo
       <div style="margin-top:10px">
         <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;font-size:14px">
           <input type="checkbox" id="inTwoUp" style="margin-top:2px">
-          <span>✂ <b>2 Tests on One Page</b> (2 copies, with cut line) — the Paper PDF and Print will come as two copies on one landscape sheet</span>
+          <span>✂ <b>2 Tests on One Page</b> (2 copies, with cut line) — the Paper PDF and Print will AUTOMATICALLY come as two copies on one A4 LANDSCAPE sheet (no manual orientation needed); single paper stays A4 portrait</span>
         </label>
         <div class="hint" id="twoUpHint">The Answer Key will stay single.</div>
         <div class="hint" id="twoUpNote" style="display:none;color:var(--warn)">2-up does not apply to Side by Side (it is already one full sheet).</div>
@@ -4132,8 +4132,10 @@ function fixLatexSymbols(s) {
   t = t.replace(/\\sqrt(?![A-Za-z])/g, "√");
   /* superscript: ^n ya ^{n} — SIRF ek digit/minus, aur SIRF jab peeche
      harf/number/")" ho; warna text waisa hi rehta hai */
-  t = t.replace(/([A-Za-z0-9)])\^\{([0-9−-])\}/g, function (m, pre, e) { return pre + SUPERSCRIPT_MAP[e]; });
-  t = t.replace(/([A-Za-z0-9)])\^([0-9−-])/g, function (m, pre, e) { return pre + SUPERSCRIPT_MAP[e]; });
+  function supAll(e) { return e.split("").map(function (c) { return SUPERSCRIPT_MAP[c] || c; }).join(""); }
+  t = t.replace(/([A-Za-z0-9)])\^\{(-?[0-9]+)\}/g, function (m, pre, e) { return pre + supAll(e); });
+  t = t.replace(/([A-Za-z0-9)])\^(-?[0-9]+)/g, function (m, pre, e) { return pre + supAll(e); });
+  t = t.replace(/\^T(?![A-Za-z])/g, "ᵀ");
   return t;
 }
 /* Paste saaf karna (text mode, AI call se pehle): whitespace artifacts
@@ -6668,9 +6670,9 @@ else init();
         }
         html += '<label style="display:block;padding:5px 6px;border-bottom:1px dashed var(--line);cursor:pointer">' +
           '<input type="checkbox" class="pb-q" data-t="' + tIdx + '" data-q="' + qIdx + '" data-marks="' + (q.marks || 1) + '"> ' +
-          '<b>' + q.type.toUpperCase() + '</b> <span dir="auto">' + esc(q.q) + '</span>' +
+          '<b>' + q.type.toUpperCase() + '</b> <span dir="auto">' + esc(fixLatexSymbols(q.q)).replace(/\n/g, "<br>") + '</span>' +
           (q.type === "mcq" && q.opts ? '<br><small style="color:var(--mut)">' +
-            q.opts.map(function (o, oi) { return "(" + LETTERS[oi] + ") " + esc(o); }).join(" &nbsp; ") + '</small>' : '') +
+            q.opts.map(function (o, oi) { return "(" + LETTERS[oi] + ") " + esc(fixLatexSymbols(o)).replace(/\n/g, "<br>"); }).join(" &nbsp; ") + '</small>' : '') +
           ' <small style="color:var(--mut)">[' + (q.marks || 1) + ' marks]</small></label>';
       });
     });
@@ -6761,8 +6763,8 @@ else init();
         if (!sec) { sec = makeSection(type); state.sections.push(sec); }
         if (byType[type][0].marks) sec.marksEach = byType[type][0].marks;
         byType[type].forEach(function (q) {
-          if (type === "mcq") sec.questions.push({ q: q.q, opts: (q.opts || ["", "", "", ""]).slice(0, 4), ans: (typeof q.ans === "number" ? q.ans : -1) });
-          else sec.questions.push({ q: q.q });
+          if (type === "mcq") sec.questions.push({ q: fixLatexSymbols(q.q), opts: (q.opts || ["", "", "", ""]).slice(0, 4).map(fixLatexSymbols), ans: (typeof q.ans === "number" ? q.ans : -1) });
+          else sec.questions.push({ q: fixLatexSymbols(q.q) });
         });
       });
       state.setup.clazz = "10th";
