@@ -502,7 +502,7 @@ body.kpg-locked .wrap,body.kpg-locked footer.appfoot,body.kpg-locked #userBar,bo
 
     <div class="card" id="pectaaCard">
       <h2>🏦 PECTAA Item Bank — Grade 9 &amp; 10</h2>
-      <p class="hint" style="margin-top:0">PECTAA Grade 10 Item Bank tests plus full BOOK exercise questions chapter-wise (Smart Syllabus ALP 2026–27) — book chapters appear in the Test list as “Book — Chapter/Unit … (ALP)”. <b>Pick a Subject → pick a Test/Chapter → tick questions → “Add Selected to Paper”</b>, then check the paper preview below and Print / save PDF. For an Urdu paper, set Medium to “Urdu” in Paper Setup and use the AI Translate button.</p>
+      <p class="hint" style="margin-top:0">PECTAA Grade 9 &amp; Grade 10 Item Bank tests (Smart Syllabus ALP 2026–27; Grade 10 also has full BOOK exercise questions chapter-wise — book chapters appear in the Test list as “Book — Chapter/Unit … (ALP)”). <b>Pick a Subject → pick a Test/Chapter → tick questions → “Add Selected to Paper”</b>, then check the paper preview below and Print / save PDF. For an Urdu paper, set Medium to “Urdu” in Paper Setup and use the AI Translate button.</p>
       <div class="row3">
         <div><label class="fl" for="pbGrade">Grade</label>
           <select id="pbGrade"><option value="10">Grade 10</option><option value="9">Grade 9</option></select></div>
@@ -6633,11 +6633,25 @@ function init() {
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
 else init();
 
-/* ================= PECTAA ITEM BANK — GRADE 10 ================= */
+/* ================= PECTAA ITEM BANK — GRADE 9 & 10 ================= */
 (function () {
-  var pbData = null, pbSubjectKey = "";
+  var pbData = null, pbSubjectKey = "", pbGradeKey = "10";
   var PB_NAMES = { "mathematics": "Mathematics", "physics": "Physics", "chemistry": "Chemistry",
-    "biology": "Biology", "computer-science": "Computer Science", "english": "English", "pakistan-studies": "Pakistan Studies", "urdu": "Urdu", "tarjama": "Tarjama-tul-Quran" };
+    "biology": "Biology", "computer-science": "Computer Science", "english": "English", "pakistan-studies": "Pakistan Studies", "islamiat": "Islamiat", "urdu": "Urdu", "tarjama": "Tarjama-tul-Quran" };
+  var PB_SUBJECTS = {
+    "10": [["mathematics","Mathematics"],["physics","Physics"],["chemistry","Chemistry"],["biology","Biology"],["computer-science","Computer Science & Entrepreneurship"],["english","English"],["pakistan-studies","Pakistan Studies"],["urdu","Urdu"],["tarjama","Tarjama-tul-Quran"]],
+    "9": [["mathematics","Mathematics"],["physics","Physics"],["chemistry","Chemistry"],["biology","Biology"],["computer-science","Computer Science & Entrepreneurship"],["english","English"],["islamiat","Islamiat (Compulsory)"],["urdu","Urdu"],["tarjama","Tarjama-tul-Quran"]]
+  };
+  function pbFillSubjects(grade) {
+    var keep = $("pbSubject").value;
+    var html = '<option value="">— select subject —</option>';
+    (PB_SUBJECTS[grade] || []).forEach(function (pair) {
+      html += '<option value="' + pair[0] + '">' + esc(pair[1]) + '</option>';
+    });
+    $("pbSubject").innerHTML = html;
+    var valid = (PB_SUBJECTS[grade] || []).some(function (pair) { return pair[0] === keep; });
+    $("pbSubject").value = valid ? keep : "";
+  }
   function $(id) { return document.getElementById(id); }
   function pbSelected() {
     return Array.prototype.slice.call(document.querySelectorAll("#pbList input.pb-q:checked"));
@@ -6690,14 +6704,15 @@ else init();
     pbUpdateCount();
   }
   function pbLoadSubject(key) {
+    var grade = pbGradeKey;
     pbSubjectKey = key; pbData = null;
     $("pbTest").innerHTML = '<option value="">— loading… —</option>';
     $("pbStatus").textContent = "Loading…";
-    fetch("data/pectaa-" + key + ".json").then(function (r) {
+    fetch("data/pectaa" + (grade === "9" ? "9" : "") + "-" + key + ".json").then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (data) {
-      if (pbSubjectKey !== key) return;
+      if (pbSubjectKey !== key || pbGradeKey !== grade) return;
       pbData = data;
       var total = 0;
       var opts = '<option value="">All tests</option>';
@@ -6707,7 +6722,7 @@ else init();
           ' (' + t.questions.length + ')</option>';
       });
       $("pbTest").innerHTML = opts;
-      $("pbStatus").textContent = data.subject + ": " + data.tests.length + " tests, " + total + " questions loaded.";
+      $("pbStatus").textContent = "Grade " + grade + " " + data.subject + ": " + data.tests.length + " tests, " + total + " questions loaded.";
       pbRenderList();
     }).catch(function () {
       $("pbStatus").textContent = "⚠ This subject file could not load — check your internet and select again.";
@@ -6719,16 +6734,12 @@ else init();
     if (!$("pbSubject")) return;
     pbRenderList();
     $("pbGrade").addEventListener("change", function () {
-      if (this.value === "9") {
-        pbData = null;
-        $("pbSubject").disabled = true; $("pbTest").disabled = true;
-        $("pbList").innerHTML = '<div class="hint" style="padding:14px;text-align:center">📚 <b>Grade 9 Item Bank — coming soon.</b><br>PECTAA has not published the Grade 9 item banks yet (Grade 10 banks came in December 2026; Grade 9 mocks are in January 2027). As soon as PECTAA releases them, all Grade 9 subjects will appear here — MCQs, Short and Long questions, ready to select.</div>';
-        $("pbStatus").textContent = "";
-        pbUpdateCount();
-      } else {
-        $("pbSubject").disabled = false; $("pbTest").disabled = false;
-        if ($("pbSubject").value) pbLoadSubject($("pbSubject").value); else pbRenderList();
-      }
+      pbGradeKey = this.value;
+      pbData = null;
+      $("pbSubject").disabled = false; $("pbTest").disabled = false;
+      pbFillSubjects(pbGradeKey);
+      if ($("pbSubject").value) pbLoadSubject($("pbSubject").value);
+      else { $("pbTest").innerHTML = '<option value="">— select subject first —</option>'; $("pbStatus").textContent = ""; pbRenderList(); }
     });
     $("pbSubject").addEventListener("change", function () {
       if (this.value) pbLoadSubject(this.value);
@@ -6767,9 +6778,9 @@ else init();
           else sec.questions.push({ q: fixLatexSymbols(q.q) });
         });
       });
-      state.setup.clazz = "10th";
+      state.setup.clazz = (pbGradeKey === "9" ? "9th" : "10th");
       state.setup.subject = PB_NAMES[pbSubjectKey] || pbData.subject;
-      if (pbSubjectKey === "urdu" || pbSubjectKey === "tarjama") state.setup.medium = "ur";
+      if (pbSubjectKey === "urdu" || pbSubjectKey === "tarjama" || pbSubjectKey === "islamiat") state.setup.medium = "ur";
       state.setup.code = autoCode(state.setup.subject, state.setup.clazz);
       renderAll(); persist();
       $("pbStatus").textContent = "✔ " + sel.length + " questions added to the paper — check Questions / Preview below, then Print / PDF.";
