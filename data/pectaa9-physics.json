@@ -1,0 +1,3560 @@
+{
+ "subject": "Physics",
+ "class": "9th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter 1",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Vernier callipers have a least count of 0.01 cm. Which reading can be recorded with this instrument?",
+     "opts": [
+      "2.345 cm",
+      "2.346 cm",
+      "2.34 cm",
+      "2.347 cm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many SI base quantities are there?",
+     "opts": [
+      "3",
+      "6",
+      "7",
+      "9"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is a derived unit?",
+     "opts": [
+      "Newton",
+      "Mole",
+      "Meter",
+      "Second"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is 6400 km in scientific notation?",
+     "opts": [
+      "6.4 × 10² km",
+      "6.4 × 10⁻³ km",
+      "6.4 × 10³ km",
+      "6.4 × 10⁴ km"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which prefix represents 10⁻⁶?",
+     "opts": [
+      "Milli",
+      "Micro",
+      "Nano",
+      "Kilo"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which instrument measures the internal diameter of a tube?",
+     "opts": [
+      "Metre rule",
+      "Measuring cylinder",
+      "Vernier callipers",
+      "Screw gauge"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many significant figures does 0.0045 have?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many significant figures are in 1.25 × 10²³ km?",
+     "opts": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define significant figures.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the names of the seven base quantities.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write these measurements in scientific notation, using one significant figure in each answer: (i) 50 000 cm (ii) 3 000 g.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the pitch of a screw gauge?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how water displacement is used to measure the volume of a solid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are standard units needed for measurement?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is a physical quantity expressed in terms of a number and a unit?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Express (i) 0.00056 m and (ii) 72 000 g in scientific notation.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the construction and use of a micrometer screw gauge.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Chapter 2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a vector quantity?",
+     "opts": [
+      "Displacement",
+      "Mass",
+      "Time",
+      "Length"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A body is in motion if it:",
+     "opts": [
+      "Changes position relative to a reference point",
+      "Has a greater mass",
+      "Changes shape",
+      "Stays at rest relative to a reference point"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula gives the distance travelled at constant speed v in time t?",
+     "opts": [
+      "d = v × t",
+      "d = v ÷ t",
+      "d = t ÷ v",
+      "d = v × t²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is 30 km/h in m/s?",
+     "opts": [
+      "8.33 m/s",
+      "5.00 m/s",
+      "20.0 m/s",
+      "15.0 m/s"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The area under a speed–time graph gives:",
+     "opts": [
+      "Acceleration",
+      "Distance travelled",
+      "Speed",
+      "Time"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The y-axis of a speed time graph represents:",
+     "opts": [
+      "Time",
+      "Speed",
+      "Distance",
+      "Velocity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A cyclist travels at 4 m/s for 5 s. What area lies under the speed–time graph for this interval?",
+     "opts": [
+      "1 m",
+      "9 m",
+      "20 m",
+      "25 m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A ball is dropped from rest. What is its speed after 2 s? Take g = 10 m/s².",
+     "opts": [
+      "5 m/s",
+      "10 m/s",
+      "20 m/s",
+      "40 m/s"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define vector quantity with an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between speed and velocity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A runner travels 60 m due east and then 20 m due west. Find the runner’s final displacement from the starting point.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define graph.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A body starts from rest and reaches 12 m/s in 4 s with uniform acceleration. Calculate its acceleration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What information can be obtained from the area under a speed-time graph?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw the velocity vector v; a velocity of 300 m/s at an angle of 60° to the east of the north. (Example 2.1)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain how an arrow drawn to a stated scale represents a vector. Then describe the head-to-tail rule for adding two vectors.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A car passes a green traffic light at 5 m/s. It then accelerates uniformly at 1.5 m/s² for 5 s. Calculate its final velocity and displacement during those 5 s.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter 3",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The SI unit of momentum is:",
+     "opts": [
+      "N kg⁻¹",
+      "kg m/s",
+      "kg m/s²",
+      "kg m² s⁻²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which property of a body is a measure of its inertia?",
+     "opts": [
+      "Speed",
+      "Volume",
+      "Mass",
+      "Acceleration"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When the net force on a body is zero, what happens to its velocity?",
+     "opts": [
+      "It increases",
+      "It decreases",
+      "It remains constant",
+      "It reverses direction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which property stays the same when the same object is taken from Earth to the Moon?",
+     "opts": [
+      "Mass",
+      "Weight",
+      "Local gravitational acceleration",
+      "Gravitational force on the object"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A net force of 6 N acts on a mass of 2 kg. What is its acceleration?",
+     "opts": [
+      "2 m/s²",
+      "3 m/s²",
+      "6 m/s²",
+      "12 m/s²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which force prevents a shoe from slipping on dry ground when a person takes a step?",
+     "opts": [
+      "Friction",
+      "Weight",
+      "Air resistance",
+      "Magnetic force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The total momentum of an isolated system is:",
+     "opts": [
+      "Constant",
+      "Zero in all cases",
+      "Always increasing",
+      "Always decreasing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which collisions is total momentum conserved if the net external force is zero?",
+     "opts": [
+      "Elastic collisions only",
+      "Inelastic collisions only",
+      "Both types of collision",
+      "Neither type of collision"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "State the law of conservation of momentum.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define inertia.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does friction help a person walk?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State Newton’s third law of motion.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to the mechanical energy of a block as it slows down because of friction on a rough horizontal surface?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is the impulse of the net force on an object related to the change in its momentum?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A 10 kg block moves on a frictionless horizontal surface with an acceleration of 2 m/s². What is the force acting on the block? (Example 3.1)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe Newton’s laws of motion.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A 2 kg trolley moving at 4 m/s collides with a stationary 2 kg trolley. They stick together. Calculate their common velocity.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter 4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Unlike parallel forces act in:",
+     "opts": [
+      "The same direction",
+      "Opposite directions",
+      "Perpendicular directions",
+      "Directions at 45°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A force of 8 N acts east and a force of 3 N acts west on the same object. What is the resultant force?",
+     "opts": [
+      "5 N east",
+      "5 N west",
+      "11 N east",
+      "11 N west"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A force of 4 N acts at 30° above the horizontal. What is its vertical component?",
+     "opts": [
+      "1 N",
+      "2 N",
+      "3 N",
+      "4 N"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which quantity equals the product of force and its perpendicular moment arm?",
+     "opts": [
+      "Pressure",
+      "Power",
+      "Torque",
+      "Momentum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which object is in dynamic equilibrium?",
+     "opts": [
+      "A car moving at constant velocity",
+      "A car speeding up",
+      "A car turning a corner",
+      "A book resting on a table"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many conditions must be satisfied for a rigid body to be in complete equilibrium?",
+     "opts": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Two equal and opposite parallel forces acting along different lines form a:",
+     "opts": [
+      "Couple",
+      "Resultant",
+      "Component",
+      "Moment arm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which example requires a centripetal force?",
+     "opts": [
+      "A car turning a corner",
+      "A ball falling vertically",
+      "A plane flying in a straight line at constant speed",
+      "A book resting on a table"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What are unlike parallel forces?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is Turning effect of force?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the expression for the angle a force makes with the positive x-axis in terms of its positive components Fₓ and Fᵧ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the first condition for equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Two equal and opposite forces act on the same line on a body. What is the resultant force? Explain.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the second condition for equilibrium and explain how it applies to a balanced seesaw.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the horizontal and vertical components of a force of 10 N acting at 30° above the positive x-axis?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the principle of moments with an example.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "State the two conditions of equilibrium. Explain what each condition tells us about the motion of a body.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter 5",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A hoist delivers 600 W of useful power while lifting a 30 kg load vertically at constant speed. How far does the load rise in 5 s? Take g = 10 m/s².",
+     "opts": [
+      "2 m",
+      "5 m",
+      "10 m",
+      "20 m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is relationship between work and energy?",
+     "opts": [
+      "Work is energy transferred",
+      "Work is energy stored",
+      "Both A and B",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Formula of kinetic energy is:",
+     "opts": [
+      "K.E = mg",
+      "K.E = (1/2)mv²",
+      "K.E = w/t",
+      "K.E = mgh"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the total energy of an isolated system?",
+     "opts": [
+      "Constant",
+      "Increasing",
+      "Decreasing",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which expression gives the gravitational potential energy gained by a body of mass m when it rises through a height h?",
+     "opts": [
+      "mg",
+      "mgh",
+      "½mv²",
+      "mg/h"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the SI unit of power?",
+     "opts": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A machine does 240 J of work in 8 s. What is its power?",
+     "opts": [
+      "20 W",
+      "30 W",
+      "240 W",
+      "1920 W"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A bulb uses 100 J of electrical energy in 10 s. What is its average power?",
+     "opts": [
+      "1 W",
+      "10 W",
+      "100 W",
+      "1000 W"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "A ball falls from rest. Describe the changes in its gravitational potential energy and kinetic energy as it falls, ignoring air resistance.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What work is done by a force that is perpendicular to the displacement? Give a reason.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define energy with an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the law of conservation of energy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A body of mass 2 kg is lifted 3 m. Calculate the increase in its gravitational potential energy. Take g = 10 m/s².",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between work and power. State their SI units.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is an actual machine usually less than 100% efficient?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Derive the expression Eₚ = mgh for the increase in gravitational potential energy when a body is lifted through height h near Earth’s surface.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A block weighing 120 N is pulled 20 m up a slope by a 100 N force parallel to the slope. The block rises vertically by 10 m. Calculate the efficiency of the system.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter 6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A stretched spring returns to its original length when the force is removed. What type of deformation occurred?",
+     "opts": [
+      "Elastic",
+      "Plastic",
+      "Permanent",
+      "Fracture"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Within its elastic limit, the extension of a spring is directly proportional to the:",
+     "opts": [
+      "Applied force",
+      "Square of the force",
+      "Mass of the spring",
+      "Length of the unstretched spring"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The volume of a fixed mass decreases. What happens to its density?",
+     "opts": [
+      "It decreases",
+      "It increases",
+      "It remains constant",
+      "It becomes zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A liquid of density 800 kg/m³ is 2 m deep. What pressure does the liquid alone exert at the bottom? Take g = 10 m/s².",
+     "opts": [
+      "400 Pa",
+      "1600 Pa",
+      "8000 Pa",
+      "16 000 Pa"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At the same depth, which liquid exerts the greatest pressure due to the liquid alone?",
+     "opts": [
+      "The liquid with the greatest density",
+      "The liquid with the least density",
+      "All liquids exert equal pressure",
+      "Density does not affect pressure"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the approximate value of standard atmospheric pressure in pascals?",
+     "opts": [
+      "101 325 Pa",
+      "10 132 Pa",
+      "1013 Pa",
+      "760 Pa"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which principle explains the working of a hydraulic press?",
+     "opts": [
+      "Hooke’s law",
+      "Pascal’s law",
+      "Ohm’s law",
+      "Newton’s first law"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What pressure is produced when a perpendicular force of 60 N acts on an area of 0.20 m²?",
+     "opts": [
+      "12 Pa",
+      "60 Pa",
+      "120 Pa",
+      "300 Pa"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How does the pressure in a liquid change with depth?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State Hooke’s law and identify the condition under which it holds.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A block has a mass of 250 g and a volume of 50 cm³. Calculate its density in g/cm³.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the elastic limit of a material?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it easier to cut with a sharp blade than with a blunt blade when the same force is used?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State Pascal’s law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name one use of a hydraulic press.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain Pascal’s law and show how a hydraulic press multiplies force. Include a labelled diagram.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A hydraulic press has an input piston of area 0.020 m² and an output piston of area 0.20 m². A force of 150 N is applied to the input piston. Calculate the pressure in the fluid and the force on the output piston.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter 7",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "At standard atmospheric pressure, the melting point of ice is approximately:",
+     "opts": [
+      "0 K",
+      "32 K",
+      "100 K",
+      "273 K"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "On the Celsius scale, the melting point of ice at standard atmospheric pressure is:",
+     "opts": [
+      "0 °C",
+      "32 °C",
+      "100 °C",
+      "273 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the boiling point of pure water on the Celsius scale at standard atmospheric pressure?",
+     "opts": [
+      "0 °C",
+      "32 °C",
+      "100 °C",
+      "273 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which scale has its zero at absolute zero?",
+     "opts": [
+      "Celsius",
+      "Kelvin",
+      "Fahrenheit",
+      "Both Celsius and Fahrenheit"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many temperature scales are commonly used in this chapter?",
+     "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which formula converts a temperature C in degrees Celsius to F in degrees Fahrenheit?",
+     "opts": [
+      "F = (9/5)C + 32",
+      "F = (5/9)C + 32",
+      "F = (9/5)C - 32",
+      "F = C + 273"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Two bodies are in thermal equilibrium. What must be the same for both bodies?",
+     "opts": [
+      "Mass",
+      "Temperature",
+      "Volume",
+      "Density"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Heat flows spontaneously from:",
+     "opts": [
+      "A colder body to a hotter body",
+      "A hotter body to a colder body",
+      "One body to another at the same temperature",
+      "A body at lower pressure to a body at higher pressure only"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Explain the difference between heat and the internal energy of a hot body.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Convert 20 °C to degrees Fahrenheit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a thermometric property? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe Kelvin scale in detail.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between heat and temperature.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Convert 25 °C into kelvins.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Bodies at 25 °C and 50 °C are brought into thermal contact. In which direction does heat flow, and when does net transfer stop?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare the three scales used for measuring temperature.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A thermometer reads 35 °C. Convert this temperature to the Fahrenheit and Kelvin scales. Show your working.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter 8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What do iron filings sprinkled around a bar magnet show?",
+     "opts": [
+      "The pattern of its magnetic field",
+      "The mass of the magnet",
+      "The temperature of the magnet",
+      "The density of iron"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Outside a bar magnet, magnetic field lines are directed from the:",
+     "opts": [
+      "South pole to the north pole",
+      "North pole to the south pole",
+      "Centre to both poles",
+      "Both poles to the centre"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is a coil that acts as a magnet when current flows through it called?",
+     "opts": [
+      "Electromagnet",
+      "Permanent magnet",
+      "Compass",
+      "Circuit breaker"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to the magnetic field strength as the distance from a bar magnet increases?",
+     "opts": [
+      "Increases",
+      "Decreases",
+      "Becomes zero",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which material loses most of its induced magnetism when the magnetising field is removed?",
+     "opts": [
+      "Hard steel",
+      "Soft iron",
+      "Permanent magnet alloy",
+      "Magnetite"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At room temperature, how is iron classified by its magnetic behaviour?",
+     "opts": [
+      "Diamagnetic",
+      "Ferromagnetic",
+      "Paramagnetic",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which action can demagnetise a bar magnet?",
+     "opts": [
+      "Heating it strongly",
+      "Cooling it slightly",
+      "Placing it on paper",
+      "Measuring its length"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which material is strongly attracted to a bar magnet at room temperature?",
+     "opts": [
+      "Glass",
+      "Iron",
+      "Wood",
+      "Copper"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "List three non-magnetic materials.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to an iron nail when it is placed in contact with a bar magnet?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do closely spaced field lines indicate about a magnetic field?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is soft iron suitable for the core of an electromagnet?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can a plotting compass be used to find the direction of a magnetic field?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the pattern of magnetic field lines around a bar magnet. Draw a labelled diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens when the north poles of two bar magnets are brought close together? Give a reason.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write a note on induced magnetism.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how an electromagnetic circuit breaker opens a circuit when the current becomes too large. Include a labelled diagram.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter 9",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A graph of an organized data is an example of:",
+     "opts": [
+      "collecting data",
+      "forming a hypothesis",
+      "asking question",
+      "analyzing data"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which step of the scientific method uses experimental results to decide whether a prediction is supported?",
+     "opts": [
+      "Making an observation",
+      "Analysing the results",
+      "Forming a hypothesis",
+      "Identifying the problem"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of physics describes matter at atomic and subatomic scales?",
+     "opts": [
+      "Quantum mechanics",
+      "Classical mechanics",
+      "Both A and B",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of physics studies sound?",
+     "opts": [
+      "Geophysics",
+      "Acoustics",
+      "Optics",
+      "Mechanics"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A student expects that a longer pendulum will take more time for one swing. What is this statement before testing?",
+     "opts": [
+      "An observation",
+      "A recorded measurement",
+      "A prediction",
+      "An experimental result"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Who introduced the theory of relativity?",
+     "opts": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "J. J. Thomson",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is a controlled test conducted to collect evidence called?",
+     "opts": [
+      "Experiment",
+      "Observation",
+      "Hypothesis",
+      "Theory"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the scientific method, a testable explanation is called a:",
+     "opts": [
+      "Measurement",
+      "Hypothesis",
+      "Variable",
+      "Observation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a scientific theory and a scientific law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define physics. Name some branches of it.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why should scientific results be reproducible?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define medical physics.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "If repeated findings disagree with a scientific theory, what should scientists do with the theory?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is theory in scientific method?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between an observation and a hypothesis.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the main steps of the scientific method. Explain the role of a hypothesis and an experiment.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain three branches of physics and describe the type of phenomenon studied in each branch.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter 1, 2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A body accelerates uniformly from rest to 144 km/h in 20 s. How far does it travel?",
+     "opts": [
+      "100 m",
+      "400 m",
+      "1400 m",
+      "1440 m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is 6400 km in scientific notation?",
+     "opts": [
+      "6.4 × 10² km",
+      "6.4 × 10³ km",
+      "6.4 × 10⁴ km",
+      "6.4 × 10⁻³ km"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which unit is suitable for a volume read from a measuring cylinder?",
+     "opts": [
+      "cm",
+      "cm²",
+      "cm³",
+      "kg"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a vector quantity?",
+     "opts": [
+      "Displacement",
+      "Distance",
+      "Speed",
+      "Time"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The unit of distance is:",
+     "opts": [
+      "m²",
+      "ms",
+      "m",
+      "m³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the point where the two axes of a graph intersect called?",
+     "opts": [
+      "Graph",
+      "Variable",
+      "Origin",
+      "Slope"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which quantity is obtained by dividing the area under a speed–time graph by the elapsed time?",
+     "opts": [
+      "Average speed",
+      "Displacement",
+      "Acceleration",
+      "Distance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which direction does gravity accelerate a freely falling body near Earth’s surface?",
+     "opts": [
+      "Vertically upwards",
+      "Vertically downwards",
+      "Horizontally",
+      "Along the initial horizontal motion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "A cyclist increases speed uniformly from 2 m/s to 8 m/s in 3 s. Calculate the acceleration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define least count of meter rule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Express 0.00072 m in scientific notation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "When is an object said to be at rest relative to a reference point?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define uniform velocity. Give example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define uniform acceleration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw a vector of 350 N directed 60° above the positive x-axis. State the scale you use.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Calculate (3.2 × 10⁵) + (4.6 × 10⁴) and (3.2 × 10⁵) - (4.6 × 10⁴). Express both answers in scientific notation. (3.2 × 10⁵) + (4.6 × 10⁴), (3.2 × 10⁵) - (4.6 × 10⁴)",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how to measure the volume of an irregular solid using a measuring cylinder.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter 3, 4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a non-contact force?",
+     "opts": [
+      "Friction",
+      "Electrostatic force",
+      "Tension",
+      "Normal force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A net force of 12 N produces an acceleration of 3 m/s². What is the mass of the body?",
+     "opts": [
+      "2 kg",
+      "4 kg",
+      "9 kg",
+      "36 kg"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When a block slides across a rough surface, most of the mechanical energy lost is transferred as:",
+     "opts": [
+      "Heat",
+      "Sound",
+      "Light",
+      "Electrical energy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which term describes parallel forces acting in opposite directions?",
+     "opts": [
+      "Like parallel forces",
+      "Unlike parallel forces",
+      "Perpendicular forces",
+      "Concurrent forces"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the sign of the torque that tends to turn an object clockwise?",
+     "opts": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Depends on the force magnitude"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which quantity equals the product of force and its perpendicular moment arm?",
+     "opts": [
+      "Pressure",
+      "Power",
+      "Torque",
+      "Momentum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which condition is required for rotational equilibrium?",
+     "opts": [
+      "Zero resultant torque",
+      "Maximum resultant torque",
+      "Constant nonzero torque",
+      "Increasing resultant torque"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At constant mass and radius, what happens to the centripetal force when the speed of an object doubles?",
+     "opts": [
+      "It halves",
+      "It stays the same",
+      "It doubles",
+      "It quadruples"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between contact and non-contact forces?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to the velocity of an object when the net force acting on it is zero?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a lubricant reduce friction between two surfaces?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the rule for adding two forces that act at an angle to each other. Briefly describe it.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the SI unit of the moment of a force.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the two conditions for a body at rest to be in static equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is centripetal force? In which direction does it act on an object moving in a circle?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the principle of moments. Use a balanced seesaw to illustrate it.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define momentum and state Newton’s second law in terms of momentum. The momentum of a trolley increases from 1.2 kg·m/s to 2.8 kg·m/s in 0.4 s. Calculate the average net force on it along its direction of motion.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapter 5, 6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "A constant force F moves a body through distance s in the direction of the force. What is the work done?",
+     "opts": [
+      "W = Fs",
+      "W = Ft",
+      "W = F/s",
+      "W = t/F"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How does the total energy of an isolated system change over time?",
+     "opts": [
+      "It stays constant",
+      "It increases",
+      "It decreases",
+      "It drops to zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the SI unit of power?",
+     "opts": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A machine receives 200 J of energy and gives 150 J of useful output. What is its efficiency?",
+     "opts": [
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A force of 20 N stretches a spring by 0.1 m within its elastic limit. What is the spring constant?",
+     "opts": [
+      "200 N/m",
+      "100 N/m",
+      "50 N/m",
+      "20 N/m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to the pressure in a liquid of uniform density as depth increases?",
+     "opts": [
+      "It decreases",
+      "It increases",
+      "It stays constant",
+      "It drops to zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A force of 100 N is exerted uniformly and perpendicularly on a surface of area 2 m². What is the pressure?",
+     "opts": [
+      "25 Pa",
+      "50 Pa",
+      "100 Pa",
+      "200 Pa"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following components is not part of a hydraulic brake system?",
+     "opts": [
+      "Piston",
+      "Brake pads",
+      "Spark plug",
+      "Brake fluid"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define the elastic limit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the law of conservation of energy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define power and give its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define spring constant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the equation for the pressure due to a liquid at depth h and identify its symbols.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the pressure in a liquid change with depth?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State Pascal’s law.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "A horizontal force of 600 N pushes a box 5 m in the direction of the force in 15 s. Calculate the average power delivered by the force. (Numerical Problem 5.11)",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "A ball of mass 180 g is thrown vertically upward and rises 12 m. Calculate the gain in gravitational potential energy. Take g = 10 m/s². (Example 5.4)",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Chapter 7, 8, 9",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which form of energy is transferred between bodies because of a temperature difference?",
+     "opts": [
+      "Heat",
+      "Mechanical work",
+      "Elastic potential energy",
+      "Chemical energy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "On the Celsius scale, the melting point of ice at standard atmospheric pressure is:",
+     "opts": [
+      "0 °C",
+      "32 °C",
+      "100 °C",
+      "273 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens when the unlike poles of two magnets are brought near each other?",
+     "opts": [
+      "They repel",
+      "They attract",
+      "They lose both poles",
+      "They exert no force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which direction do magnetic field lines run outside a bar magnet?",
+     "opts": [
+      "From north to south",
+      "From south to north",
+      "Toward both poles",
+      "Away from both poles"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where is the magnetic field of a bar magnet strongest?",
+     "opts": [
+      "Near the poles",
+      "Near its midpoint",
+      "Far from both poles",
+      "Equally strong everywhere"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of physics deals with heat, temperature and their relation to work?",
+     "opts": [
+      "Thermodynamics",
+      "Electromagnetism",
+      "Optics",
+      "Acoustics"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the scientific method, a testable explanation is called a:",
+     "opts": [
+      "Measurement",
+      "Hypothesis",
+      "Variable",
+      "Observation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which step follows the collection of results in an experiment?",
+     "opts": [
+      "Analyse the results",
+      "State the original problem",
+      "Form the initial hypothesis",
+      "Plan the initial experiment"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a scientific theory and a scientific law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "When are two bodies in thermal equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to the induced magnetism in soft iron when the inducing magnet is removed?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does a circuit breaker do when the current exceeds its safe limit?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can a plotting compass be used to find the direction of a magnetic field?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In the scientific method, distinguish between a prediction and an observation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Convert 30 °C to degrees Fahrenheit and kelvins. Use T(K) ≈ T(°C) + 273. (Example 7.1)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare the Celsius and Fahrenheit scales. Give the ice point, the steam point and the number of equal divisions between them on each scale. Assume standard atmospheric pressure.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain why atoms in a diamagnetic material have no resultant magnetic field in the absence of an external field. Give two examples of diamagnetic materials.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "1st Half Chapter 1 to 5",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "One femtometre is equal to:",
+     "opts": [
+      "10⁻⁹ m",
+      "10⁻¹⁵ m",
+      "10⁹ m",
+      "10¹⁵ m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The area under a speed–time graph is numerically equal to which quantity?",
+     "opts": [
+      "Velocity",
+      "Uniform velocity",
+      "Acceleration",
+      "Distance travelled"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the net force on an object in translational equilibrium?",
+     "opts": [
+      "Zero",
+      "Always equal to its weight",
+      "Always twice its weight",
+      "Always half its weight"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the SI unit of work?",
+     "opts": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A screw gauge has a pitch of 1 mm and 100 circular scale divisions. What is its least count?",
+     "opts": [
+      "0.1 mm",
+      "0.001 mm",
+      "0.01 mm",
+      "1 mm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which prefix represents 10⁻⁶?",
+     "opts": [
+      "Milli",
+      "Micro",
+      "Nano",
+      "Kilo"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A passenger seated in a moving bus is at rest relative to which object?",
+     "opts": [
+      "A tree",
+      "A road sign",
+      "The bus seat",
+      "A footpath"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the distance travelled per unit time called?",
+     "opts": [
+      "Velocity",
+      "Speed",
+      "Uniform speed",
+      "Variable velocity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The SI unit of momentum is:",
+     "opts": [
+      "N kg⁻¹",
+      "kg m/s",
+      "kg m/s²",
+      "kg m² s⁻²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which property of a body is a measure of its inertia?",
+     "opts": [
+      "Speed",
+      "Volume",
+      "Mass",
+      "Acceleration"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If the net external force on a system is zero, its total momentum:",
+     "opts": [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "Is always zero"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens when a nonzero net force acts on an object?",
+     "opts": [
+      "It remains at rest",
+      "It moves with constant velocity",
+      "It accelerates",
+      "Both A and B are possible"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write the names and symbols of the seven SI base units.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the line of action of a force?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a standard unit of measurement?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an SI prefix? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the least count of a measuring instrument?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is the least count of a screw gauge calculated?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define power and write its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example of a body in motion. State what it moves relative to.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do you determine the displacement of an object from its initial and final positions along a straight line?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define distance.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by variable velocity? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between speed and velocity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the universal speed limit?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the law of conservation of momentum.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can the weight of an object change while its mass remains constant? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is rolling friction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What conditions must a pair of forces satisfy to balance each other without turning the body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is resolution of forces?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the moment arm of a force.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the first condition of equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What can be said about the velocity of an object in translational equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the second condition for equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What provides the centripetal force on a stone being whirled on a string? In which direction does this force act?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A 10 kg block accelerates horizontally at 2 m/s² on a frictionless surface. Calculate the net horizontal force on it. (Example 3.1)",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain how a micrometer screw gauge is used to measure the diameter of a wire. Describe how the main and circular scales are read.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain uniform and variable acceleration. Describe positive and negative acceleration along a straight line and give one example of each.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) State Newton’s third law of motion. Use examples to explain why the forces in each action–reaction pair act on different objects.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A constant force of 40 N moves a box 3 m in the direction of the force in 6 s. Calculate the work done and the average power.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) State the second condition for equilibrium and explain how it applies to a balanced seesaw.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A constant net force of 7,500 N acts in the direction of motion of a 3,000 kg truck. Find its acceleration and the time for its speed to increase from 36 km/h to 72 km/h. (Example 3.2)",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "2nd Half Chapter 5 to 9",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the SI unit of power?",
+     "opts": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Second"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At what temperature do the Celsius and Fahrenheit scales show the same numerical reading?",
+     "opts": [
+      "-40",
+      "+40",
+      "+45",
+      "-45"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the nature of work done by a force?",
+     "opts": [
+      "A scalar quantity",
+      "A vector quantity",
+      "A base quantity",
+      "A dimensionless quantity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A device uses 200 J of energy in 20 s. What is its average input power?",
+     "opts": [
+      "5 W",
+      "10 W",
+      "20 W",
+      "50 W"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A liquid in an open container is at rest. What is the pressure at its exposed surface?",
+     "opts": [
+      "Atmospheric pressure",
+      "Twice atmospheric pressure",
+      "Half atmospheric pressure",
+      "Zero absolute pressure"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What temperature on the Kelvin scale is approximately equal to 27 °C?",
+     "opts": [
+      "246 K",
+      "273 K",
+      "300 K",
+      "327 K"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens when like poles of two magnets are brought close together?",
+     "opts": [
+      "They attract",
+      "They repel",
+      "They lose magnetism",
+      "They exert no force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What produces the magnetic field in an electromagnet?",
+     "opts": [
+      "Current in the coil",
+      "Pressure on the core",
+      "Heating the core",
+      "Turning the coil by hand"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch applies physics principles to diagnosis and treatment?",
+     "opts": [
+      "Medical physics",
+      "Geophysics",
+      "Astrophysics",
+      "Acoustics"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of physics explains the behaviour of particles at the atomic and subatomic scales?",
+     "opts": [
+      "Quantum mechanics",
+      "Classical mechanics",
+      "Acoustics",
+      "Thermodynamics"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What should a scientist do if repeated experiments contradict a hypothesis?",
+     "opts": [
+      "Revise or reject it",
+      "Declare it a law",
+      "Discard the experimental data",
+      "Accept it without change"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the scientific method, a testable explanation is called a:",
+     "opts": [
+      "Measurement",
+      "Hypothesis",
+      "Variable",
+      "Observation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Can the kinetic energy of a body ever be negative? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are magnetic lines of force?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define work. Write its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can the total energy of an isolated system be changed?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the conditions under which the work done by a force is zero.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A motor does 600 J of work in 10 s. Calculate its average output power.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by deformation of a solid?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the SI unit of pressure and express it in terms of newtons and metres.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In the same liquid, the pressure due to the liquid at a depth of 2 m is 20 kPa. What is the pressure due to the liquid at a depth of 6 m? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the elastic limit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between heat and temperature.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the steam point used to define a temperature scale?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "At what temperatures do ice melt and pure water boil on the Kelvin scale at standard atmospheric pressure?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Near the north pole of a bar magnet, does the north end of a compass needle point toward the pole or away from it? Give a reason.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the spacing of magnetic field lines near the poles of a bar magnet indicate field strength?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does acoustics study? Give one example of a phenomenon studied in acoustics.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a diamagnetic material? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens when a bar magnet is strongly heated?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name one use of physics in medical diagnosis and one in medical treatment.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does geophysics study? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In the scientific method, why are measurements repeated before drawing a conclusion?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three main temperature scales.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the pattern of magnetic field lines around a bar magnet. Draw a labelled diagram.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is there no net transfer of heat between bodies in thermal equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Define gravitational potential energy. Derive the expression for the gain in gravitational potential energy when a body of mass m is lifted vertically through a height h near Earth’s surface.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) Within its elastic limit, a spring extends by 15 mm when a force of 30 N is applied. Calculate the spring constant in N/m and the force needed to extend it by 10 mm.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the working principle of a hydraulic press.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) Convert 30 °C to degrees Fahrenheit and kelvins. Use T(K) ≈ T(°C) + 273.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain how an electromagnetic crane picks up and releases iron scrap.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A truck of mass 3,000 kg moves at a constant speed of 54 km/h. Calculate its kinetic energy. (Example 5.3)",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Full Book Test",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "For fixed magnitudes of force and displacement, at which angle between them is the work done by the force greatest?",
+     "opts": [
+      "0°",
+      "30°",
+      "60°",
+      "90°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Ten Vernier divisions span nine 1 mm main-scale divisions. Find the least count.",
+     "opts": [
+      "0.01 mm",
+      "0.001 mm",
+      "0.1 mm",
+      "1 mm"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a vector quantity?",
+     "opts": [
+      "Displacement",
+      "Mass",
+      "Time",
+      "Length"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which quantity equals constant velocity multiplied by the elapsed time?",
+     "opts": [
+      "Mass",
+      "Force",
+      "Acceleration",
+      "Displacement"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The area under a speed–time graph gives:",
+     "opts": [
+      "Acceleration",
+      "Distance travelled",
+      "Speed",
+      "Time"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is needed to change the velocity of a body?",
+     "opts": [
+      "An internal force only",
+      "Zero net force",
+      "A nonzero net force",
+      "Constant speed"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which force opposes the sliding of one dry surface over another?",
+     "opts": [
+      "Gravity",
+      "Friction",
+      "Magnetism",
+      "Electric force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A force of 10 N acts perpendicular to a spanner at a point 0.20 m from the pivot. What is the magnitude of its moment about the pivot?",
+     "opts": [
+      "0.5 N m",
+      "2 N m",
+      "10 N m",
+      "50 N m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What form of energy is stored in a bow held in its drawn position?",
+     "opts": [
+      "Elastic potential energy",
+      "Sound energy",
+      "Thermal energy",
+      "Kinetic energy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Rate of doing work is called:",
+     "opts": [
+      "Energy",
+      "Torque",
+      "Power",
+      "Momentum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which law explains how a hydraulic press works?",
+     "opts": [
+      "Hooke’s law",
+      "Pascal’s law",
+      "Ohm’s law",
+      "Newton’s first law"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At which pole of a bar magnet do the exterior magnetic field lines emerge?",
+     "opts": [
+      "North pole",
+      "South pole",
+      "Both poles",
+      "Neither pole"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write the names and symbols of the seven SI base units.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does it mean for an object to have 1 J of gravitational potential energy relative to a chosen level?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between base quantities and derived quantities.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between the prefixes milli and micro? Give the power of ten for each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Is distance a scalar or a vector? Give a reason.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the unit of the area under a speed–time graph when speed is in m/s and time is in s?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the weight of an object? Write the equation for weight.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the SI unit of force and express it in base units.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is momentum?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the turning effect of a force? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the moment arm of a force.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What provides the centripetal force on the Moon as it orbits Earth? In which direction does this force act?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two main forms of mechanical energy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A motor delivers a constant output power of 60 W for 5 s. Calculate the work it does.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A solid has a mass of 270 g and a volume of 100 cm³. Calculate its density in g/cm³.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does standing on the tip of one foot exert more pressure on the floor than standing flat on both feet?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the law on which hydraulic brakes operate and state it.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What determines the direction of heat flow between two bodies in thermal contact?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Convert 0 °C to degrees Fahrenheit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which end of a compass needle points approximately toward geographic north?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you tell where a magnetic field is stronger from a field-line diagram?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the function of a circuit breaker?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between nuclear physics and astronomy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a hypothesis? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain rest and motion with respect to a reference point. Use one example to show how the same object can be at rest relative to one reference point and moving relative to another.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A 3 kg trolley moving at 5 m/s to the right collides with a 2 kg trolley moving at 5 m/s to the left. The trolleys stick together. Calculate their common velocity. Assume the net external horizontal force is negligible.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Define kinetic and gravitational potential energy. Derive the expression for the gain in gravitational potential energy when a body is lifted near Earth’s surface.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A gas in a cylinder exerts a pressure of 200 kPa on a piston of area 0.10 m². Calculate the force that the gas exerts on the piston.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain how to use a plotting compass to trace a magnetic field line around a bar magnet. Draw a labelled diagram showing the field direction outside the magnet.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A moving object of mass 15 g has a velocity of 150 m/s to the right. Calculate its momentum in SI units and state its direction.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Full Book",
+   "syllabus": "Chapter 1-9",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "One femtometre is equal to:",
+     "opts": [
+      "10⁻⁹ m",
+      "10⁻¹⁵ m",
+      "10⁹ m",
+      "10¹⁵ m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A ball is dropped from rest. How far does it fall in the first second? Neglect air resistance and take g = 10 m/s².",
+     "opts": [
+      "5 m",
+      "10 m",
+      "50 m",
+      "100 m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When a person kicks a stone, what causes the force on the foot?",
+     "opts": [
+      "Inertia",
+      "Velocity",
+      "Momentum",
+      "Reaction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is another name for the moment of a force?",
+     "opts": [
+      "Moment arm",
+      "Couple",
+      "Couple arm",
+      "Torque"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the kinetic energy of a 0.05 kg object moving at 300 m/s?",
+     "opts": [
+      "2250 J",
+      "4500 J",
+      "1500 J",
+      "1125 J"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which form of energy is stored in a compressed spring?",
+     "opts": [
+      "Kinetic energy",
+      "Elastic potential energy",
+      "Sound energy",
+      "Heat"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At what temperature are the numerical readings on the Celsius and Fahrenheit scales equal?",
+     "opts": [
+      "-40",
+      "+40",
+      "+45",
+      "-45"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to the field produced by an electromagnet’s coil when its current is switched off?",
+     "opts": [
+      "It strengthens",
+      "It disappears",
+      "It reverses",
+      "It stays the same"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which step uses a controlled test to evaluate a prediction?",
+     "opts": [
+      "Forming a hypothesis",
+      "Experimentation",
+      "Stating a law",
+      "Reporting a result"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A net force of 15 N acts on a mass of 5 kg. What acceleration does it produce?",
+     "opts": [
+      "2 m/s²",
+      "3 m/s²",
+      "10 m/s²",
+      "75 m/s²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is the SI unit of force?",
+     "opts": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A device uses 1,200 J of energy in 6 s. What is its average input power?",
+     "opts": [
+      "20 W",
+      "120 W",
+      "200 W",
+      "7200 W"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Can a non-physical quantity be measured with an instrument? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do we need a standard unit for measurement?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define acceleration. Give its formula and SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between uniform and non-uniform acceleration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Two objects of different masses are dropped together near Earth’s surface. Will the heavier object fall faster if air resistance is negligible? Explain.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define impulse and write its formula for a constant force.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define terminal velocity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How long will an object continue moving with constant velocity if its net external force remains zero?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can a body with nonzero linear acceleration not be in translational equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the rectangular components of a vector? Give their values if the vector makes an angle θ with the positive x-axis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A person rows against the current and keeps the boat stationary relative to the shore. Does the person do work on the water? Explain.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define work and state its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A car travels along a curved road at constant speed. Does its kinetic energy change? Explain.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between force and pressure.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the pressure due to a liquid of uniform density change with depth?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the principle on which hydraulic brakes operate.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three main temperature scales. Give the approximate Kelvin equivalent of 0 °C.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the temperature of a body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are ordinary temperatures not below 0 K?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between temporary and permanent magnets in terms of how long they retain magnetism.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to an electromagnet’s field strength when the current through its coil increases and other conditions stay the same?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can a compass show the direction of the magnetic field at a point near a bar magnet?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a hypothesis? Give an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can a well-supported scientific theory be revised? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) State and explain the principle of conservation of momentum.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A ball is dropped from rest from the top of a tower and hits the ground after 5 s. Find the height of the tower and the velocity just before impact. Neglect air resistance and use g = 10 m/s².",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Define and explain the principle of moments with an example.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A body of mass 20 kg starts from rest. A constant net force of 40 N acts on it for 5 s. Find its final speed and kinetic energy.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) What is a circuit breaker? Describe its working with the help of a diagram.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) Normal body temperature is 98.6 °F. Convert it to degrees Celsius and kelvins. Use T(K) ≈ T(°C) + 273.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "SBA Test 1 (1st Term)",
+   "syllabus": "Chapter 1-5",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "One femtometre is equal to:",
+     "opts": [
+      "10⁻⁹ m",
+      "10⁻¹⁵ m",
+      "10⁹ m",
+      "10¹⁵ m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is a non-physical quantity?",
+     "opts": [
+      "Distance",
+      "Density",
+      "Honesty",
+      "Temperature"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A ball is dropped from rest. How far does it fall in the first second? Neglect air resistance and take g = 10 m/s².",
+     "opts": [
+      "5 m",
+      "10 m",
+      "50 m",
+      "100 m"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does the area under a speed–time graph represent?",
+     "opts": [
+      "Velocity",
+      "Uniform velocity",
+      "Acceleration",
+      "Distance covered"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "If a body’s position does not change relative to a fixed reference point, what is its state relative to that point?",
+     "opts": [
+      "Rest",
+      "Motion",
+      "Uniform motion",
+      "Variable motion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a non-contact force?",
+     "opts": [
+      "Friction",
+      "Air resistance",
+      "Electrostatic force",
+      "Tension in the string"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A body moving at speed v strikes an identical body at rest in a head-on, perfectly elastic collision. What is the speed of the first body after the collision?",
+     "opts": [
+      "v",
+      "2v",
+      "0",
+      "v/2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Under what condition is the total linear momentum of a system conserved?",
+     "opts": [
+      "The net external force is increasing",
+      "The net external force is constant and nonzero",
+      "The net external force is zero",
+      "The net external force is decreasing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the turning effect of a force about a pivot called?",
+     "opts": [
+      "Moment arm",
+      "Linear momentum",
+      "Pressure",
+      "Torque"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Two perpendicular forces of 3 N and 4 N act on a particle. What is the magnitude of the resultant?",
+     "opts": [
+      "1 N",
+      "5 N",
+      "7 N",
+      "12 N"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A person does 200 J of work pushing a carton 5 m in the direction of a constant force. What is the magnitude of the force?",
+     "opts": [
+      "1000 N",
+      "0.025 N",
+      "40 N",
+      "200 N"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the power of a machine that does 600 J of work in 20 s?",
+     "opts": [
+      "12 W",
+      "30 W",
+      "120 W",
+      "300 W"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Can a non-physical quantity be measured with an instrument? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is measurement? Name its two parts.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do we need a standard unit for measurements?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the names and symbols of the seven SI base units.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between scalars and vectors with examples.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define velocity. Give its formula for uniform motion and its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define acceleration. Give its formula and SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between distance and displacement. Use a simple example to illustrate the difference.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What changes can a net force produce in the motion of a body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give five examples of contact forces.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define impulse and state its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it difficult to observe a moving object with zero net force in everyday conditions on Earth?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define terminal velocity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "A vector of magnitude A makes an angle θ with the positive x-axis. Write its x- and y-components.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the line of action of a force?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define like and unlike parallel forces.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can a body with nonzero linear acceleration not be in translational equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the moment of a force. Explain why its magnitude is rF sin θ when θ is the angle between the position vector and the force.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of a moving body in dynamic equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does it mean for an object to have 1 J of gravitational potential energy relative to a chosen level?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define work and state its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the expression for the kinetic energy of a moving body and identify its symbols.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can a slow-moving car have more kinetic energy than a fast-moving motorcycle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define power and explain what one watt means.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Define physical quantity. Explain base and derived quantities with examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A 15 g object moves at 150 m/s east. Calculate its momentum in SI units and state its direction.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Define momentum. Express Newton’s second law in terms of the rate of change of momentum and explain the symbols.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A 200 N force acts on a cart at 30° above the positive x-axis. Find its x- and y-components.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Define kinetic energy, state its SI unit, and derive its expression for a body of mass m moving at speed v.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) Express a density of 13.6 g/cm³ in kg/m³. Show the unit conversions.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "2nd Term",
+   "syllabus": "Chapter 1-7",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a non-physical quantity?",
+     "opts": [
+      "Distance",
+      "Density",
+      "Honesty",
+      "Temperature"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The area under the speed-time graph is numerically equal to:",
+     "opts": [
+      "Velocity",
+      "uniform velocity",
+      "Acceleration",
+      "distance covered"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When a person kicks a stone, what causes the force on the foot?",
+     "opts": [
+      "Inertia",
+      "Velocity",
+      "Momentum",
+      "Reaction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is another name for the moment of a force?",
+     "opts": [
+      "Moment arm",
+      "Couple",
+      "Couple arm",
+      "Torque"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A car doubles its speed while its mass stays the same. What happens to its kinetic energy?",
+     "opts": [
+      "Stays the same",
+      "Doubles",
+      "Triples",
+      "Quadruples"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which law explains why a passenger tends to move forward when a bus stops suddenly?",
+     "opts": [
+      "Newton’s first law",
+      "Newton’s second law",
+      "Newton’s third law",
+      "Pascal’s law"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At what temperature are the numerical readings on the Celsius and Fahrenheit scales equal?",
+     "opts": [
+      "-40",
+      "+40",
+      "+45",
+      "-45"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which expression gives 0.004 kg in scientific notation?",
+     "opts": [
+      "4 × 10² kg",
+      "4 × 10⁻² kg",
+      "4 × 10⁻³ kg",
+      "4 × 10³ kg"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What mass has a weight of 1 N where g = 10 N/kg?",
+     "opts": [
+      "10 g",
+      "100 g",
+      "1000 g",
+      "0.50 kg"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A 160 N force acts at 60° above the positive x-axis. What is its y-component to the nearest 0.1 N?",
+     "opts": [
+      "40 N",
+      "480 N",
+      "80 N",
+      "138.6 N"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is the approximate density of steel in kg/m³?",
+     "opts": [
+      "600",
+      "780",
+      "7800",
+      "2700"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the approximate ice point on the Kelvin scale at standard atmospheric pressure?",
+     "opts": [
+      "273 K",
+      "373 K",
+      "100 K",
+      "32 K"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why do we need a standard unit for measurement?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the names and symbols of the seven SI base units.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between scalar and vector quantities. Give one example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define velocity. Give its formula for uniform motion and state its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define acceleration. Give its formula and SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between distance and displacement using a simple example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between uniform and non-uniform acceleration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between speed and velocity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can a body with nonzero linear acceleration not be in translational equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the moment of a force. Explain why its magnitude is rF sin θ when θ is the angle between the position vector and the force.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define impulse and state its SI unit.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it difficult to observe a moving body with zero net force in everyday conditions on Earth?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define terminal velocity.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define like and unlike parallel forces.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the expression for kinetic energy and identify its symbols.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define power and explain what one watt means.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do an elephant’s broad feet reduce the pressure it exerts on the ground?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is walking barefoot on pebbles often painful?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the elasticity of a solid?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between force and pressure.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is there no net transfer of heat between two bodies in thermal equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the temperature of a body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What determines the direction of heat flow between bodies in thermal contact?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between heat and internal energy.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the principle of moments with an example.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) State the number of significant figures in each measurement below. (i) 0.0045 m, (ii) 2.047 m, (iii) 3.420 × 10⁴ m (iv) 0.004002 m, (v) 45.000 m",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) State Pascal’s law and explain two applications.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) A block weighing 120 N is pulled 20 m up a slope by a constant force of 100 N parallel to the slope. It rises vertically by 10 m. Calculate the efficiency of the system.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(a) Compare the Celsius, Fahrenheit and Kelvin scales using their ice and steam points at standard atmospheric pressure.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(b) The small and large pistons of an ideal hydraulic press have cross-sectional areas of 10 cm² and 100 cm² respectively. What force must be applied to the small piston to lift a car weighing 4,000 N?",
+     "marks": 5
+    }
+   ]
+  }
+ ]
+}

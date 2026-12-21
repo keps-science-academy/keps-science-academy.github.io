@@ -1,0 +1,3841 @@
+{
+ "subject": "Chemistry",
+ "class": "9th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter # 01",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a heterogeneous mixture?",
+     "opts": [
+      "A sugar solution",
+      "A salt solution",
+      "A solution of potassium nitrate",
+      "A concrete mixture"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of chemistry uses instruments to analyse the composition of matter?",
+     "opts": [
+      "Analytical chemistry",
+      "Organic chemistry",
+      "Nuclear chemistry",
+      "Geochemistry"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which mixture has a uniform composition throughout?",
+     "opts": [
+      "Sand and water",
+      "Oil and water",
+      "Salt solution",
+      "Soil"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which mixture contains visible dispersed particles that settle on standing?",
+     "opts": [
+      "True solution",
+      "Suspension",
+      "Colloid",
+      "Saturated solution"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which element was first produced artificially in a laboratory?",
+     "opts": [
+      "Technetium",
+      "Lithium",
+      "Rubidium",
+      "Francium"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of chemistry studies the environmental effects of discarded plastic bags?",
+     "opts": [
+      "Physical chemistry",
+      "Nuclear chemistry",
+      "Analytical chemistry",
+      "Environmental chemistry"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In a salt solution, water is the:",
+     "opts": [
+      "Solute",
+      "Solvent",
+      "Suspension",
+      "Precipitate"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a colloid?",
+     "opts": [
+      "Sugar solution",
+      "Sand in water",
+      "Milk",
+      "Salt solution"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a solute and a solvent.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which branch of chemistry studies changes in atomic nuclei?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a homogeneous mixture? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the name of two compounds with formulas.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you tell a true solution from a suspension after leaving both to stand?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give two examples of suspensions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a saturated solution? How can one be prepared at a fixed temperature?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define chemistry. Write note on four branches of chemistry.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Differentiate between compounds and mixtures.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Chapter # 02",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "In which neutral oxygen isotope are the numbers of protons, electrons and neutrons equal?",
+     "opts": [
+      "¹⁷O",
+      "¹⁶O",
+      "¹⁸O",
+      "¹⁵O"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which year did J. J. Thomson study the properties of cathode rays?",
+     "opts": [
+      "1897",
+      "1886",
+      "1932",
+      "1879"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the approximate mass of a neutron?",
+     "opts": [
+      "1.675 × 10⁻²⁷ kg",
+      "1.675 × 10⁻²⁴ kg",
+      "9.109 × 10⁻³¹ kg",
+      "9.109 × 10⁻²⁷ kg"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "An oxygen atom has 8 protons and 10 neutrons. What is its mass number?",
+     "opts": [
+      "8",
+      "16",
+      "18",
+      "10"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many naturally occurring isotopes does hydrogen have?",
+     "opts": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The atomic number of an element equals its number of:",
+     "opts": [
+      "Protons",
+      "Neutrons",
+      "Shells",
+      "Nucleons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the approximate mass of a proton in atomic mass units (u)?",
+     "opts": [
+      "1.0073",
+      "1.0087",
+      "0.00055",
+      "2.0000"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What quantity is used to weight each isotopic mass when calculating relative atomic mass?",
+     "opts": [
+      "Its relative abundance",
+      "Its proton number",
+      "Its neutron number",
+      "Its electron number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How is Rutherford’s model of an atom similar to the solar system? Give one similarity and one difference.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which Greek philosopher first proposed that matter consists of tiny indivisible particles called atoms?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are two properties of a neutron?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a neutral atom form an ion? How do isotopes of an element differ?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can atoms of different elements have the same mass number? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Compare the relative atomic masses of Mg and Cl. Use 24.3 for Mg and 35.5 for Cl.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do isotopes of the same element show almost the same chemical behaviour but may differ in physical properties?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the arrangement of electrons in a sodium atom and explain how it forms a sodium ion.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Distinguish between atomic number and mass number. Use an atom with 11 protons and 12 neutrons to illustrate the difference.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter # 03",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Why do atoms commonly form chemical bonds?",
+     "opts": [
+      "To become less stable",
+      "To increase their proton number",
+      "To reach a more stable arrangement",
+      "To increase their neutron number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How is an ionic bond formed between sodium and chlorine?",
+     "opts": [
+      "Chlorine transfers an electron to sodium",
+      "Sodium transfers an electron to chlorine",
+      "The atoms share one electron pair",
+      "The atoms share two electron pairs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What type of bond joins oxygen and hydrogen atoms within a water molecule?",
+     "opts": [
+      "Ionic bond",
+      "Hydrogen bond",
+      "Nonpolar covalent bond",
+      "Polar covalent bond"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following metals is the most electron positive?",
+     "opts": [
+      "Sodium (Na)",
+      "Calcium (Ca)",
+      "Aluminum (Al)",
+      "Copper (Cu)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which element is the most electronegative?",
+     "opts": [
+      "Chlorine",
+      "Oxygen",
+      "Fluorine",
+      "Nitrogen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What holds oppositely charged ions together in an ionic bond?",
+     "opts": [
+      "Electrostatic attraction",
+      "Electrostatic repulsion",
+      "Gravitational repulsion",
+      "Magnetic attraction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which molecule contains a double covalent bond?",
+     "opts": [
+      "H₂",
+      "O₂",
+      "N₂",
+      "Cl₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many electron pairs are shared in a triple covalent bond?",
+     "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Does a coordinate covalent bond differ from an ordinary covalent bond in strength just because one atom supplies both electrons? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use a diagram to show how NH₃ donates an electron pair to H⁺ to form NH₄⁺.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is water liquid but hydrogen sulfide a gas at room temperature?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the Duplet Rule?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a non-polar covalent bond?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the ease of losing an outer electron relate to a metal’s electropositive character?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What types of elements form covalent compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how a single covalent bond forms in a hydrogen molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do polar HCl molecules attract one another?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain why atoms form bonds. Use electron transfer and electron sharing to illustrate two ways of reaching a more stable arrangement.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain metallic bonding using a diagram that shows positive metal ions and delocalised electrons.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter # 04",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does stoichiometry help determine in a chemical reaction?",
+     "opts": [
+      "Reactant/product amounts",
+      "Colour of the products",
+      "Reaction time",
+      "Reaction temperature"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Empirical formula of acetylene is:",
+     "opts": [
+      "CH₂",
+      "CH",
+      "CHO",
+      "C₂H"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol represents an anion?",
+     "opts": [
+      "Na⁺",
+      "Mg²⁺",
+      "Cl⁻",
+      "Ne"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the chemical formula of sodium chloride?",
+     "opts": [
+      "NaCl₂",
+      "Na₂Cl",
+      "NaCl",
+      "NaCl₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula represented by CH₃CH₂COOCH₃?",
+     "opts": [
+      "C₄H₈O₂",
+      "C₅H₁₀O₂",
+      "C₅H₁₂O₂",
+      "C₄H₁₀O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What quantity is measured in moles?",
+     "opts": [
+      "Volume",
+      "Mass",
+      "Temperature",
+      "Amount of substance"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the coefficient of O₂ in the balanced equation for the formation of water from H₂ and O₂?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the same for 1 mol of O₂ and 1 mol of H₂O?",
+     "opts": [
+      "Number of molecules",
+      "Number of atoms",
+      "Mass",
+      "Number of oxygen atoms"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Can two compounds with different molecular formulas have the same empirical formula? Give an example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the names and formulas of four compounds.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give four examples of binary ionic compounds.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the structural formula?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the significance of Avogadro’s number in chemistry?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What makes a chemical equation balanced?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does the chemical formula of an element differ from that of a compound? Give one example of each.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain what empirical and molecular formulas show. Use glucose, C₆H₁₂O₆, to illustrate the difference.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "State Avogadro’s constant. Use it to calculate the number of molecules in 0.50 mol of water. Show your working.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter # 05",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which sign of ΔH identifies an endothermic reaction?",
+     "opts": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Either sign"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What do chemists call the part of the universe under study?",
+     "opts": [
+      "Surroundings",
+      "System",
+      "Boundary",
+      "Environment"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the symbol for enthalpy?",
+     "opts": [
+      "H",
+      "U",
+      "G",
+      "S"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the SI unit of heat transferred during a reaction?",
+     "opts": [
+      "Watt",
+      "Joule",
+      "Kelvin",
+      "Pascal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does a catalyst usually change by providing an alternative reaction pathway?",
+     "opts": [
+      "Activation energy",
+      "Enthalpy change of the reaction",
+      "Enthalpy of the reactants",
+      "Enthalpy of the products"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to the atoms of reactants during a chemical reaction?",
+     "opts": [
+      "They are rearranged",
+      "They are destroyed",
+      "New atoms are created",
+      "Their nuclei fuse"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does the peak of a reaction energy profile represent?",
+     "opts": [
+      "The transition state",
+      "The reactants",
+      "The products",
+      "The surroundings"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to energy when a chemical bond is broken?",
+     "opts": [
+      "It is absorbed",
+      "It is released",
+      "It is destroyed",
+      "It is created"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define activation energy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a system and its surroundings.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an exothermic reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "At constant pressure, a reaction releases 45 kJ of heat. What is ΔH for the reaction, including its sign?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What role does glycogen play in the body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can a reaction transfer energy in a form other than heat? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you tell from an energy profile whether a reaction is exothermic?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain what enthalpy and enthalpy change mean. Describe how ΔH is obtained from the enthalpies of the reactants and products.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare an exothermic and an endothermic reaction in terms of heat transfer. Give one example of each.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter # 06",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which atmospheric gases react in the presence of lightning to form nitric oxide?",
+     "opts": [
+      "N₂ and H₂O",
+      "O₂ and H₂O",
+      "CO₂ and O₂",
+      "N₂ and O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In a reversible reaction at dynamic equilibrium, what is true of the forward and reverse rates?",
+     "opts": [
+      "Both are equal and nonzero",
+      "Both are zero",
+      "The forward rate is higher",
+      "The reverse rate is higher"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The colour of hydrated copper sulphate solid is:",
+     "opts": [
+      "Blue",
+      "Black",
+      "Pink",
+      "White"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is a reaction that can proceed in both directions called?",
+     "opts": [
+      "Irreversible reaction",
+      "Reversible reaction",
+      "Combustion reaction",
+      "Precipitation reaction"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the colour of cobalt(II) chloride hexahydrate?",
+     "opts": [
+      "Blue",
+      "Pink",
+      "Black",
+      "White"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Colour of N₂O₄ is:",
+     "opts": [
+      "Black",
+      "Blue",
+      "Brown",
+      "Colourless"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In a sealed container at liquid–vapour equilibrium, which two processes occur at equal rates?",
+     "opts": [
+      "Evaporation and condensation",
+      "Melting and freezing",
+      "Sublimation and deposition",
+      "Melting and evaporation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does the symbol ⇌ indicate in a chemical equation?",
+     "opts": [
+      "A reaction can proceed in both directions",
+      "A reaction proceeds only forward",
+      "A reaction proceeds only in reverse",
+      "A reaction has not yet started"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why are combustion reactions generally irreversible?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between static equilibrium and dynamic equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by reversible reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can reactants and products both be present when a reversible reaction reaches equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define chemical equilibrium state.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain why a liquid and its vapour can coexist in dynamic equilibrium in a sealed container.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why must a reaction that involves gases be contained to establish dynamic equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Differentiate between reversible and irreversible reactions.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how a reversible reaction reaches dynamic equilibrium in a closed system. Describe what happens to the rates of the forward and reverse reactions.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter # 07",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How many hydroxide ions are released per formula unit of calcium hydroxide that dissociates in water?",
+     "opts": [
+      "1",
+      "2",
+      "0",
+      "3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which common food ingredient contains acetic acid?",
+     "opts": [
+      "Vinegar",
+      "Table salt",
+      "Baking soda",
+      "Sugar"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which ion does an Arrhenius base increase in aqueous solution?",
+     "opts": [
+      "OH⁻",
+      "H₃O⁺",
+      "Cl⁻",
+      "NO₃⁻"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which substance is an acidic oxide rather than a substance that directly donates a proton to water?",
+     "opts": [
+      "HNO₃",
+      "H₂CO₃",
+      "CO₂",
+      "H₂SO₄"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a strong acid in water?",
+     "opts": [
+      "CH₃COOH",
+      "NH₃",
+      "HCl",
+      "H₂O"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a weak base in water?",
+     "opts": [
+      "Sodium hydroxide",
+      "Potassium hydroxide",
+      "Calcium hydroxide",
+      "Ammonia"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is formed when a Brønsted–Lowry acid loses a proton?",
+     "opts": [
+      "Its conjugate base",
+      "Its conjugate acid",
+      "A neutral salt in every case",
+      "A hydroxide ion in every case"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The reaction of an acid with a base to form salt and water is called:",
+     "opts": [
+      "Oxidation",
+      "Neutralisation",
+      "Reduction",
+      "Decomposition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a strong acid and a concentrated acid.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "According to Arrhenius, how do acids and bases differ in the ions they produce in water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define neutralization reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define acid according to the Bronsted-Lowry.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the balanced equation for the reaction of aqueous HCl with aqueous NaOH.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can water act as both a Brønsted–Lowry acid and a Brønsted–Lowry base?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is ammonia a weak base in water?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare Arrhenius and Bronsted-Lowry concepts of acids and bases.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how hydrogen chloride forms hydronium ions in water. Write the equation and identify the Brønsted–Lowry acid and base.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter # 08",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which Group 1 element has the lowest first ionisation energy among those listed?",
+     "opts": [
+      "Na",
+      "K",
+      "Rb",
+      "Cs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What are the vertical columns of the periodic table called?",
+     "opts": [
+      "Groups",
+      "Blocks",
+      "Periods",
+      "Series"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many elements are in the first period of the periodic table?",
+     "opts": [
+      "2",
+      "8",
+      "18",
+      "32"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the name of the elements in Group 18?",
+     "opts": [
+      "Halogens",
+      "Alkali metals",
+      "Noble gases",
+      "Alkaline earth metals"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many electrons are in the outermost shell of a neutral alkali-metal atom?",
+     "opts": [
+      "1",
+      "2",
+      "4",
+      "6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How does atomic radius generally change from left to right across a period?",
+     "opts": [
+      "It increases",
+      "It stays constant",
+      "It decreases",
+      "It first decreases and then increases"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the first ionisation energy of potassium?",
+     "opts": [
+      "419 kJ/mol",
+      "496 kJ/mol",
+      "403 kJ/mol",
+      "377 kJ/mol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which block contains the halogens?",
+     "opts": [
+      "s-block",
+      "p-block",
+      "d-block",
+      "f-block"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How would you find the atomic radius of an atom?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Where are the d-block transition elements located in the periodic table?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two series of f-block elements.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define first ionisation energy and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does first ionisation energy generally decrease down a group?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "From sodium to chlorine in Period 3, which elements have the largest and smallest atomic radii?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "An element has eight electrons in its outermost shell. Identify its group and state its usual physical state at room temperature.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define the modern periodic table and state the modern periodic law. Explain why properties recur periodically.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how atomic radius and first ionisation energy generally change from left to right across a period. Give a reason for each trend.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter # 09",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What type of compound forms when an alkali metal reacts with chlorine?",
+     "opts": [
+      "Metal chloride",
+      "Metal oxide",
+      "Metal hydride",
+      "Metal hydroxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is typical of the first ionisation energy of alkali metals?",
+     "opts": [
+      "Relatively high",
+      "Relatively low",
+      "Zero",
+      "Negative"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which halogen is a solid at room temperature?",
+     "opts": [
+      "Iodine",
+      "Chlorine",
+      "Bromine",
+      "Fluorine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following halogens is liquid at room temperature?",
+     "opts": [
+      "Bromine",
+      "Fluorine",
+      "Chlorine",
+      "Iodine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following elements is a transition metal?",
+     "opts": [
+      "Sodium",
+      "Calcium",
+      "Iron",
+      "Chlorine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which valence-shell configuration is typical of noble gases other than helium?",
+     "opts": [
+      "ns²",
+      "ns² np⁶",
+      "ns² np⁵",
+      "ns² np¹"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a noble gas?",
+     "opts": [
+      "Argon",
+      "Oxygen",
+      "Chlorine",
+      "Nitrogen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does an alkali-metal atom usually do to form its ion?",
+     "opts": [
+      "Gains one electron",
+      "Loses one electron",
+      "Gains two electrons",
+      "Loses two electrons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why does iodine exist in the solid state at room temperature?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which reacts more vigorously with chlorine, lithium or potassium? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write a balanced equation for the reaction of sodium with chlorine.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does the reactivity of halogens generally decrease down the group?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does high tensile strength mean for a transition metal?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do alkali-metal atoms usually form ions with a charge of +1?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does it mean to say that noble gases are monatomic? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare and contrast the reactivity of lithium, sodium and potassium.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain why noble gases are generally unreactive. Use the electron arrangements of helium and neon in your explanation.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter # 10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which pollutant is produced by incomplete combustion of carbon-containing fuels?",
+     "opts": [
+      "Carbon monoxide",
+      "Sulfur dioxide",
+      "Ozone",
+      "Nitrogen dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas makes up about 78% of dry air by volume?",
+     "opts": [
+      "Nitrogen",
+      "Oxygen",
+      "Argon",
+      "Carbon dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does 1 ppm mean when reporting the concentration of an air pollutant?",
+     "opts": [
+      "One part per hundred",
+      "One part per million",
+      "One part per thousand",
+      "One part per billion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following air pollutants is a hydrocarbon?",
+     "opts": [
+      "SO₂",
+      "CO",
+      "O₃",
+      "CH₄"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which air pollutant can form when a fuel containing sulfur burns?",
+     "opts": [
+      "Carbon monoxide",
+      "Ozone",
+      "Methane",
+      "Sulfur dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which pollutant reduces the oxygen-carrying capacity of blood by binding to haemoglobin?",
+     "opts": [
+      "Carbon monoxide",
+      "Sulfur dioxide",
+      "Ozone",
+      "Nitrogen dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which pair of pollutants is mainly responsible for acid rain?",
+     "opts": [
+      "Carbon monoxide and methane",
+      "Sulfur dioxide and nitrogen oxides",
+      "Ozone and methane",
+      "Carbon monoxide and ozone"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which noble gas is most abundant in dry air?",
+     "opts": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Krypton"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define an air pollutant and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two most abundant gases in dry air and give their approximate percentages by volume.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define smog and state one harmful effect.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens when sulfur dioxide and nitrogen oxides react in the atmosphere to form acid rain?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does the amount of water vapour in air vary from place to place?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example of particulate matter in air and state one harmful effect.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State one harmful effect of ground-level ozone and one effect of nitrogen dioxide on human health.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the sources and harmful effects of carbon monoxide and sulfur dioxide as air pollutants.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain two effects of acid rain, one on soil and one on aquatic life.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter # 11",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is the simplest alkane?",
+     "opts": [
+      "Ethane",
+      "Propane",
+      "Butane",
+      "Methane"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which class of hydrocarbons contains only single carbon–carbon bonds in an open chain?",
+     "opts": [
+      "Alkanes",
+      "Alkenes",
+      "Alkynes",
+      "Aromatic hydrocarbons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the general formula for open-chain alkenes with one carbon–carbon double bond?",
+     "opts": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₋₆"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of ethane?",
+     "opts": [
+      "C₂H₄",
+      "C₂H₆",
+      "C₂H₂",
+      "C₃H₈"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of an IUPAC name identifies an alkyl group attached to the parent chain?",
+     "opts": [
+      "Parent-chain root",
+      "Suffix",
+      "Substituent prefix",
+      "Locant number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does cracking do to large hydrocarbon molecules?",
+     "opts": [
+      "Splits them into smaller hydrocarbon molecules",
+      "Joins them into larger molecules",
+      "Converts them entirely into water",
+      "Leaves them unchanged"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which alkyl group is obtained by removing one hydrogen atom from methane?",
+     "opts": [
+      "Methyl",
+      "Ethyl",
+      "Propyl",
+      "Butyl"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following formulas represents an open-chain alkyne with one triple bond?",
+     "opts": [
+      "C₃H₈",
+      "C₃H₆",
+      "C₃H₄",
+      "C₃H₁₀"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular and condensed structural formulas of isobutane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define hydrocarbons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can carbon form a large variety of organic compounds? Give two reasons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is an alkyl group obtained from an alkane? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is cracking?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a saturated hydrocarbon and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the structural formula of propene.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe four uses of hydrocarbons. Name a hydrocarbon or hydrocarbon mixture for each use.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare an open-chain alkene and an open-chain alkyne with one multiple bond. State the type of bond and general formula of each, and give one example of each.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "Chapter # 1, 2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which mixture contains visible dispersed particles that settle on standing?",
+     "opts": [
+      "True solution",
+      "Suspension",
+      "Colloid",
+      "Saturated solution"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which particle has a negative charge?",
+     "opts": [
+      "Proton",
+      "Neutron",
+      "Electron",
+      "Nucleus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of chemistry studies the composition of a sample?",
+     "opts": [
+      "Physical chemistry",
+      "Nuclear chemistry",
+      "Analytical chemistry",
+      "Environmental chemistry"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In a salt solution, water is the:",
+     "opts": [
+      "Solute",
+      "Solvent",
+      "Suspension",
+      "Precipitate"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Who proposed the modern chemical atomic theory in the early nineteenth century?",
+     "opts": [
+      "John Dalton",
+      "Newton",
+      "J-J Thomson",
+      "Bohr"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which year did Niels Bohr propose his model of the hydrogen atom?",
+     "opts": [
+      "1912",
+      "1913",
+      "1911",
+      "1920"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The atomic number of an element equals its number of:",
+     "opts": [
+      "Protons",
+      "Neutrons",
+      "Shells",
+      "Nucleons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "An element has two isotopes, of masses 20 u and 22 u, with equal abundance. What is its relative atomic mass?",
+     "opts": [
+      "21",
+      "20",
+      "22",
+      "42"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between environmental chemistry and analytical chemistry.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a mixture and name one physical method that can separate a mixture.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can an element not be broken down into simpler substances by ordinary chemical reactions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a solute and a solvent.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the atomic mass unit (u).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how a sodium atom forms a sodium ion.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Compare the relative atomic masses of Mg and Cl using 24.3 for Mg and 35.5 for Cl.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Distinguish between homogeneous and heterogeneous mixtures. Explain one example of each in terms of composition.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "An element has two isotopes with relative isotopic masses 10 and 11. Their abundances are 20% and 80%, respectively. Calculate the relative atomic mass and explain why it is closer to 11 than to 10.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "Chapter # 3, 4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How many electron pairs are shared between the two carbon atoms in ethene?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which valence-shell configuration is typical of noble gases other than helium?",
+     "opts": [
+      "ns² np⁶",
+      "ns² np⁴",
+      "ns² np³",
+      "ns² np⁵"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the metallic bonding model, what attracts the positive metal ions?",
+     "opts": [
+      "Delocalised electrons",
+      "Other positive ions",
+      "Neutral molecules",
+      "Free neutrons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the ratio of Na⁺ ions to Cl⁻ ions in sodium chloride?",
+     "opts": [
+      "2:1",
+      "1:1",
+      "1:2",
+      "2:3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which molecule contains a triple covalent bond?",
+     "opts": [
+      "H₂",
+      "O₂",
+      "N₂",
+      "Cl₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the formula of magnesium nitride?",
+     "opts": [
+      "Mg₃N₂",
+      "Mg₂N₃",
+      "MgN₂",
+      "Mg₂N₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the SI unit of the Avogadro constant?",
+     "opts": [
+      "g⁻¹",
+      "g",
+      "mol⁻¹",
+      "mol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many moles are in 40 g of H₃PO₄ of molar mass 98 g/mol?",
+     "opts": [
+      "0.58 mol",
+      "4.8 mol",
+      "0.408 mol",
+      "5.8 mol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Write down dot and cross formula of HNO₃.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by a delocalised electron in the metallic bonding model?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How to write a formula of binary ionic compounds?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of the electron-pair donor in forming a coordinate covalent bond?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How are the bonding electrons shared in a polar covalent bond? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What type of substances do non-metals form with other non-metals?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between empirical and molecular formulas?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain ionic and covalent bond formation using NaCl and H₂ as examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how intermolecular forces affect the boiling points of molecular substances. Use water and hydrogen sulfide as examples.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Chapter # 5, 6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which atmospheric gases react during lightning to form nitric oxide?",
+     "opts": [
+      "N₂ and H₂O",
+      "O₂ and H₂O",
+      "CO₂ and O₂",
+      "N₂ and O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to energy when a new chemical bond forms?",
+     "opts": [
+      "It is absorbed",
+      "It is released",
+      "It is created",
+      "It is destroyed"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the symbol for enthalpy?",
+     "opts": [
+      "H",
+      "U",
+      "G",
+      "S"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In an energy profile, what is the energy difference between the reactants and the transition state called?",
+     "opts": [
+      "Activation energy",
+      "Enthalpy of products",
+      "Heat capacity",
+      "Internal energy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which metal is used as the catalyst in the hydrogenation of vegetable oils?",
+     "opts": [
+      "Ni",
+      "Cu",
+      "Zn",
+      "Au"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which condition identifies dynamic chemical equilibrium?",
+     "opts": [
+      "The forward and reverse rates are equal and nonzero",
+      "Both rates are zero",
+      "Only the forward reaction continues",
+      "Only the reverse reaction continues"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the colour of cobalt(II) chloride hexahydrate?",
+     "opts": [
+      "Blue",
+      "Pink",
+      "Black",
+      "White"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which pair of processes can reach dynamic equilibrium in a sealed container of water?",
+     "opts": [
+      "Evaporation and condensation",
+      "Evaporation and boiling",
+      "Melting and condensation",
+      "Freezing and condensation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between static and dynamic equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the surroundings of a chemical system? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does enthalpy differ from heat?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do only some collisions between reactant particles lead to a reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define irreversible reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how a reversible reaction reaches dynamic equilibrium in a closed system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does breaking a chemical bond require energy?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Draw the energy profile for an exothermic reaction. Label the axes, reactants, products, activation energy and enthalpy change.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Differentiate between reversible and irreversible reactions. Give one example of each and explain what the arrows in their equations show.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 17",
+   "syllabus": "Chapter # 7, 8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How many more electrons are needed to complete the octet of a neutral nitrogen atom?",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which acid is present in vinegar?",
+     "opts": [
+      "Citric acid",
+      "Lactic acid",
+      "Formic acid",
+      "Acetic acid"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a strong acid in water?",
+     "opts": [
+      "CH₃COOH",
+      "NH₃",
+      "HCl",
+      "H₂O"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The reaction of an acid with a base to form salt and water is called:",
+     "opts": [
+      "Oxidation",
+      "Neutralisation",
+      "Reduction",
+      "Decomposition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Why do main-group elements in the same group usually have similar chemical properties?",
+     "opts": [
+      "Same number of inner shells",
+      "Same number of valence electrons",
+      "Same atomic radius",
+      "Same mass number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the general valence-shell configuration of the halogens?",
+     "opts": [
+      "ns² np⁶",
+      "ns² np⁴",
+      "ns² np⁵",
+      "ns² np²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How does first ionisation energy generally change down a group?",
+     "opts": [
+      "It increases",
+      "It decreases",
+      "It stays constant",
+      "It first falls and then rises"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the approximate density of sodium?",
+     "opts": [
+      "0.53 g/cm³",
+      "1.63 g/cm³",
+      "0.97 g/cm³",
+      "1.00 g/cm³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why are elements arranged by atomic number in the modern periodic table?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define neutralization reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Complete and balance this equation for the reaction with dilute sulfuric acid: Zn + H₂SO₄ →",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Where are the d-block transition elements located in the periodic table?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define atomic radius for two identical bonded atoms and give a unit used to express it.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is the first ionisation energy of magnesium lower than its second ionisation energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "In HCl + H₂O → H₃O⁺ + Cl⁻, identify the proton donor and the proton acceptor.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Distinguish between strong and weak acids, and between concentrated and dilute acids. Give examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the four blocks of the periodic table. Explain how the block of an element depends on the subshell into which its last electron enters.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 18",
+   "syllabus": "Chapter # 9, 10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which element belongs to the halogens?",
+     "opts": [
+      "Sodium",
+      "Magnesium",
+      "Chlorine",
+      "Argon"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following alkali metals reacts most vigorously with water?",
+     "opts": [
+      "Lithium",
+      "Sodium",
+      "Potassium",
+      "All react equally"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What property allows iron to form both Fe²⁺ and Fe³⁺ ions?",
+     "opts": [
+      "Variable oxidation states",
+      "Fixed oxidation state",
+      "Zero oxidation state only",
+      "Full valence shell"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which noble gas has only two electrons in its valence shell?",
+     "opts": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Krypton"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "About what percentage by volume of dry air is carbon dioxide?",
+     "opts": [
+      "0.04%",
+      "78%",
+      "0.93%",
+      "21%"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of particulate air pollution?",
+     "opts": [
+      "Ozone",
+      "Airborne soot",
+      "Carbon monoxide",
+      "Sulfur dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is the second most abundant in dry air?",
+     "opts": [
+      "Nitrogen",
+      "Oxygen",
+      "Argon",
+      "Carbon dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a likely effect of acid rain on soil?",
+     "opts": [
+      "It lowers soil pH",
+      "It raises soil pH",
+      "It converts soil into a gas",
+      "It always leaves soil pH unchanged"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why do alkali metals become easier to cut down Group 1?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is carbon monoxide harmful when inhaled?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which group contains the halogens? Give two examples.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are noble gases generally unreactive?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define smog and state one harmful effect.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does the amount of water vapour in air vary?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how acid rain can damage buildings made of limestone.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the sources and harmful effects of carbon monoxide and sulfur dioxide as air pollutants.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe how sodium reacts with water. Write a balanced chemical equation and identify the products.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 19",
+   "syllabus": "Chapter 11",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which molecular formula represents an open-chain alkene?",
+     "opts": [
+      "C₂H₆",
+      "C₃H₈",
+      "C₂H₄",
+      "CH₄"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which hydrocarbon contains a carbon–carbon triple bond?",
+     "opts": [
+      "Ethane",
+      "Ethene",
+      "Ethyne",
+      "Propane"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of pentane?",
+     "opts": [
+      "C₅H₁₂",
+      "C₅H₁₀",
+      "C₅H₈",
+      "C₅H₁₄"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The general formula for open-chain alkanes is:",
+     "opts": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which molecular formula represents butane?",
+     "opts": [
+      "C₃H₈",
+      "C₄H₈",
+      "C₄H₁₀",
+      "C₅H₁₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "An open-chain hydrocarbon with one carbon–carbon double bond belongs to which class?",
+     "opts": [
+      "Alkanes",
+      "Alkenes",
+      "Alkynes",
+      "Cycloalkanes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the IUPAC name of CH₃CH₂CH(CH₃)CH₃?",
+     "opts": [
+      "2-methylbutane",
+      "3-methylbutane",
+      "2-methylpentane",
+      "2-ethylbutane"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these pairs are structural isomers?",
+     "opts": [
+      "Butane and 2-methylpropane",
+      "Propane and propene",
+      "Ethane and ethyne",
+      "Methane and ethane"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define a saturated hydrocarbon and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the condensed structural formula of propene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between an alkene and an alkyne by the type of carbon–carbon bond.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are structural isomers? Give the two structural formulas of butane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one structural formula each for an alkane and an alkyne.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why can carbon atoms form long chains?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the alkyl group derived from ethane and write its formula.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain how hydrocarbons with long carbon chains can be converted into smaller molecules by cracking. State one purpose of this process.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain four ways in which organic compounds are useful in daily life. Give an example for each.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 20",
+   "syllabus": "1st Half Chapter # 1 to 6",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is the correct formula of calcium phosphide?",
+     "opts": [
+      "CaP",
+      "CaP₂",
+      "Ca₂P₃",
+      "Ca₃P₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The Branch of chemistry that helps to treat diseases and synthesize new medicines:",
+     "opts": [
+      "Physical Chemistry",
+      "Polymer Chemistry",
+      "Medicinal Chemistry",
+      "Inorganic Chemistry"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How is a clear mixture of copper sulfate fully dissolved in water classified?",
+     "opts": [
+      "True solution",
+      "Colloid",
+      "Suspension",
+      "Emulsion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which particle has a negative charge?",
+     "opts": [
+      "Proton",
+      "Neutron",
+      "Electron",
+      "Nucleus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When a highly electronegative nonmetal forms a simple ion with a metal, what does the nonmetal atom do?",
+     "opts": [
+      "Gains electrons",
+      "Loses electrons",
+      "Gains protons",
+      "Loses protons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following non-metals has the highest electronegativity value?",
+     "opts": [
+      "Oxygen (O)",
+      "Fluorine (F)",
+      "Nitrogen (N)",
+      "Chlorine (Cl)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement describes an endothermic reaction at constant pressure?",
+     "opts": [
+      "It absorbs heat and ΔH is positive",
+      "It releases heat and ΔH is negative",
+      "It absorbs heat and ΔH is negative",
+      "It releases heat and ΔH is positive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which two atmospheric gases react during lightning to form nitric oxide?",
+     "opts": [
+      "N₂ + H₂O",
+      "O₂ + H₂O",
+      "CO₂ + O₂",
+      "N₂ + O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the approximate molar mass of sodium chloride?",
+     "opts": [
+      "15.5 g/mol",
+      "58.5 g/mol",
+      "70 g/mol",
+      "60 g/mol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A chemist studies the reaction mixture inside a flask. What is the system in this study?",
+     "opts": [
+      "The reaction mixture",
+      "The surrounding air",
+      "The stand holding the flask",
+      "The laboratory bench"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of glucose?",
+     "opts": [
+      "H₂SO₄",
+      "C₆H₁₂O₆",
+      "H₂O",
+      "C₃H₄O₃"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to the forward and reverse reactions at dynamic equilibrium?",
+     "opts": [
+      "Both stop",
+      "Both proceed at equal rates",
+      "Only the forward reaction proceeds",
+      "Only the reverse reaction proceeds"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between a naturally occurring element and an artificially produced element? Give one example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how a single covalent bond forms in a hydrogen molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of glycogen in our body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Classify matter by composition into elements, compounds and mixtures. Give an example of one of these categories.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What distinguishes a colloid from a suspension on standing?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a saturated solution? How can it be prepared at a fixed temperature?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Can the mass of an atom in atomic mass units be non-integer? Explain briefly.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is relative atomic mass dimensionless?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Draw the dot-and-cross diagram for a chlorine molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define an isotope and give one example of a pair of isotopes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between atomic number and mass number.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between enthalpy and enthalpy change?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a chemical system and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What effect does a catalyst have on activation energy and reaction rate?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define static equilibrium and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does ⇌ mean in a chemical equation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many electrons does helium have in its outermost shell, and why is this shell full?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do the ions in a binary ionic compound combine in a definite ratio?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Identify the two particles involved in metallic bonding and state how they attract.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is aluminium described as electropositive?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is a covalent bond between two identical atoms nonpolar?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the meaning and SI unit of the Avogadro constant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many molecules are present in 1.5 g of water? Use a molar mass of 18 g/mol and an Avogadro constant of 6.02 × 10²³ mol⁻¹.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does water have a higher boiling point than hydrogen sulfide?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe four properties of cathode rays observed in discharge-tube experiments.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain how sodium and chlorine form an ionic bond. Use electron arrangements and charges to show the transfer and the attraction that follows.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Compare empirical and molecular formulas using glucose as an example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Calculate the mass of sodium chloride in 0.25 mol and the number of formula units in that amount. Take its molar mass as 58.5 g/mol and Nₐ = 6.02 × 10²³ mol⁻¹.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Draw one energy profile for a reaction with ΔH = 0. Label the axes, reactants, products, transition state and activation energy.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain how dynamic equilibrium is established in a closed system. Describe changes in the forward and reverse rates before and at equilibrium.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 21",
+   "syllabus": "Second Half, Chapters 7–11",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What colour is chlorine gas?",
+     "opts": [
+      "Yellowish green",
+      "Colourless",
+      "Reddish brown",
+      "Violet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas makes up about 21% of dry air by volume?",
+     "opts": [
+      "Nitrogen",
+      "Oxygen",
+      "Argon",
+      "Carbon dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "According to Bronsted and Lowry concept an acid is a substance that can donate:",
+     "opts": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What are the vertical columns of the periodic table called?",
+     "opts": [
+      "Groups",
+      "Series",
+      "Periods",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which unit is used to express molar ionisation energy?",
+     "opts": [
+      "nm and pm",
+      "kJ mol⁻¹",
+      "Newton",
+      "Pascal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What type of oxide is sodium oxide, Na₂O?",
+     "opts": [
+      "Basic",
+      "Acidic",
+      "Neutral",
+      "Amphoteric"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these elements has the highest first ionisation energy?",
+     "opts": [
+      "Li",
+      "Na",
+      "F",
+      "K"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The reaction of an acid with a base to form salt and water is called:",
+     "opts": [
+      "Oxidation",
+      "Neutralisation",
+      "Reduction",
+      "Decomposition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the simplest alkane?",
+     "opts": [
+      "CH₄",
+      "C₃H₈",
+      "C₂H₂",
+      "CH₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which halogen is a liquid at room temperature?",
+     "opts": [
+      "Fluorine",
+      "Bromine",
+      "Chlorine",
+      "Iodine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which pollutant is produced by incomplete combustion of carbon-containing fuels?",
+     "opts": [
+      "Carbon monoxide",
+      "Sulfur dioxide",
+      "Ozone",
+      "Nitrogen dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which element is present alongside carbon in every hydrocarbon?",
+     "opts": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen",
+      "Halogen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why can the hydrogen carbonate ion act as both an acid and a base?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does potassium react with halogens? Name the type of product formed.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does the word periodic mean in periodic table?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are structural isomers? Give the two structural formulas of butane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the molecular formula and condensed structural formula of ethyne.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define neutralization reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write a balanced equation for the reaction of aqueous HCl with aqueous NaOH.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do elements in the same main group usually have similar chemical properties?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define first ionisation energy and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does atomic radius generally decrease across a period?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are transition elements?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain why fluorine and chlorine belong to the same group. Relate their valence electrons to the ions they form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write down the name of four major air pollutants.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one structural formula for an alkane and one for an alkene.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Use the general formula for alkanes to explain how the formulas of ethane and propane differ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a saturated hydrocarbon and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a Brønsted–Lowry acid and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is the first ionisation energy of magnesium lower than its second ionisation energy?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What gas is produced when sodium reacts with cold water? Name the other product.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a Brønsted–Lowry base and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are organic compounds found in large numbers?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How are organic compounds useful to us?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are noble gases generally unreactive?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the structural formula of propene.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain what makes an Arrhenius base strong. Give two examples and show how one of them dissociates in water.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Define electronegativity. Explain why it generally decreases down a main group.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe how the physical states and colours of fluorine, chlorine, bromine and iodine differ at room temperature.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Classify open-chain hydrocarbons into alkanes, alkenes and alkynes by their carbon–carbon bonds. Give one example of each.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Name the four blocks of the periodic table. Explain how electron configuration determines which block an element belongs to.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain one harmful effect each of carbon monoxide, sulfur dioxide, ground-level ozone and airborne particulate matter.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 22",
+   "syllabus": "Full Book",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Across a period from left to right, atomic radius generally:",
+     "opts": [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "First increases, then decreases"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a basic oxide formed by a Group 1 element?",
+     "opts": [
+      "Na₂O",
+      "CO₂",
+      "MgO",
+      "SO₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol represents the atomic number?",
+     "opts": [
+      "A",
+      "Z",
+      "N",
+      "B"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which type of mixture contains dispersed particles that settle if left to stand?",
+     "opts": [
+      "Suspension",
+      "True solution",
+      "Colloid",
+      "Homogeneous gas mixture"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an ionic compound?",
+     "opts": [
+      "CaCl₂",
+      "H₂O",
+      "CO₂",
+      "H₂O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many molecules are present in 2.0 mol of water? Use Nₐ = 6.02 × 10²³ mol⁻¹.",
+     "opts": [
+      "1.20 × 10²⁴",
+      "6.02 × 10²³",
+      "3.01 × 10²³",
+      "2.00 × 10²³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does a catalyst do to the activation energy of a reaction?",
+     "opts": [
+      "Increases it",
+      "Keeps it unchanged",
+      "Lowers it",
+      "Makes it negative"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following acts as a weak base in water?",
+     "opts": [
+      "NaOH",
+      "HCl",
+      "NH₃",
+      "CH₃COOH"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the molecular formula of the simplest alkyne?",
+     "opts": [
+      "C₂H₆",
+      "C₂H₄",
+      "C₂H₂",
+      "CH₄"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement describes a reaction at dynamic equilibrium?",
+     "opts": [
+      "Both reactions have stopped",
+      "Only the forward reaction continues",
+      "Only the reverse reaction continues",
+      "Both reactions continue at equal rates"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The general formula for open-chain alkanes is:",
+     "opts": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which pollutant is produced by incomplete combustion of carbon-containing fuels?",
+     "opts": [
+      "Carbon monoxide",
+      "Sulfur dioxide",
+      "Ozone",
+      "Nitrogen dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is an isotope? Give one example of two isotopes of the same element.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does Na₂CO₃ behave like a base in water?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is almost all the mass of an atom in its nucleus?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a coordinate covalent bond? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a compound and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a solute and a solvent.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how a sodium atom forms a sodium ion.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by intermolecular forces?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What information does the balanced equation 2H₂ + O₂ → 2H₂O give about the mole ratio of reactants and product?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define activation energy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a reversible reaction reach dynamic equilibrium in a closed system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many valence electrons do main-group atoms in Group 16 have? Name one Group 16 element.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a strong base in water? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define standard enthalpy change of reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does atomic radius generally change down a group? Give a reason.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a catalyst affect the activation energy and rate of a reaction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can burning a sulfur-containing fossil fuel contribute to acid rain?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two noble gases and explain why they are generally unreactive.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two naturally occurring organic compounds.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two main gases in dry air and give their approximate percentages by volume.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does potassium react with chlorine? Name the product.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between an alkene and an alkyne by the type of carbon–carbon bond.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do the structures of normal butane and isobutane differ?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is carbon monoxide harmful when inhaled?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Distinguish between atomic number and mass number. Use an atom with 17 protons and 18 neutrons as an example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Compare ionic and covalent bond formation using sodium chloride and hydrogen as examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the Brønsted–Lowry concept. Use the reaction of ammonia with water to identify the proton donor, acceptor and their conjugates.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe one source and one harmful effect each of carbon monoxide and sulfur dioxide.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain how dynamic equilibrium is established in a closed system. Give one example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe how the boiling points and physical states of fluorine, chlorine, bromine and iodine differ. Explain why the boiling points increase down the group.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "1st Term Assessment",
+   "syllabus": "Chapters 1–6",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a synthetic polymer?",
+     "opts": [
+      "Starch",
+      "Polystyrene",
+      "Protein",
+      "Cellulose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a colloid?",
+     "opts": [
+      "Salt solution",
+      "Sand in water",
+      "Milk",
+      "Vinegar"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which particles account for nearly all the mass of an atom?",
+     "opts": [
+      "Protons and neutrons",
+      "Protons and electrons",
+      "Neutrons and electrons",
+      "Electrons only"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Approximately how many atomic mass units (u) are in 1 g?",
+     "opts": [
+      "6.022 × 10²³ u",
+      "6.022 × 10²² u",
+      "1.000 × 10²³ u",
+      "1 u"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many moles are in 25 g of H₂SO₄? Use a molar mass of 98 g/mol.",
+     "opts": [
+      "0.765 mol",
+      "0.510 mol",
+      "0.255 mol",
+      "0.400 mol"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the formula of calcium phosphide?",
+     "opts": [
+      "CaP",
+      "CaP₂",
+      "Ca₂P₃",
+      "Ca₃P₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does a negative ΔH indicate for a reaction at constant pressure?",
+     "opts": [
+      "Heat is released",
+      "Heat is absorbed",
+      "Heat transfer is zero",
+      "The reaction cannot occur"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What type of attraction is a hydrogen bond between separate water molecules?",
+     "opts": [
+      "Ionic bond",
+      "Covalent bond",
+      "Metallic bond",
+      "Intermolecular force"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What forms when the forward and reverse reaction rates become equal in a closed system?",
+     "opts": [
+      "Dynamic equilibrium",
+      "Static equilibrium",
+      "Complete conversion to products",
+      "Complete conversion to reactants"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which molecule contains a double covalent bond?",
+     "opts": [
+      "H₂",
+      "Cl₂",
+      "O₂",
+      "N₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the maximum number of electrons the third shell can hold?",
+     "opts": [
+      "8",
+      "18",
+      "10",
+      "32"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which atmospheric gases combine during lightning to form nitric oxide?",
+     "opts": [
+      "N₂ and H₂O",
+      "O₂ and H₂O",
+      "CO₂ and O₂",
+      "N₂ and O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why is chemistry divided into branches? Give two reasons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a solute and a solvent.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between saturated and unsaturated solutions at a fixed temperature.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between homogeneous and heterogeneous mixtures.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is the energy of an electron greater in the second shell than in the first shell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why was the gas pressure in a discharge tube lowered in cathode-ray experiments?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What did Rutherford conclude from the observation that most alpha particles passed through the gold foil without deflection?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two properties of a neutron.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a coordinate covalent bond and state where its shared electron pair comes from.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does HF have a much higher boiling point than HCl?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a hydrogen bond between water molecules? Identify the atoms involved.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between polar and non polar covalent bond.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the chemical formula of barium nitride and show how its ion charges balance.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between one mole and the Avogadro constant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do you obtain a molecular formula from a structural formula?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the empirical formulas of water (H₂O) and benzene (C₆H₆).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is breaking of a bond an endothermic process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of glycogen in the body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define activation energy and transition state.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between heat and enthalpy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a reversible reaction reach dynamic equilibrium in a closed system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between static and dynamic equilibrium.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does ⇌ in a chemical equation indicate? Give one example of a reversible reaction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between reversible and irreversible reactions.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare elements, compounds and mixtures in terms of composition and how their components can be separated.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Define chemistry and explain any three of its branches.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Distinguish between a shell and a subshell. Describe how the eight electrons of a filled second shell are distributed between its subshells.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe four properties of cathode rays.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define a coordinate covalent bond. Explain how a lone pair on water forms this bond with H⁺ in the hydronium ion.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe metallic bonding using the model of positive metal ions and delocalised electrons. Include a labelled diagram.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "2nd Term Assessment",
+   "syllabus": "Chapters 1–9",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following is a synthetic polymer?",
+     "opts": [
+      "Starch",
+      "Polystyrene",
+      "Protein",
+      "Cellulose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a characteristic of neutral alkali-metal atoms?",
+     "opts": [
+      "One valence electron",
+      "Two valence electrons",
+      "Seven valence electrons",
+      "Eight valence electrons"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many electrons can be accommodated at the most in the third shell of the elements?",
+     "opts": [
+      "8",
+      "18",
+      "10",
+      "32"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which type of bond forms when one atom supplies both electrons of a shared pair?",
+     "opts": [
+      "Ionic bond",
+      "Coordinate covalent bond",
+      "Metallic bond",
+      "Hydrogen bond"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas is produced when sodium reacts with water?",
+     "opts": [
+      "O₂",
+      "N₂",
+      "H₂",
+      "CO₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "When a reaction absorbs heat at constant pressure, what is the sign of ΔH?",
+     "opts": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Either sign"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many moles are in 25 g of sulfuric acid? Use a molar mass of 98 g/mol.",
+     "opts": [
+      "0.765 moles",
+      "0.51 moles",
+      "0.255 moles",
+      "0.4 moles"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the mass of aluminium in 204 g of Al₂O₃? Use Ar(Al)=27 and Ar(O)=16.",
+     "opts": [
+      "26 g",
+      "27 g",
+      "54 g",
+      "108 g"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which atmospheric gases react in the presence of lightning to form nitric oxide?",
+     "opts": [
+      "N₂ and H₂O",
+      "O₂ and H₂O",
+      "CO₂ and O₂",
+      "N₂ and O₂"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following acts as an Arrhenius acid in water?",
+     "opts": [
+      "NaOH",
+      "KOH",
+      "Ca(OH)₂",
+      "HCl"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which listed alkali metal has the highest first ionisation energy?",
+     "opts": [
+      "Li",
+      "Na",
+      "K",
+      "Rb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which listed halogen gains an electron least readily in the textbook reactivity trend?",
+     "opts": [
+      "Chlorine",
+      "Iodine",
+      "Bromine",
+      "Fluorine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Why is there a need to divide chemistry into many branches? Give two reasons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a solute and a solvent.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Are most everyday materials pure substances or mixtures? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it said that almost all the mass of an atom is concentrated in its nucleus?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it needed to lower the pressure of the gas inside the discharge tube?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the classical concept of an electron? How has this concept changed with time?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a coordinate covalent bond and state where its shared electron pair comes from.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What type of elements lose their outer electron easily and what type of elements gain electron easily?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does HF have a higher boiling point than HCl?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How many molecules are in 1.5 g of water? Use 18 g/mol and Nₐ = 6.02 × 10²³ mol⁻¹.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between a mole and Avogadro number?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how two compounds with different molecular formulas can have the same empirical formula. Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between enthalpy and enthalpy change?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of glycogen in our body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is breaking of a bond an endothermic process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is dynamic equilibrium different from the static equilibrium?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are combustion reactions generally irreversible?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain how dynamic equilibrium is established in a closed system. Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between a strong acid and a concentrated acid?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example of a Brønsted–Lowry base and explain how it accepts a proton.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does magnesium oxide react with dilute sulfuric acid? Name the products.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why are oxygen and fluorine strongly electronegative?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "The first ionization energy value of magnesium is less than the second one. Give reason.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the first element in the periodic table. How many valence electrons does its neutral atom have?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare compounds and mixtures in terms of composition, properties and methods of separation. Give one example of each.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe Goldstein’s discharge-tube experiment. Explain why the rays observed through the perforated cathode were identified as positively charged.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define dipole–dipole attraction and explain hydrogen bonding between water molecules.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain the Arrhenius concept of acids and bases. Use HCl and NaOH in water as examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define atomic radius and describe how it generally changes across a period and down a group. Give reasons.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Explain the role of a catalytic converter in an automobile. Name two metals used as its catalysts.",
+     "marks": 4
+    }
+   ]
+  }
+ ]
+}

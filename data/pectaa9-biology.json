@@ -1,0 +1,4717 @@
+{
+ "subject": "Biology",
+ "class": "9th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter 1",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The study of interactions between organisms and their environment is known as:",
+     "opts": [
+      "Physiology",
+      "Ecology",
+      "Anatomy",
+      "Biotechnology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The study of the internal structure of organisms is called:",
+     "opts": [
+      "Ecology",
+      "Anatomy",
+      "Taxonomy",
+      "Physiology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies plants?",
+     "opts": [
+      "Zoology",
+      "Botany",
+      "Anatomy",
+      "Ecology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies fossils?",
+     "opts": [
+      "Palaeontology",
+      "Physiology",
+      "Embryology",
+      "Taxonomy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which step of the biological method tests a hypothesis?",
+     "opts": [
+      "Observation",
+      "Experimentation",
+      "Reporting",
+      "Identifying a problem"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What do scientists do in the reporting step of the scientific method?",
+     "opts": [
+      "State the original problem",
+      "Share their findings",
+      "Form the first hypothesis",
+      "Set up the first experiment"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which statement correctly distinguishes a scientific law from a scientific theory?",
+     "opts": [
+      "Both are untested guesses",
+      "A law explains why; a theory only describes",
+      "A law describes patterns. A theory explains them.",
+      "A theory always becomes a law"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "A testable explanation of a biological problem is called a:",
+     "opts": [
+      "Result",
+      "Observation",
+      "Hypothesis",
+      "Experiment"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between an observation and a hypothesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define biology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does physiology study? Give one example of a body function studied in physiology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a deduction in the biological method?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is an experiment performed after making a deduction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between qualitative and quantitative observations.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between botany and zoology.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the roles of the experimental group and the control group. Use a simple investigation of plant growth to show why the control group is needed.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Draw a flow chart of the main steps of the biological method from identifying a problem to reporting results.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Chapter 2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does biodiversity describe in an ecosystem?",
+     "opts": [
+      "Variety of living organisms",
+      "Amount of rainfall",
+      "Temperature of the soil",
+      "Area of the habitat"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which taxonomic rank is immediately above genus?",
+     "opts": [
+      "Species",
+      "Family",
+      "Domain",
+      "Kingdom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is the highest taxonomic rank?",
+     "opts": [
+      "Species",
+      "Domain",
+      "Kingdom",
+      "Phylum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which kingdom contains multicellular heterotrophs that lack cell walls?",
+     "opts": [
+      "Animalia",
+      "Plantae",
+      "Fungi",
+      "Archaea"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "To which domain do methanogens belong?",
+     "opts": [
+      "Archaea",
+      "Bacteria",
+      "Eukarya",
+      "Protista"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How is Amoeba classified within the protists?",
+     "opts": [
+      "Plant-like protist",
+      "Animal-like protist",
+      "Fungus-like protist",
+      "Multicellular plant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure is present in bacteria and archaea but absent in viruses?",
+     "opts": [
+      "DNA or RNA",
+      "Proteins",
+      "Ribosomes",
+      "Protein coat"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many words make up a binomial scientific name?",
+     "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "State two distinguishing characteristics of fungi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example of a habitat with relatively low biodiversity and state why.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List the three domains of cellular life.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which domain includes all eukaryotes? Name one kingdom in it.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name three types of protists.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is yeast placed in Fungi rather than Plantae?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do scientists use one standard scientific name for an organism across languages?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain what is meant by a taxonomic hierarchy. List the main taxonomic ranks from domain to species.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain binomial nomenclature. State three rules for writing a scientific name and give one example.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter 3",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following cell structures is involved in maintaining cell shape?",
+     "opts": [
+      "Cytoskeleton",
+      "Centrioles",
+      "Nucleus",
+      "Lysosome"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure encloses the genetic material in a eukaryotic cell?",
+     "opts": [
+      "Nuclear envelope",
+      "Cell wall",
+      "Vacuole",
+      "Ribosome"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which year did Robert Hooke describe cells in cork?",
+     "opts": [
+      "1955",
+      "1665",
+      "1765",
+      "1865"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which organelle breaks down worn-out cell components?",
+     "opts": [
+      "Nucleus",
+      "Lysosome",
+      "Mitochondrion",
+      "Golgi apparatus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Cristae are folds in the inner membrane of the:",
+     "opts": [
+      "Nucleus",
+      "Mitochondria",
+      "Chloroplast",
+      "ER"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which term describes a long, whip-like projection that can move a cell?",
+     "opts": [
+      "Cilium",
+      "Flagellum",
+      "Microvillus",
+      "Nuclear pore"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which organelle contains chlorophyll in a plant cell?",
+     "opts": [
+      "Mitochondrion",
+      "Chloroplast",
+      "Ribosome",
+      "Nucleus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the single cell formed by fertilisation called?",
+     "opts": [
+      "Gamete",
+      "Zygote",
+      "Neuron",
+      "Spore"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What could happen if lysosomal enzymes stop working properly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is a cell called the basic unit of life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the two types of endoplasmic reticulum?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does the cytoplasm contain besides its fluid portion? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two substances that can be stored in the central vacuole.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the function of stem cells in bone marrow?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a stem cell?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "How does the Golgi apparatus modify, package and release proteins during secretion?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe four components of the nucleus and give one function of each.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter 4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "During which phase of the cell cycle does the cell undergo most of its growth before DNA replication?",
+     "opts": [
+      "M phase",
+      "S phase",
+      "G1 phase",
+      "G2 phase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which listed cells do centrosomes organise the mitotic spindle?",
+     "opts": [
+      "Animal cells",
+      "Typical flowering-plant cells",
+      "Bacterial cells",
+      "Archaeal cells"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is not part of interphase?",
+     "opts": [
+      "G1",
+      "S",
+      "G2",
+      "Mitosis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure breaks down near the end of prophase in the textbook model of mitosis?",
+     "opts": [
+      "Centrosomes",
+      "Nuclear envelope",
+      "Spindle fibers",
+      "Cell membrane"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At which mitotic stage do chromosomes line up at the cell equator?",
+     "opts": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "After meiosis I and its cytokinesis, how many cells are formed from one parent cell?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which phase does DNA replication occur?",
+     "opts": [
+      "Prophase",
+      "S phase of inter",
+      "Telophase",
+      "Anaphase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In meiosis, homologous chromosomes form pairs during:",
+     "opts": [
+      "Prophase-I",
+      "Metaphase-II",
+      "Anaphase-I",
+      "Telophase-I"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How does cytokinesis differ between an animal cell and a plant cell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is mitosis related to the process of regeneration?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to homologous chromosomes during anaphase I of meiosis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two processes that make up M phase.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the significance of mitosis in growth?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the significance of crossing over?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do spindle fibres do during mitosis?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain what happens during G1 and G2 of interphase. State when DNA is replicated in relation to these phases.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the stages of mitosis with labelled diagrams.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter 5",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which structures are responsible for the transport of food in plant body?",
+     "opts": [
+      "Xylem tissue",
+      "Palisade mesophyll",
+      "Phloem tissue",
+      "Spongy mesophyll"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a molecule?",
+     "opts": [
+      "Mitochondrion",
+      "Carbon atom",
+      "Water molecule",
+      "Skin tissue"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which leaf tissue forms the protective outer covering?",
+     "opts": [
+      "Phloem",
+      "Xylem",
+      "Epidermis",
+      "Mesophyll"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant organ is responsible for sexual reproduction in flowering plants?",
+     "opts": [
+      "Leaf",
+      "Stem",
+      "Flower",
+      "Root"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the leaf cross-section shown in the chapter, which layer contains most stomata? (figure in book)",
+     "opts": [
+      "Upper epidermis",
+      "Palisade mesophyll",
+      "Spongy mesophyll",
+      "Lower epidermis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which enzyme is responsible for protein digestion in the stomach?",
+     "opts": [
+      "Amylase",
+      "Trypsin",
+      "Pepsin",
+      "Lipase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which organ system includes the trachea, bronchi and lungs?",
+     "opts": [
+      "Digestive system",
+      "Nervous system",
+      "Respiratory system",
+      "Muscular system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which pair of organ systems works together to support the body and produce movement?",
+     "opts": [
+      "Digestive and urinary",
+      "Respiratory and endocrine",
+      "Muscular and skeletal",
+      "Nervous and integumentary"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What are the major roles of the epithelial tissue present in the stomach?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a tissue and an organ. Give one example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name one animal organ system and state one of its functions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two main organ systems of a plant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two organs of the human digestive system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does smooth muscle help the stomach digest food?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State one transport function each of xylem and phloem.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "What is an organ system? Explain with examples from both plants and animals.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the roles of the epidermis, palisade mesophyll, spongy mesophyll and vascular tissue in a leaf.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter 6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What are the two types of components of a triglyceride?",
+     "opts": [
+      "Amino acids",
+      "Fatty acids and glycerol",
+      "Nucleotides",
+      "Simple sugars"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a macromolecule?",
+     "opts": [
+      "Glucose",
+      "Sodium chloride",
+      "Protein",
+      "Carbon dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a hexose?",
+     "opts": [
+      "Ribose",
+      "Deoxyribose",
+      "Glucose",
+      "Sucrose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which units join to form proteins?",
+     "opts": [
+      "Monosaccharides",
+      "Amino acids",
+      "Fatty acids",
+      "Nucleotides"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which protein is a component of hair and nails?",
+     "opts": [
+      "Collagen",
+      "Keratin",
+      "Hemoglobin",
+      "Fibrin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which substance is an example of a lipid?",
+     "opts": [
+      "Glucose",
+      "Glycogen",
+      "Cholesterol",
+      "Haemoglobin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which nitrogenous base pairs with cytosine in DNA?",
+     "opts": [
+      "Adenine",
+      "Thymine",
+      "Guanine",
+      "Uracil"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which base is found in RNA in place of thymine?",
+     "opts": [
+      "Adenine",
+      "Cytosine",
+      "Uracil",
+      "Guanine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Name the storage polysaccharide in plants and the storage polysaccharide in animals.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List four main categories of biomolecules.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a monosaccharide and a disaccharide. Give an example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are proteins? Name the units from which they are made.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the components of a triglyceride and state how many of each are present in one molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three components of a nucleotide.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main function of DNA in a cell?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the general structure of an amino acid. Draw a labelled diagram and explain what makes one amino acid different from another.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain four functions of proteins. Give one example for each.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter 7",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How does increasing temperature up to the optimum affect enzyme activity?",
+     "opts": [
+      "It increases",
+      "It decreases",
+      "It stops",
+      "It stays the same"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is produced as a byproduct of photosynthesis?",
+     "opts": [
+      "Carbon dioxide",
+      "Glucose",
+      "Oxygen",
+      "Fatty acids"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which type of cofactor binds tightly to its enzyme?",
+     "opts": [
+      "Coenzyme",
+      "Prosthetic group",
+      "Substrate",
+      "Product"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which enzyme is used in biological detergents to remove protein stains?",
+     "opts": [
+      "Amylase",
+      "Protease",
+      "Lipase",
+      "Lactase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "According to the induced-fit model, the active site of the enzyme is:",
+     "opts": [
+      "Rigid",
+      "Flexible",
+      "Non-specific",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the optimum pH range for pepsin?",
+     "opts": [
+      "1.5–2.0",
+      "5.0–6.0",
+      "7.0–8.0",
+      "9.0–10.0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where does a competitive inhibitor bind to an enzyme?",
+     "opts": [
+      "At the active site",
+      "At another site",
+      "At every site",
+      "At no site"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to the active site in the textbook model of non-competitive inhibition?",
+     "opts": [
+      "It opens wider",
+      "It changes shape",
+      "It breaks apart",
+      "It stays the same"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define an enzyme. What is its role in metabolism?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two enzymes and give the optimum pH of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the products of lipolysis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the chemical nature of enzymes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an enzyme–substrate complex and when does it form?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by optimum temperature for an enzyme?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is competitive inhibition?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Compare the lock-and-key and induced-fit models of enzyme action.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe non-competitive inhibition and give one example.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter 8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which colours of light does chlorophyll a absorb most strongly?",
+     "opts": [
+      "Green and blue",
+      "Green and red",
+      "Red and blue",
+      "Only green"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is formed during anaerobic respiration in animal muscle cells?",
+     "opts": [
+      "Oxygen",
+      "Ethanol",
+      "Lactic acid",
+      "Carbon dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does ATP stand for?",
+     "opts": [
+      "Adenosine triphosphate",
+      "Adenosine diphosphate",
+      "Adenosine monophosphate",
+      "Adenine triphosphate"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which sugar is a component of ATP?",
+     "opts": [
+      "Glucose",
+      "Ribose",
+      "Fructose",
+      "Sucrose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Who discovered the details of the dark reactions?",
+     "opts": [
+      "Gregor Mendel",
+      "Melvin Calvin",
+      "Robert Hooke",
+      "Louis Pasteur"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where do the light reactions of photosynthesis occur?",
+     "opts": [
+      "Thylakoid membranes",
+      "Stroma",
+      "Cytoplasm",
+      "Nucleus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the final electron acceptor in the electron transport chain of aerobic respiration?",
+     "opts": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Glucose",
+      "NADH"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What forms when oxygen accepts electrons and combines with hydrogen ions in aerobic respiration?",
+     "opts": [
+      "Carbon dioxide",
+      "Water",
+      "Glucose",
+      "Pyruvic acid"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Explain the importance of oxidation–reduction reactions in cells.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is oxygen produced during photosynthesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Where does glycolysis occur and what is its main product from glucose?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the two main stages of photosynthesis and where does each occur?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the products when ATP loses its terminal phosphate group?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of NADPH in the dark reactions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two types of fermentation described in cellular respiration.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the process of photosynthesis in detail.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Outline the three main stages of aerobic respiration and state where each occurs.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter 9",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which process results in the loss of water vapour from aerial parts of a plant?",
+     "opts": [
+      "Translocation",
+      "Transpiration",
+      "Guttation",
+      "Absorption"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of the root is in direct contact with the soil water?",
+     "opts": [
+      "Cortex",
+      "Endodermis",
+      "Pericycle",
+      "Root hairs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What usually happens to stomata in daylight when the plant has enough water?",
+     "opts": [
+      "They close",
+      "They open",
+      "They disappear",
+      "They remain unchanged"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which process in leaves creates the pull that lifts water through the xylem?",
+     "opts": [
+      "Photosynthesis",
+      "Transpiration",
+      "Respiration",
+      "Guttation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which cells supply energy for the active loading of sucrose into sieve tubes?",
+     "opts": [
+      "Xylem cells",
+      "Companion cells",
+      "Epidermal cells",
+      "Guard cells"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Through which structure do leaves exchange gases with the environment?",
+     "opts": [
+      "Lenticels",
+      "Cuticle",
+      "Stomata",
+      "Bark"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which process releases liquid water at the edges of leaves?",
+     "opts": [
+      "Guttation",
+      "Dew formation",
+      "Transpiration",
+      "Photosynthesis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant is adapted to a very dry habitat?",
+     "opts": [
+      "Water lily",
+      "Cactus",
+      "Maize",
+      "Rose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Which waste does each plant excrete: rubber and keekar?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between macronutrients and micronutrients.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are vascular tissues? Name the two types in plants.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is transpiration pull?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "At the sink, where does water from the sieve tubes go and by what process?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do plants release carbon dioxide at night?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do hydrophytes absorb water?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "How do guard cells regulate the opening and closing of stomata?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define transpiration and describe its three types.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter 10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which plant reproduces vegetatively through runners?",
+     "opts": [
+      "Potato",
+      "Strawberry",
+      "Onion",
+      "Ginger"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Pollen grains develop in the:",
+     "opts": [
+      "Stigma",
+      "Ovary",
+      "Anther",
+      "Sepal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Inside which structure does the embryo sac form?",
+     "opts": [
+      "Filament",
+      "Anther",
+      "Style",
+      "Ovule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which flower whorl consists of sepals?",
+     "opts": [
+      "Corolla",
+      "Androecium",
+      "Calyx",
+      "Gynoecium"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant reproduces vegetatively by suckers?",
+     "opts": [
+      "Raspberry",
+      "Potato",
+      "Ginger",
+      "Bryophyllum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant can be grown from root cuttings?",
+     "opts": [
+      "Rose",
+      "Grapevine",
+      "Almond",
+      "Sweet potato"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which generation of a plant is diploid (2n)?",
+     "opts": [
+      "Gametophyte",
+      "Sporophyte",
+      "Both generations",
+      "Neither generation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of the carpel contains the ovules?",
+     "opts": [
+      "Stigma",
+      "Style",
+      "Ovary",
+      "Filament"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between asexual and sexual reproduction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a bulb and a corm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Briefly describe how the egg cell and polar nuclei form in the embryo sac.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define reproduction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is vegetative propagation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is grafting?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a pistil?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define sporophyte and gametophyte. State their roles in the life cycle of plants.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Name the four floral whorls and identify the structures that make up each whorl.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapters 1, 2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The first word of a binomial scientific name denotes the:",
+     "opts": [
+      "Family",
+      "Order",
+      "Genus",
+      "Kingdom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies the internal structure of organisms?",
+     "opts": [
+      "Ecology",
+      "Anatomy",
+      "Physiology",
+      "Embryology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies diseases in living organisms?",
+     "opts": [
+      "Botany",
+      "Ecology",
+      "Palaeontology",
+      "Pathology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is a testable explanation for an observation called?",
+     "opts": [
+      "Result",
+      "Hypothesis",
+      "Law",
+      "Measurement"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the main structural material of fungal cell walls?",
+     "opts": [
+      "Cellulose",
+      "Chitin",
+      "Starch",
+      "Glycogen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which rank comes immediately below family in the taxonomic hierarchy?",
+     "opts": [
+      "Class",
+      "Order",
+      "Genus",
+      "Kingdom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a domain of life?",
+     "opts": [
+      "Protista",
+      "Plantae",
+      "Archaea",
+      "Fungi"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What role do viruses play in their host organisms?",
+     "opts": [
+      "Mutualistic symbionts",
+      "Parasites",
+      "Producers",
+      "Decomposers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define botany and zoology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the seven taxonomic ranks used in the Linnaean system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between qualitative and quantitative observations.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of a control group in an experiment?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a theory differ from a hypothesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a deduction in the biological method?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three domains of life.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do animals obtain their food?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define binomial nomenclature and name the two parts of a scientific name.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe how observation, hypothesis, deduction and experimentation are used in the biological method.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe one distinguishing characteristic of each of the four kingdoms in Eukarya.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Chapters 3, 4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "In which phase does a cell grow before DNA replication begins?",
+     "opts": [
+      "M phase",
+      "S phase",
+      "G1 phase",
+      "G2 phase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the basic structural and functional unit of life?",
+     "opts": [
+      "Organ",
+      "Tissue",
+      "Organelle",
+      "Cell"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which protein is the main component of microfilaments?",
+     "opts": [
+      "Tubulin",
+      "Actin",
+      "Keratin",
+      "Lignin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure propels a cell with a long, whip-like movement?",
+     "opts": [
+      "Cilia",
+      "Flagellum",
+      "Microvilli",
+      "Pseudopodia"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which cell can divide and give rise to specialised cells?",
+     "opts": [
+      "Stem cell",
+      "Red blood cell",
+      "Sperm cell",
+      "Nerve cell"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What regulates progression through the cell cycle?",
+     "opts": [
+      "Cell wall",
+      "Regulatory genes",
+      "Ribosome",
+      "Vacuole"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which phase of meiosis do homologous chromosomes pair?",
+     "opts": [
+      "Metaphase II",
+      "Prophase I",
+      "Anaphase II",
+      "Telophase I"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many daughter cells are produced at the end of meiosis?",
+     "opts": [
+      "2",
+      "3",
+      "6",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How are chromatin and chromosomes related?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are sister chromatids and during which phase of meiosis do they separate?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the two types of endoplasmic reticulum?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the fluid matrix and stacks of thylakoids in a chloroplast called?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do stem cells in the skin help after an injury?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between benign and malignant tumours.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to chromosomes during metaphase of mitosis?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the fluid mosaic model of the cell membrane.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write a note on cell specialization.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "Chapters 5, 6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which protein transports oxygen in blood?",
+     "opts": [
+      "Insulin",
+      "Haemoglobin",
+      "Collagen",
+      "Keratin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is an organ system in plants?",
+     "opts": [
+      "Digestive system",
+      "Circulatory system",
+      "Root system",
+      "Respiratory system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which enzyme is responsible for protein digestion in the stomach?",
+     "opts": [
+      "Amylase",
+      "Trypsin",
+      "Pepsin",
+      "Lipase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which stomach secretion helps protect its lining from acid?",
+     "opts": [
+      "Mucus",
+      "Pepsin",
+      "Hydrochloric acid",
+      "Pepsinogen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these sugars is a disaccharide?",
+     "opts": [
+      "Glucose",
+      "Maltose",
+      "Fructose",
+      "Ribose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which functional group is characteristic of an amino acid?",
+     "opts": [
+      "Amino group",
+      "Phosphate group",
+      "Sulfhydryl group",
+      "Aldehyde group"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What type of sugar is present in RNA?",
+     "opts": [
+      "Deoxyribose",
+      "Ribose",
+      "Glucose",
+      "Fructose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which RNA carries genetic instructions from DNA to ribosomes?",
+     "opts": [
+      "rRNA",
+      "tRNA",
+      "Both rRNA and tRNA",
+      "mRNA"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between a monosaccharide and a disaccharide. Give one example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an organ? Give one example from a plant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two vascular tissues in plants.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two organs of the human respiratory system.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is glycogen and where is it stored in the human body?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are lipids? Give one example other than a triglyceride.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a gene?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the structure and function of the plant root system.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define fatty acids and explain the difference between saturated and unsaturated fatty acids.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "Chapters 7, 8",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Where do intracellular enzymes carry out their functions?",
+     "opts": [
+      "Inside cells",
+      "In the stomach cavity",
+      "Outside cells",
+      "On the skin surface"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What product forms during anaerobic respiration in animal muscle cells?",
+     "opts": [
+      "Oxygen",
+      "Ethanol",
+      "Lactic acid",
+      "Carbon dioxide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which is an example of anabolism?",
+     "opts": [
+      "Lipolysis",
+      "Protein synthesis",
+      "Breakdown of glucose",
+      "Breakdown of protein"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Who proposed the lock-and-key model of enzyme action?",
+     "opts": [
+      "Daniel Koshland",
+      "Emil Fischer",
+      "Louis Pasteur",
+      "Gregor Mendel"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the optimum temperature for most human enzymes?",
+     "opts": [
+      "25 °C",
+      "37 °C",
+      "50 °C",
+      "60 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where does a non-competitive inhibitor bind on an enzyme?",
+     "opts": [
+      "At the active site",
+      "At another site",
+      "At every site",
+      "At no site"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which molecule provides energy directly for many cellular reactions?",
+     "opts": [
+      "DNA",
+      "RNA",
+      "ATP",
+      "Glucose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which products are formed when yeast ferments glucose?",
+     "opts": [
+      "Ethanol and carbon dioxide",
+      "Lactic acid and oxygen",
+      "Glucose and oxygen",
+      "Water and oxygen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between competitive and non-competitive inhibition.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Where is the electron transport chain of aerobic respiration located, and what does it produce using energy from electrons?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define metabolism.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does substrate binding affect the active site in the induced-fit model?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by saturation of enzyme active sites?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three types of components in an ATP molecule.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two stages of photosynthesis.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe how an enzyme binds to its substrate and releases the products, using the lock-and-key model.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the main events of the Krebs cycle and draw a labelled diagram.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Chapters 9, 10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Inside which structure does the embryo sac form?",
+     "opts": [
+      "Filament",
+      "Anther",
+      "Style",
+      "Ovule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Most water vapour leaves a leaf through the:",
+     "opts": [
+      "Veins",
+      "Stomata",
+      "Petiole",
+      "Xylem vessels"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What happens to guard cells as stomata close?",
+     "opts": [
+      "They gain water",
+      "They lose water",
+      "They become turgid",
+      "They divide"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which direction does sucrose solution move in the pressure-flow mechanism?",
+     "opts": [
+      "Sink to source",
+      "Source to sink",
+      "Xylem to phloem",
+      "Phloem to xylem"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plants are adapted to habitats that are neither very dry nor very wet?",
+     "opts": [
+      "Hydrophytes",
+      "Xerophytes",
+      "Mesophytes",
+      "Halophytes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant is commonly grown from stem cuttings?",
+     "opts": [
+      "Sweet potato",
+      "Rose",
+      "Almond",
+      "Wheat"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "After fertilisation, the ovule develops into the:",
+     "opts": [
+      "Fruit",
+      "Seed",
+      "Anther",
+      "Stigma"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where does a pollen grain normally land during pollination?",
+     "opts": [
+      "Ovule",
+      "Anther",
+      "Stigma",
+      "Sepal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "State two environmental factors that affect transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between natural vegetative propagation and artificial vegetative propagation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does water enter root hairs from the soil?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does cohesion between water molecules help water move up the xylem?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three types of transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a cutting in plant propagation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between self-pollination and cross-pollination.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "How do the plants excrete extra water and salts from their bodies?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe double fertilisation in flowering plants and state what each fusion produces.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "ALP Full-Book Test",
+   "syllabus": "Full Book",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies how organs function?",
+     "opts": [
+      "Physiology",
+      "Anatomy",
+      "Morphology",
+      "Histology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the broadest taxonomic rank listed?",
+     "opts": [
+      "Species",
+      "Genus",
+      "Kingdom",
+      "Domain"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which specialized region of the nucleus is responsible for ribosome assembly?",
+     "opts": [
+      "Nucleoplasm",
+      "Nucleolus",
+      "Chromatin",
+      "Nuclear envelope"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which phase does a cell grow before DNA replication begins?",
+     "opts": [
+      "M phase",
+      "S phase",
+      "G1 phase",
+      "G2 phase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which stomach tissue contains blood vessels and nerves beneath the epithelium?",
+     "opts": [
+      "Epithelial tissue",
+      "Muscle tissue",
+      "Inner connective tissue",
+      "Outer connective tissue"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which proteins are involved in defense against pathogens?",
+     "opts": [
+      "Antibodies",
+      "Myosin",
+      "Fibrinogen",
+      "Haemoglobin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the optimum temperature for most human enzymes?",
+     "opts": [
+      "25 °C",
+      "37 °C",
+      "50 °C",
+      "100 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where do the light reactions of photosynthesis occur?",
+     "opts": [
+      "Plasma membrane",
+      "Cytoplasm",
+      "Chloroplast stroma",
+      "Thylakoid membranes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which tissue carries water and dissolved salts upwards from the root?",
+     "opts": [
+      "Epidermis",
+      "Endodermis",
+      "Xylem",
+      "Phloem"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these nutrients do plants need in large amounts?",
+     "opts": [
+      "Iron",
+      "Zinc",
+      "Potassium",
+      "Boron"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following organisms commonly reproduce by binary fission?",
+     "opts": [
+      "Yeast",
+      "Bacteria",
+      "Rhizopus",
+      "Plants"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In which structure does the female gametophyte of a flowering plant develop?",
+     "opts": [
+      "Pollen grain",
+      "Ovule",
+      "Anther",
+      "Stigma"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between zoology and botany?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a hypothesis? State one feature of a scientific hypothesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between qualitative and quantitative observations.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define anatomy and marine biology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the seven taxonomic ranks used in the Linnaean system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "List the three domains that encompass all living organisms.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is turgor pressure in a plant cell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do lysosomes contribute to the cells functioning?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens during the G2 phase?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to DNA in the S phase of the cell cycle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the levels of organization from cells to organ system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between palisade mesophyll and spongy mesophyll.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two classes of carbohydrates and give an example of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the function of DNA?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you know about grafting? Give example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe how vegetative propagation occurs through runners?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define denaturation of enzymes.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define an enzyme. What is its role in metabolism?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between the light-dependent and light-independent reactions of photosynthesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the importance of oxidation – reduction reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the full names of ATP and ADP.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two metabolic waste products of plants.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of a plant macronutrient and a plant micronutrient.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between Xylem and phloem.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the seven ranks of Linnaean classification and explain how smaller groups are nested within larger ones.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the structure and function of lysosome and endoplasmic reticulum.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the structure and roles of the three classes of carbohydrates.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the characteristics of enzymes.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain internal structure of root and describe the uptake of salts and water by root.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Define vegetative propagation and distinguish between three structures used in natural vegetative propagation.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "ALP First Half-Book Test",
+   "syllabus": "Chapters 1-5",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The study of the process of heredity and variation in living organisms is known as:",
+     "opts": [
+      "Ecology",
+      "Genetics",
+      "Anatomy",
+      "Embryology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies the outward form of organisms?",
+     "opts": [
+      "Anatomy",
+      "Genetics",
+      "Embryology",
+      "Morphology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which kingdom includes organisms that absorb nutrients and have chitin in their cell walls?",
+     "opts": [
+      "Plantae",
+      "Fungi",
+      "Animalia",
+      "Protista"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which feature distinguishes eukaryotic cells from prokaryotic cells?",
+     "opts": [
+      "No cell wall",
+      "Membrane-bound nucleus",
+      "No ribosomes",
+      "Smaller size"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the main function of the nuclear pores?",
+     "opts": [
+      "Regulation of division",
+      "Control of pH of the cell",
+      "Protein synthesis",
+      "Control of transport of molecules"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which leaf tissue carries out most photosynthesis?",
+     "opts": [
+      "Xylem",
+      "Phloem",
+      "Epidermis",
+      "Mesophyll"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which process divides the cytoplasm into two daughter cells?",
+     "opts": [
+      "DNA replication",
+      "Crossing over",
+      "Karyokinesis",
+      "Cytokinesis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "At which stage of mitosis do chromosomes line up at the cell equator?",
+     "opts": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which stage do homologous chromosomes exchange segments?",
+     "opts": [
+      "Metaphase II",
+      "Anaphase I",
+      "Prophase I",
+      "Telophase II"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which organ system removes urea from blood and excretes it in urine?",
+     "opts": [
+      "Nervous system",
+      "Muscular system",
+      "Urinary system",
+      "Skeletal system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What structure forms when two or more atoms are chemically bonded?",
+     "opts": [
+      "Cell",
+      "Atom",
+      "Molecule",
+      "Tissues"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Division of nucleus is called:",
+     "opts": [
+      "Cytokinesis",
+      "Tetrad",
+      "Chiasmata",
+      "Karyokinesis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define immunology and name the system that it studies.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the characteristics of a hypothesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define anatomy and marine biology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between Morphology and Physiology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of observation and experiments in the scientific method?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the three types of protists?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two main components of a virus particle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State one difference between the cell walls of Bacteria and Archaea.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two distinguishing characteristics of fungi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does binomial nomenclature help people identify the same organism across languages?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two structural differences between skeletal and smooth muscle cells.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two functions of the Golgi apparatus.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the main functions of cell membrane?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of smooth endoplasmic reticulum.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How are chromatin and chromosomes related?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define mitosis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to homologous chromosomes during anaphase I?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the events that occur during the G1 phase of interphase?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is cytokinesis in animal cell different from plant cell?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are sister chromatids and when do they separate in meiosis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is tissue? Give example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are stomata? State one function.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do the smooth muscles contribute the stomach’s function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between epidermal and mesophyll tissue.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the seven ranks of Linnaean classification and explain how they are related.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the composition of a plant cell wall and explain two of its functions.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Compare Archaea and Bacteria with respect to cell structure and habitat.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the roles of the Golgi apparatus and vacuoles in cells.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe key characteristics of Protista and Plantae. Give one example of each.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain how a red blood cell and a neuron are specialised for their functions.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "ALP Second Half-Book Test",
+   "syllabus": "Chapters 6-10",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How many hydrogen bonds are present between Adenine and Thymine?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which protein transports oxygen in blood?",
+     "opts": [
+      "Insulin",
+      "Haemoglobin",
+      "Collagen",
+      "Keratin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which base is normally found in RNA in place of thymine?",
+     "opts": [
+      "Adenine",
+      "Cytosine",
+      "Uracil",
+      "Guanine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the optimum temperature for most human enzymes?",
+     "opts": [
+      "25 °C",
+      "37 °C",
+      "50 °C",
+      "100 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the optimum pH range for pepsin?",
+     "opts": [
+      "1.5–2.0",
+      "4.0–6.0",
+      "7.8–8.0",
+      "9.5–10.0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which group is released when ATP is hydrolysed to ADP?",
+     "opts": [
+      "Phosphate",
+      "Amino",
+      "Carboxyl",
+      "Methyl"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which stage of aerobic respiration produces the most ATP?",
+     "opts": [
+      "Glycolysis",
+      "Krebs cycle",
+      "Electron transport chain",
+      "Fermentation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "By which process does water enter root hairs across their cell membranes?",
+     "opts": [
+      "Osmosis",
+      "Active transport",
+      "Endocytosis",
+      "Bulk flow"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Inside which structure does the embryo sac develop?",
+     "opts": [
+      "Anther",
+      "Stigma",
+      "Filament",
+      "Ovule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which group includes cacti with water-storing stems?",
+     "opts": [
+      "Xerophytes",
+      "Hydrophytes",
+      "Mesophytes",
+      "Halophytes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant propagates vegetatively through runners?",
+     "opts": [
+      "Potato",
+      "Strawberry",
+      "Onion",
+      "Ginger"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of the flower is responsible for producing pollens?",
+     "opts": [
+      "Stigma",
+      "Anther",
+      "Ovary",
+      "Petal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define amino acid and draw its structure.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name any two types of RNA and state one function of each.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do the side chains of glycine and alanine differ?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of lipids in living organisms.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two structural differences between DNA and RNA.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do enzymes help remove stains in biological detergents? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe the Lock and Key model of enzyme action.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between catabolism and anabolism.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the effect of substrate concentration on enzyme activity?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do you mean by optimum temperature and pH?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between the light-dependent and light-independent reactions of photosynthesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the products of alcoholic fermentation and lactic acid fermentation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the importance of oxidation – reduction reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define aerobic and anaerobic respiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State the roles of ATP and NADPH in the dark reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of a plant macronutrient and micronutrient.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which tissues are involved in transport of materials in plants?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define transpiration and name its three types.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one benefit of transpiration and one harmful effect of excessive transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between lenticular and stomatal transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are suckers? Name one plant that reproduces by suckers.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define propagation by cutting and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the whorl made of sepals and state one function of sepals.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a bulb and a corm.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Discuss the functions of proteins. Give examples.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) What are fatty acids? Explain their types.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain how low temperature and temperatures well above the optimum affect enzyme activity. Describe denaturation.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain the types and importance of anaerobic respiration.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain how gas exchange in green plant leaves differs between day and night.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain binary fission and budding using labelled diagrams.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 17",
+   "syllabus": "1st Half, Chapters 1-6",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "During which phase does a cell grow before DNA replication?",
+     "opts": [
+      "M phase",
+      "S phase",
+      "G1 phase",
+      "G2 phase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies the external form of organisms?",
+     "opts": [
+      "Anatomy",
+      "Morphology",
+      "Histology",
+      "Cytology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The study of the internal structure of organisms is called:",
+     "opts": [
+      "Ecology",
+      "Anatomy",
+      "Taxonomy",
+      "Physiology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies plants?",
+     "opts": [
+      "Zoology",
+      "Botany",
+      "Anatomy",
+      "Ecology"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many ranks are in the traditional Linnaean hierarchy from kingdom to species?",
+     "opts": [
+      "5",
+      "7",
+      "3",
+      "9"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a characteristic of organisms in Kingdom Fungi?",
+     "opts": [
+      "Cellulose cell walls",
+      "Photosynthesis",
+      "Chitinous cell walls",
+      "Lack of nuclei"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where are ribosomal subunits assembled in the nucleus?",
+     "opts": [
+      "Golgi apparatus",
+      "Nucleolus",
+      "Mitochondria",
+      "Lysosomes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which tissue contains stem cells that help repair a wound?",
+     "opts": [
+      "Brain tissue",
+      "Skin",
+      "Kidney tissue",
+      "Pancreatic tissue"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which phase does DNA replication occur?",
+     "opts": [
+      "Prophase",
+      "S phase of inter",
+      "Telophase",
+      "Anaphase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which system provides the rigid framework that supports the body?",
+     "opts": [
+      "Nervous system",
+      "Muscular system",
+      "Skeletal system",
+      "Respiratory system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many amino acids are present in insulin?",
+     "opts": [
+      "51",
+      "574",
+      "20",
+      "170"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which nitrogenous base characteristically replaces thymine in RNA?",
+     "opts": [
+      "Adenine",
+      "Guanine",
+      "Uracil",
+      "Cytosine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Name any four steps of the biological method.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two distinguishing characteristics of fungi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are cristae and where are they found?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of spindle fibres during mitosis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do the smooth muscles contribute to the stomach’s function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the components of a triglyceride and state how many of each it contains.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define physiology and give one example of an organ function it studies.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between botany and zoology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does a theory differ from a hypothesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is an experiment performed after making a deduction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three domains of life.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two characteristics of Kingdom Plantae.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do animals obtain their food?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main advantage of binomial nomenclature?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the two main components of the cell membrane in the fluid mosaic model?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the protein in microtubules and state one function of microtubules.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of the cell membrane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is M phase?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main event of anaphase-I?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name one animal organ system and state one of its functions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the function of the blood circulatory system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define macromolecules and give one biological example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two functions of proteins other than catalysing reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name any two types of RNA.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the rules for writing scientific names in binomial nomenclature. Use one correctly written example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the significance of mitosis.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the functions of various plant organs.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the structure of a DNA molecule and explain complementary base pairing.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the structure and functions of the chloroplast.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) What are fatty acids? Explain their types.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 18",
+   "syllabus": "2nd Half, Chapters 7-10",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which process results in the loss of water vapour from aerial parts of a plant?",
+     "opts": [
+      "Translocation",
+      "Transpiration",
+      "Guttation",
+      "Absorption"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Pollen grains develop in the:",
+     "opts": [
+      "Stigma",
+      "Ovary",
+      "Anther",
+      "Sepal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a coenzyme?",
+     "opts": [
+      "Iron ions",
+      "Magnesium ions",
+      "NAD",
+      "Haem group"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the loss of an enzyme’s normal three-dimensional shape due to excessive heat called?",
+     "opts": [
+      "Ionisation",
+      "Denaturation",
+      "Saturation",
+      "Hydration"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does bioenergetics study?",
+     "opts": [
+      "Inheritance of traits",
+      "Energy transformations in organisms",
+      "Structure of cells",
+      "Classification of organisms"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What products form during alcoholic fermentation in yeast?",
+     "opts": [
+      "Ethanol and carbon dioxide",
+      "Lactic acid and oxygen",
+      "Glucose and oxygen",
+      "Water and oxygen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure allows gas exchange through the bark of woody stems?",
+     "opts": [
+      "Cuticle",
+      "Lenticels",
+      "Stomata",
+      "Xylem"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the primary tissue responsible for the translocation of food in plants?",
+     "opts": [
+      "Xylem",
+      "Phloem",
+      "Cortex",
+      "Epidermis"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During the day, plants use carbon dioxide for:",
+     "opts": [
+      "Transpiration",
+      "Photosynthesis",
+      "Guttation",
+      "Dew formation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which plant propagates vegetatively through tubers?",
+     "opts": [
+      "Ginger",
+      "Onion",
+      "Potato",
+      "Strawberry"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which part of the carpel contains the ovules?",
+     "opts": [
+      "Stigma",
+      "Style",
+      "Ovary",
+      "Filament"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "After fertilisation, the ovule develops into the:",
+     "opts": [
+      "Fruit",
+      "Seed",
+      "Anther",
+      "Stigma"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What are optimum temperature and optimum pH for an enzyme?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is oxygen produced during photosynthesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do muscles respond to oxygen deficiency during intense exercise?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two environmental factors that affect transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between asexual and sexual reproduction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the male and female gametophytes in flowering plants.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does water enter a root hair from the soil?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main function of catabolism?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are enzyme cofactors? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain what happens to reaction rate when an enzyme’s active sites are saturated.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is competitive inhibition?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three types of components in ATP.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two products of the light reactions that are used in the dark reactions.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why does cohesion help water rise through the xylem?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are root hairs?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between guttation and transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Where does water evaporate from within a leaf, and through which structures does most of the vapour leave?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to water in the sieve tubes at the sink site?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three types of transpiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does stomatal closure reduce water loss during dry conditions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is vegetative propagation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the four whorls of a flower.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between self-pollination and cross-pollination.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two products of double fertilisation in flowering plants.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Compare the Lock-and-key and Induced Fit models of enzyme action.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Outline the mechanism of aerobic respiration.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain how water and dissolved mineral salts move from the soil into the root xylem.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Define sporophyte and gametophyte. State their roles in the life cycle of plants.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain natural vegetative propagation by runners, stem tubers and bulbs. Give one example of each.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the light-dependent reactions of photosynthesis and identify their main products.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 19",
+   "syllabus": "Full Book",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which tissue transports food through a plant?",
+     "opts": [
+      "Xylem",
+      "Palisade mesophyll",
+      "Phloem",
+      "Spongy mesophyll"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The male gametophyte in flowering plants is known as:",
+     "opts": [
+      "Pollen grain",
+      "Embryo sac",
+      "Ovary",
+      "Carpel"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which step immediately follows forming a hypothesis in the biological method?",
+     "opts": [
+      "Deduction",
+      "Observation",
+      "Conclusion",
+      "Reporting"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The first word of a binomial scientific name denotes the:",
+     "opts": [
+      "Family",
+      "Order",
+      "Genus",
+      "Kingdom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which domain includes organisms whose cell walls contain peptidoglycan?",
+     "opts": [
+      "Archaea",
+      "Eukarya",
+      "Bacteria",
+      "Both Archaea and Eukarya"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which organelle contains chlorophyll and carries out photosynthesis in plant cells?",
+     "opts": [
+      "Chloroplast",
+      "Lysosome",
+      "Vacuole",
+      "Nucleus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In animals, which cells undergo meiosis to produce gametes?",
+     "opts": [
+      "Liver cells",
+      "Germ cells",
+      "Skin cells",
+      "Muscle cells"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which nutrient is stored as glycogen in animals?",
+     "opts": [
+      "Amino acids",
+      "Glucose",
+      "Fatty acids",
+      "Nucleotides"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many hydrogen bonds are formed between cytosine and guanine?",
+     "opts": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Where does a non-competitive inhibitor bind on an enzyme?",
+     "opts": [
+      "At the active site",
+      "At every site",
+      "At another site",
+      "At no site"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which process produces new individuals of the same species?",
+     "opts": [
+      "Digestion",
+      "Reproduction",
+      "Respiration",
+      "Circulation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Pollen grains develop in the:",
+     "opts": [
+      "Stigma",
+      "Ovary",
+      "Anther",
+      "Sepal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What are the seven taxonomic ranks used in the Linnaean system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "During which phase of mitosis sister chromatids separate?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do the smooth muscles contribute to the stomach’s function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain what an enzyme’s active site does.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one example each of a plant macronutrient and a plant micronutrient.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the four whorls of a flower.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between botany and zoology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the roles of observation and experimentation in the biological method?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the three domains of life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main difference between the cell wall of archaea and bacteria?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is the cell called the basic unit of life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is cytoplasm? Give an example of a structure found in it.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two activities of a cell during the G1 phase.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What happens to sister chromatids during anaphase II?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does the heart do in the circulatory system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define carbohydrates and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two structural differences between DNA and RNA.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do prosthetic groups and coenzymes differ in their attachment to enzymes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define photosynthesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define osmosis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between xylem and phloem.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a spore in asexual reproduction? Give one example of an organism that produces spores.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the role of the pollen tube in fertilisation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a stem cell.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Compare and contrast the domains Archaea and Bacteria, focusing on their key characteristics.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) How do the organ systems come together to form the human body?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the light and dark reactions of photosynthesis. State where each occurs.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain how cutting and grafting are used to grow new plants.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the structure of the Golgi apparatus and explain its role in modifying and packaging materials.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain the double helix structure of DNA, and discuss the base pairing in this structure.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "9th Biology Full Book",
+   "syllabus": "Full Book (FLP)",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which observation is quantitative?",
+     "opts": [
+      "The leaf is green",
+      "The leaf is 5 cm long",
+      "The leaf feels rough",
+      "The leaf smells sweet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which substance is the main structural component of a plant cell wall?",
+     "opts": [
+      "Cellulose",
+      "Glycogen",
+      "Chitin",
+      "Starch"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which rank falls immediately below kingdom in the traditional classification hierarchy?",
+     "opts": [
+      "Class",
+      "Order",
+      "Phylum",
+      "Species"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which phase of the cell cycle is chromosomal DNA replicated?",
+     "opts": [
+      "M phase",
+      "S phase",
+      "G2 phase",
+      "G1 phase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure is a cell organelle?",
+     "opts": [
+      "Mitochondrion",
+      "Stomach",
+      "Muscle tissue",
+      "Root"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which protein helps defend the body against pathogens?",
+     "opts": [
+      "Haemoglobin",
+      "Antibody",
+      "Keratin",
+      "Myosin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which description fits a coenzyme?",
+     "opts": [
+      "Inorganic ion",
+      "Loosely bound organic cofactor",
+      "Tightly bound prosthetic group",
+      "Product of enzyme action"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "How many phosphate groups are present in one ATP molecule?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Cacti store water in fleshy stems. Which group do they belong to?",
+     "opts": [
+      "Hydrophytes",
+      "Mesophytes",
+      "Halophytes",
+      "Xerophytes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which cells control the opening of stomata?",
+     "opts": [
+      "Companion cells",
+      "Root hair cells",
+      "Guard cells",
+      "Palisade cells"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which type of reproduction involves the fusion of gametes?",
+     "opts": [
+      "Budding",
+      "Sexual reproduction",
+      "Binary fission",
+      "Vegetative propagation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Inside which structure does the embryo sac develop?",
+     "opts": [
+      "filament",
+      "anther",
+      "style",
+      "ovule"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define biology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is histology?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define palaeontology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a scientific theory and a scientific law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two distinguishing characteristics of fungi.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do biologists use binomial nomenclature?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Briefly describe the fluid mosaic model.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of the Golgi apparatus.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define mitosis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does crossing over contribute to genetic variation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the two organ systems in a flowering plant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of epithelial tissue in the stomach.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What did Watson and Crick propose about the structure of DNA?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two monosaccharides.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the four floral whorls.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is double fertilisation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define an enzyme.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the optimum temperature of an enzyme?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is chlorophyll important in photosynthesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define aerobic respiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write the full name of ATP and state one role it plays in cells.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a source and a sink in food translocation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does water enter root hairs from the soil?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define hydrophytes and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the rules for writing scientific names. Give one correctly written example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the three types of plastids and state one function of each.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Give two dietary sources of proteins and explain three functions of proteins.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe four characteristics of enzymes.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the events involved in opening and closing of stomata.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Define sporophyte and gametophyte and state the role of each in the plant life cycle.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "1st Term Assessment — 9th Biology Test 1",
+   "syllabus": "Chapters 1-5",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which branch studies fossils?",
+     "opts": [
+      "Morphology",
+      "Histology",
+      "Palaeontology",
+      "Genetics"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which system removes urea from blood and excretes it in urine?",
+     "opts": [
+      "Respiratory system",
+      "Urinary system",
+      "Skeletal system",
+      "Nervous system"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which type of observation describes colour or texture without taking measurements?",
+     "opts": [
+      "Qualitative",
+      "Quantitative",
+      "Numerical",
+      "Statistical"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which rank is immediately below phylum?",
+     "opts": [
+      "Order",
+      "Genus",
+      "Class",
+      "Phylum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which kingdom includes mushrooms and yeasts?",
+     "opts": [
+      "Plantae",
+      "Fungi",
+      "Protista",
+      "Animalia"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which trait is shared by Archaea and Bacteria?",
+     "opts": [
+      "They lack a membrane-bound nucleus",
+      "They have chloroplasts",
+      "They have mitochondria",
+      "They are always multicellular"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which structure controls movement of substances into and out of a cell?",
+     "opts": [
+      "Cell membrane",
+      "Nucleolus",
+      "Ribosome",
+      "Centromere"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which organelle contains enzymes that digest worn cell components?",
+     "opts": [
+      "Ribosome",
+      "Nucleolus",
+      "Lysosome",
+      "Centromere"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "In the cell membrane, carbohydrates can be attached to which molecules?",
+     "opts": [
+      "Nucleic acids",
+      "Proteins only",
+      "Lipids only",
+      "Proteins or lipids"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does meiosis produce in flowering plants?",
+     "opts": [
+      "Gametes",
+      "Spores",
+      "Zygotes",
+      "Chromosomes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which stage of mitosis do sister chromatids separate?",
+     "opts": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a plant organ?",
+     "opts": [
+      "Xylem",
+      "Leaf",
+      "Guard cell",
+      "Cell wall"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define marine biology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a theory and a scientific law.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a deduction in the biological method?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do biologists use binomial nomenclature?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three domains of life.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are erythrocytes? State one function.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between prokaryotic and eukaryotic cells on the basis of their nuclei.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are plasmodesmata?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a control group and an experimental group.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name two structural components of a virus particle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define palaeontology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between the middle lamella and the primary cell wall.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are dendrites and what is their function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are chiasmata?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does cytokinesis differ between animal and plant cells?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe how fungi obtain nutrients.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a taxonomic rank? Give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a fossil.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a hypothesis and a deduction.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Where are cristae found, and which membrane forms them?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is crossing over?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define an organ system and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between benign and malignant tumours.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give one difference between inner and outer connective tissue in the stomach.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the structure of a mitochondrion with a labelled diagram.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe two characteristics of fungi and give two examples.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the structure and functions of the chloroplast.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe the basic cell structure and habitats of bacteria.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the layers and functions of the plant cell wall.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Explain the rules of binomial nomenclature and give a correctly written example.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "2nd Term Assessment — 9th Biology 2nd Term",
+   "syllabus": "Chapters 1-8",
+   "marks": 60,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which branch of biology studies plants?",
+     "opts": [
+      "Zoology",
+      "Botany",
+      "Ecology",
+      "Genetics"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which process in green plants uses carbon dioxide to make sugars?",
+     "opts": [
+      "Aerobic respiration",
+      "Fermentation",
+      "Photosynthesis",
+      "Transpiration"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the basic structural and functional unit of life?",
+     "opts": [
+      "Cell",
+      "Atom",
+      "Tissue",
+      "Organ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "During which phase of the cell cycle is chromosomal DNA replicated?",
+     "opts": [
+      "G1",
+      "S",
+      "G2",
+      "G0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these structures is a cell organelle?",
+     "opts": [
+      "Mitochondrion",
+      "Stomach",
+      "Muscle tissue",
+      "Leaf"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which biomolecules help insulate animals against heat loss when stored as body fat?",
+     "opts": [
+      "DNA",
+      "RNA",
+      "Proteins",
+      "Lipids"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the optimum temperature for most human enzymes?",
+     "opts": [
+      "25 °C",
+      "37 °C",
+      "50 °C",
+      "100 °C"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the general term for a non-protein component required by some enzymes?",
+     "opts": [
+      "Cofactor",
+      "Substrate",
+      "Active site",
+      "Product"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which molecule is the main energy currency of the cell?",
+     "opts": [
+      "ATP",
+      "DNA",
+      "RNA",
+      "NAD"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which sugar is part of ATP?",
+     "opts": [
+      "Glucose",
+      "Ribose",
+      "Deoxyribose",
+      "Fructose"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What are the two main phases of the cell cycle?",
+     "opts": [
+      "Interphase and M phase",
+      "G1 and S phases",
+      "S and G2 phases",
+      "Prophase and metaphase"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What is the main function of the skeletal system?",
+     "opts": [
+      "Supporting the body",
+      "Digesting food",
+      "Exchanging gases with the air",
+      "Producing urine"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "Define taxonomy.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two characteristics of a scientific hypothesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define immunology.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between a scientific law and a scientific theory.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the three domains of life.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a taxonomic rank and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of the cell membrane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State one function of the nucleus and identify the material it contains that carries hereditary information.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two changes that occur during the G2 phase.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define cytokinesis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define a tissue and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of roots.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "State two functions of a stem.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Distinguish between oxidation and reduction in terms of electrons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Briefly describe the role of DNA.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define catabolism and give one example.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define an enzyme.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an enzyme–substrate complex?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define competitive inhibition.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by saturation of enzyme active sites?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is bioenergetics?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is chlorophyll important in photosynthesis?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define aerobic respiration.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by the optimum pH of an enzyme?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "(a) Describe the seven ranks of Linnaean classification and explain how they relate to one another.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Write down the structure and functions of cell wall.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Explain the rules for writing scientific names and illustrate them with one correctly written example.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Describe structure and function of chloroplast.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "(a) Define proteins and describe how amino acids form a polypeptide chain.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "(b) Write four characteristics of enzymes.",
+     "marks": 4
+    }
+   ]
+  }
+ ]
+}

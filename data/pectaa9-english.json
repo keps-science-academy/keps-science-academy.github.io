@@ -1,0 +1,4514 @@
+{
+ "subject": "English",
+ "class": "9th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Unit 1: The Saviour of Mankind",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ in this office for seven years and is still working here.",
+     "opts": [
+      "Is working",
+      "Was working",
+      "Have been working",
+      "Has been working"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ twenty minutes ago.",
+     "opts": [
+      "Leave",
+      "Left",
+      "Leaves",
+      "Leaving"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Verg",
+      "Verage",
+      "Varge",
+      "Verge"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Pansive",
+      "Pensive",
+      "Pansave",
+      "Penseve"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Dunes means:",
+     "opts": [
+      "Green fields",
+      "Sandy hills",
+      "Tall trees",
+      "Deep valleys"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Jocund means:",
+     "opts": [
+      "Happy",
+      "Sad",
+      "Lonely",
+      "Boring"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Who is ______ for this chaos?",
+     "opts": [
+      "Responding",
+      "Responsible",
+      "Responded",
+      "Responsive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Wait ______ I return.",
+     "opts": [
+      "Till",
+      "Of",
+      "Unless",
+      "Because"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What does the emphasis on the Arabs' memory and eloquence suggest about their culture before Islam?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What parallels can you draw between the state of civilization described here and other historical periods of decline and renewal?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "In what way did the Rasoolullah (PBUH) elevate mankind to a higher level in both spiritual and worldly domains?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How does the author view the pre-Islamic Arabs? Give examples and evidence to support your inferences.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu. The Arabs possessed a remarkable memory and were an eloquent people. Their eloquence and memory found expression in their poetry. Every year a fair was held for poetical competition at Ukaz. It is narrated that Hammad said to Caliph Walid bin Yazid, “I can recite to you, for each letter of the alphabet, one hundred long poems, without taking into account short pieces, and all of that was composed exclusively by poets before the promulgation of Islam.” It is no wonder that Allah Almighty chose the Arabic language for His final dispensation and the preservation of His word.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “Daffodils”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Alarming",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Affect",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Bounties",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Eloquence",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Promulgation",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your mother who is worried about your health.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “Union is Strength.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nOn a hot summer day, a fox felt very thirsty. He went about in search of water but could not find any. At last, he reached a well and peeped into it. Unfortunately, he slipped and fell into the well. A goat happened to pass by the well and looked into it. “What are you doing here, uncle?” she asked. The cunning fox replied, “Dear niece! I am enjoying a swim down here. It is very pleasant; come down and enjoy yourself too.” The goat was also thirsty, so she jumped into the well. The fox climbed on to her back, jumped out of the well and ran away, leaving the goat inside.\n(i) Why did the fox fall into the well?\n(ii) What did the fox say to the goat?\n(iii) How did the fox get out of the well?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The teacher teaches English.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "A letter was written by him.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Why are you making a noise?",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Unit 2: Patriotism",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I ______ him next Monday.",
+     "opts": [
+      "See",
+      "Shall see",
+      "Saw",
+      "Seen"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "The sun ______ in the east.",
+     "opts": [
+      "Rise",
+      "Rises",
+      "Risen",
+      "Rising"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Devotion",
+      "Davotion",
+      "Divotion",
+      "Devotien"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Jorkund",
+      "Jocund",
+      "Jocand",
+      "Jacand"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Pensive means:",
+     "opts": [
+      "Helpful",
+      "Joyful",
+      "Hopeful",
+      "Thoughtful"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Supreme means:",
+     "opts": [
+      "Highest",
+      "Lowest",
+      "Weakest",
+      "Poorest"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "I heard a noise ______ from the room just now.",
+     "opts": [
+      "Came",
+      "Coming",
+      "Comes",
+      "Will come"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Crowd is a/an ______ noun.",
+     "opts": [
+      "Verbal",
+      "Proper",
+      "Collective",
+      "Material"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What is patriotism, and why is it a commendable quality?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How can schools teach students about patriotism?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Who is awarded the Nishan-e-Haider in Pakistan, and why?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What did Quaid-e-Azam Muhammad Ali Jinnah want to secure for the Muslims of the subcontinent, and why?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu. Quaid-e-Azam Muhammad Ali Jinnah was a nation-builder and a great patriot. He wanted to protect the values, culture and traditions of the Muslims of the subcontinent. He gave the Muslims a sense of identity by securing a separate homeland for them. He said: “We must develop a sense of patriotism which galvanizes us all into a united and strong nation.”",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “If”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Companion",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Difficult",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Close",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Devotion",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Supreme",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your father asking him about the health of your mother.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “The Donkey Trapped by His Own Trick.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nKing Robert Bruce ruled over Scotland. He had been defeated many times by the English. He ran for his life and hid himself in a cave. He had lost all hope of winning. As he lay there, thinking whether he should give up his struggle or not, he saw a spider trying to reach its cobweb on the ceiling of the cave. It fell down again and again but did not give up its effort. At last, the little creature reached its home in its ninth attempt. This gave courage to King Bruce. He made up his mind to fight, and this time he won the battle.\n(i) By whom had Robert Bruce been defeated many times?\n(ii) What did he see in the cave?\n(iii) What lesson did King Bruce learn from the spider?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Why is he mending the chair?",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They are buying this house.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "By whom are questions being asked?",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Unit 3: Daffodils (Poem)",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I would ______ to add a bit more to it.",
+     "opts": [
+      "Like",
+      "Liked",
+      "Liking",
+      "Had liked"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "They know what is about to ______ and they are prepared for it.",
+     "opts": [
+      "Come",
+      "Came",
+      "Coming",
+      "Will come"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Prepared",
+      "Prepeared",
+      "Preapared",
+      "Prepeard"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Information",
+      "Infermetion",
+      "Infermation",
+      "Infarmatiom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Integral means:",
+     "opts": [
+      "Essential",
+      "Incomplete",
+      "Trivial",
+      "Secondary"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The students are all geared up.",
+     "opts": [
+      "Slow",
+      "Ready",
+      "Helpless",
+      "Dreamy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "They followed her everywhere. The underlined adverb is an adverb of ______.",
+     "opts": [
+      "Manner",
+      "Number",
+      "Place",
+      "Reason"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "She sat beside her father. The underlined preposition is a ______.",
+     "opts": [
+      "Simple preposition",
+      "Compound preposition",
+      "Phrase preposition",
+      "Double preposition"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What is the central idea of the poem “Daffodils”?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How does the poet describe the daffodils? What imagery does he use to bring them to life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What is the effect of the rhyme scheme on the poem's rhythm and flow?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "The poet mentions the “bliss of solitude”. What does he mean by this, and how do the daffodils contribute to this feeling?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following stanza into Urdu.\nContinuous as the stars that shine\nAnd twinkle on the Milky Way,\nThey stretched in never-ending line\nAlong the margin of a bay:\nTen thousand saw I at a glance,\nTossing their heads in sprightly dance.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “Daffodils”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Festival",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Enable",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Fit of fury",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Solitude",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Vacant",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your sister congratulating her on her success in the examination.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “The Foolish Stag.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nWe see a kind of milk in tins. It is powdered milk. All the water in this milk is evaporated. When fresh milk stays in a dish for a little while, the thick part of the milk comes to the top. It is the cream of the milk. From this cream people make butter. If milk with the cream on it is made into powder, it is called “Full Cream Milk Powder”. When something floating is taken off from the top of a liquid, we say it is skimmed. When the cream is skimmed from the milk, the thin milk that remains is called “Skim Milk”. Skim milk is good milk, but it has no fat in it. It is not fit for very young babies.\n(i) What happens to the water in the milk when powdered milk is made?\n(ii) What is cream?\n(iii) Is the milk in tins powdered or liquid?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She has not beaten the dog.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Has your work been finished by you?",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They have taught the poem.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Unit 4: Hazrat Asma (R.A)",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ English now.",
+     "opts": [
+      "Speak",
+      "Is speaking",
+      "Spoke",
+      "Speaking"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ to school every day.",
+     "opts": [
+      "Goes",
+      "Went",
+      "Gone",
+      "Was going"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Refuge",
+      "Refuje",
+      "Rafuge",
+      "Rafuje"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Milky",
+      "Miliky",
+      "Melky",
+      "Milikiy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Astonish means:",
+     "opts": [
+      "Make",
+      "Mix",
+      "Separate",
+      "Surprise"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "He spent his time in solitude.",
+     "opts": [
+      "Company",
+      "Crowd",
+      "Loneliness",
+      "Noise"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "“Valour” is a/an ______ noun.",
+     "opts": [
+      "Material",
+      "Countable",
+      "Abstract",
+      "Proper"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Ayesha is suffering from fever. The underlined word is a/an ______.",
+     "opts": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Pronoun"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Have you ever heard the name of Hazrat Asma (R.A)? What do you know about her?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What title was given to Hazrat Asma (R.A) for her service during the preparation for migration, and why?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "List the family relations of Hazrat Asma (R.A) mentioned in the text.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Summarize the key challenges Hazrat Asma (R.A) faced during the migration and how she overcame them.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu. The preparation for this journey was made at the house of Hazrat Abu Bakr Siddique (R.A). Hazrat Asma (R.A) rendered useful services in this regard. She prepared food for this journey. She tied the food on the camel's back with her own belt, as nothing else could be found. For this service, she was given the title of Zaat-un-Nitaqain by the Rasoolullah (PBUH).",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “If”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Grateful",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Herald",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Gear up",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Perilous",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Resolute",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your mother about the test you have just taken.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “A Big Reward.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nOne day a girl found a coin. It rolled away before her broom when she was sweeping the yard, and fell with a little clatter against the wall. She ran and picked it up. Someone had dropped it while crossing the yard and perhaps had not even troubled to look for it. It was worth little, but it seemed a whole fortune to her, who had never had anything of her own before. She rubbed it clean on the sleeve of her blue cotton jacket and put it into her pocket.\n(i) What did the girl find?\n(ii) How did she clean it?\n(iii) What was the worth of the coin?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "A horse has been bought by them.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They have finished their work.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She has written a letter.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Unit 6: The Value of Time",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "After you ______ , I went to sleep.",
+     "opts": [
+      "Had left",
+      "Leave",
+      "Was leaving",
+      "Have left"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "They ______ for London tomorrow.",
+     "opts": [
+      "Leave",
+      "Leaves",
+      "Left",
+      "Will leave"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Interiore",
+      "Entereor",
+      "Interior",
+      "Interier"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Hespic",
+      "Hospice",
+      "Hospic",
+      "Hespice"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word flamboyant means:",
+     "opts": [
+      "Colourful",
+      "Humble",
+      "Soft",
+      "Natural"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Adorned means:",
+     "opts": [
+      "Dirty",
+      "Decorated",
+      "Spoiled",
+      "Destroyed"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "He spoke very loud. The underlined word is an adverb of ______.",
+     "opts": [
+      "Manner",
+      "Frequency",
+      "Degree",
+      "Time"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "I do not want that burnt toast. The underlined word is a/an ______.",
+     "opts": [
+      "Past participle",
+      "Present participle",
+      "Gerund",
+      "Adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "In what way did poor time management affect Taseer's performance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How did Taseer fill the jar?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Why did his grandfather decide to help Taseer?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What was the impact of good time management on Taseer's performance?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu. Taseer was warmly greeted by his grandfather. He led him to the kitchen table. There was an empty glass jar and a basket filled with big rocks, pebbles and sand. Taseer looked intrigued. His grandfather asked him to put the big rocks into the jar first, then the pebbles, and finally the sand.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “If”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Lifeless",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Keep up",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Keen",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Intrigued",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Prioritize",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend congratulating her on her birthday.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “The Boy Who Cried ‘Wolf, Wolf’.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nMaking pottery on the potter's wheel is called “throwing”. The thrower is a very skilful workman. But there is another method of shaping articles of clay, called “moulding”. A plaster mould is made and the clay is pressed into it. The articles are then baked in a large oven or kiln. The pieces of pottery are placed in earthenware tubs, called “saggars”, so that the flames cannot touch the pots.\n(i) What is “throwing”?\n(ii) How is moulding done?\n(iii) Why are the pieces of pottery placed in saggars?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Football was being played by them.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Why were they beating the boy?",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "People were flying kites.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Unit 7: If (Poem)",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "Please go and ______ other patients.",
+     "opts": [
+      "Saw",
+      "See",
+      "Have seen",
+      "Had been seeing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "All was not ______ !",
+     "opts": [
+      "Lose",
+      "Will be lost",
+      "Lost",
+      "Had lost"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Intensive",
+      "Intinsive",
+      "Entensive",
+      "Intansive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Acquet",
+      "Acute",
+      "Acut",
+      "Acuet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Neurons means:",
+     "opts": [
+      "Nerve cells",
+      "Brain cells",
+      "Blood cells",
+      "Skin cells"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Where there is a will, there is a way. The underlined word means:",
+     "opts": [
+      "Refusal",
+      "Emigration",
+      "Delay",
+      "Method"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "You will hurt yourself. The underlined word is a/an ______ pronoun.",
+     "opts": [
+      "Personal",
+      "Relative",
+      "Indefinite",
+      "Reflexive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "He is fond of cooking. The underlined word is a/an ______.",
+     "opts": [
+      "Gerund",
+      "Infinitive",
+      "Present participle",
+      "Past participle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "According to the poet, how should one respond to criticism and blame?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What message does the poem give about dreams and aspirations?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What does the poem suggest about resilience and rebuilding after setbacks?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What is the message of the poem regarding integrity and humility in life?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following stanza into Urdu.\nIf you can make one heap of all your winnings\nAnd risk it on one turn of pitch-and-toss,\nAnd lose, and start again at your beginnings\nAnd never breathe a word about your loss;\nIf you can force your heart and nerve and sinew\nTo serve your turn long after they are gone,",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “If”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Merge",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Neurons",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Media",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Integrity",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Triumph",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend congratulating him on his sister's marriage.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “The Dog and His Reflection.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nEarly rising is a good habit, as it gives us an early start to our day's work. We gain time while the late risers are asleep. The early risers have another advantage also: they enjoy good and sound health. Those who are out of bed early have plenty of time to do their work carefully, steadily and completely. They do not have to put off anything to the next day. The early riser is always happy, fresh and smart. He enjoys his work, while those who get up late find their duty dull and dry and do it unwillingly. Early rising is, therefore, a key to success in life.\n(i) What kind of habit is early rising?\n(ii) Why does an early riser enjoy good health?\n(iii) What is the key to success in life?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Their homework had not been done by them.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "We had seen him.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They had gained nothing.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Unit 9: Quality Education: A Key to Success",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "These figures must be strictly ______ by the government.",
+     "opts": [
+      "Enforce",
+      "Will enforce",
+      "Have enforced",
+      "Enforced"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "Insomnia can further ______ to anxiety, bad temper and emotional stress.",
+     "opts": [
+      "Lead",
+      "Is leading",
+      "Led",
+      "Has led"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Transport",
+      "Transpurt",
+      "Transepurt",
+      "Trenspet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Technology",
+      "Tachnology",
+      "Tachnolay",
+      "Techologay"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word immense means:",
+     "opts": [
+      "Narrow",
+      "Broad",
+      "Huge",
+      "Thin"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word depression means:",
+     "opts": [
+      "Relief",
+      "Despair",
+      "Happiness",
+      "Excitement"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "He spoke very loud. The underlined word is an adverb of ______.",
+     "opts": [
+      "Manner",
+      "Time",
+      "Frequency",
+      "Degree"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "The boy laughs loudly. The underlined word is a/an ______.",
+     "opts": [
+      "Adverb",
+      "Regular verb",
+      "Irregular verb",
+      "Auxiliary verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How has quality education been defined in the text?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Name three benefits of quality education mentioned in the essay.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Describe the role of education in reducing inequality and poverty.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "Why is STEM education important for driving innovation?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu. Quality education emphasizes skill development, including literacy, numeracy, computer literacy and vocational skills. These skills are crucial for enhancing employability, securing better jobs and promoting economic independence, thereby reducing income inequality.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “Daffodils”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Unity",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Tropical",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Voyage",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Holistic",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Essential",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend condoling with him on the death of his mother.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “The Farmer and His Lazy Sons.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nThere was once a man whose doctor gave him a medicine which was quite black. His servant, who was illiterate, made a mistake and poured out a dose of ink in place of the drug. He ran back to his master and said, “Sir, I have given you a dose of ink instead of the medicine, as both were equally black. What should be done now?” The master replied softly, “Now give me a piece of blotting paper to swallow.”\n(i) What was the colour of the medicine?\n(ii) What mistake did the servant make?\n(iii) What did the master ask the servant to give him?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He will write a letter.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They will have finished the work by tomorrow.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She will be teaching the students.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Unit 11: The Dear Departed (Play)",
+   "marks": 40,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "Mrs. Slater ______ the bureau downstairs before her sister arrived.",
+     "opts": [
+      "Has bring",
+      "Brought",
+      "Bring",
+      "Bringing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "Abel Merryweather ______ his will in favour of the person he would live with.",
+     "opts": [
+      "Has make",
+      "Made",
+      "Make",
+      "Making"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Shabby",
+      "Shaby",
+      "Shebby",
+      "Shabbey"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Bureau",
+      "Boreau",
+      "Buro",
+      "Burreau"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word departed means:",
+     "opts": [
+      "Arrived",
+      "Gone / dead",
+      "Stayed",
+      "Returned"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word shabby means:",
+     "opts": [
+      "Neat and clean",
+      "Worn and untidy",
+      "New and bright",
+      "Rich and grand"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "The sisters quarrelled bitterly over the possessions. The underlined word is an adverb of ______.",
+     "opts": [
+      "Manner",
+      "Time",
+      "Place",
+      "Frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "She took her father's slippers. The underlined word is a/an ______ pronoun.",
+     "opts": [
+      "Personal",
+      "Relative",
+      "Reflexive",
+      "Indefinite"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How does the conflict over Mr. Merryweather's possessions drive the plot of the play? What does this conflict reveal about the characters' values and priorities?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "In what ways does Stanley Houghton use satire to criticize family dynamics and social values in the play? How effective is this approach in conveying his message?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "What role does the clock on the mantelpiece play in the story? How might it symbolize the characters' attitude towards time, routine, or even inheritance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 Short Answers",
+     "q": "How do the characters display hypocrisy throughout the play? Give examples where their words contradict their actions.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu. As the scene opens, the living room is arranged with a large central dining table covered with a white cloth. The table is surrounded by chairs. To one side of the room, there is a sofa positioned for seating, while other simple chairs and a small side table complete the arrangement.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “If”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Departed",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Shabby",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Slippers",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Bureau",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Hypocrisy",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend inviting him to spend the spring holidays with you.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story with the moral: “A friend in need is a friend indeed.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nA thirsty crow flew over the fields in search of water. At last, he saw a pitcher under a tree. There was a little water at the bottom of the pitcher, but his beak could not reach it. The crow did not lose heart. He picked up small stones, one by one, and dropped them into the pitcher. Slowly the water rose to the brim. The crow drank the water, quenched his thirst and flew away happily. Where there is a will, there is a way.\n(i) Why could the crow not drink the water at first?\n(ii) What did the crow do to raise the water?\n(iii) What lesson does the story teach?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The bureau was brought downstairs by Mrs. Slater.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He has changed his will.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Why did they quarrel over the possessions?",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "1st Half Book (Units 1–4 and 6)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I have already ______ the letter.",
+     "opts": [
+      "Has been posting",
+      "Have posted",
+      "Has posted",
+      "Post"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "They ______ in this house for ten years.",
+     "opts": [
+      "Leave",
+      "Have been leaving",
+      "Have lived",
+      "Will living"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "They ______ to dinner every Sunday.",
+     "opts": [
+      "Come",
+      "Comes",
+      "Are coming",
+      "Will be coming"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "The baby ______ for milk now.",
+     "opts": [
+      "Was crying",
+      "Is crying",
+      "Cry",
+      "Cries"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "It ______ every winter.",
+     "opts": [
+      "Has been raining",
+      "Rains",
+      "Is rain",
+      "Rain"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Couragious",
+      "Courageous",
+      "Corageous",
+      "Courageus"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Fluttering",
+      "Flutering",
+      "Flutterring",
+      "Flutereng"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Ethecal",
+      "Ethicle",
+      "Ethical",
+      "Ethikal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Litterature",
+      "Literature",
+      "Litereture",
+      "Litrature"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Choose the correct synonym of promulgation.",
+     "opts": [
+      "Announcement",
+      "A belief",
+      "Sympathy",
+      "Disorder"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "“In such a jocund company.” The synonym of the underlined word is:",
+     "opts": [
+      "Copy",
+      "Floppy",
+      "Happy",
+      "Proper"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "“She had resolute faith in Allah Almighty.” The synonym of the underlined word is:",
+     "opts": [
+      "Beautiful and simple",
+      "Determined and strong",
+      "Delicate",
+      "Pretty"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Choose the correct synonym of thrive.",
+     "opts": [
+      "Hard work",
+      "Useless",
+      "Flourish",
+      "Weak"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "“Taseer's story became a cherished tale.” The synonym of the underlined word is:",
+     "opts": [
+      "Hoard",
+      "Bored",
+      "Treasured",
+      "Stored"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Ayesha is suffering from fever. The underlined word is a/an ______.",
+     "opts": [
+      "Noun",
+      "Pronoun",
+      "Verb",
+      "Adjective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "She is the girl whom I met in Gujranwala. The underlined word is a/an ______ pronoun.",
+     "opts": [
+      "Personal",
+      "Relative",
+      "Indefinite",
+      "Reflexive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Slowly is a/an ______.",
+     "opts": [
+      "Countable noun",
+      "Material noun",
+      "Uncountable noun",
+      "Adverb of manner"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "My mother becomes ______ if I get home late.",
+     "opts": [
+      "Anxiety",
+      "Anxious",
+      "Anxieties",
+      "Anxiously"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "When will you learn to do it? The underlined word is a/an ______.",
+     "opts": [
+      "Adverb",
+      "Irregular verb",
+      "Adverb of place",
+      "Intransitive verb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What challenge did the Rasoolullah (PBUH) face in proclaiming the Oneness of Allah Almighty and the unity of mankind?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How can the spirit of patriotism be maintained and fostered in today's society, where many people are more connected online than to their country?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What did Michael H. Hart say about the Rasoolullah (PBUH)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How can schools teach students about patriotism? Why is it important for students to learn about it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How did Hazrat Asma (R.A) show courage during the migration?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "The poet mentions the “bliss of solitude”. What does he mean by this, and how do the daffodils contribute to this feeling?",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "According to the poem “If”, how should one respond to criticism and blame?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Muhammad (PBUH), however, was responsible for both the theology of Islam and its main ethical and moral principles. In addition, he (PBUH) played the key role in proselytizing the new faith and in establishing the religious practice. In fact, as a driving force behind the Arab conquests, he may well rank as the most influential political leader of all time. The Arab conquests of the seventh century have continued to play an important role in human history down to the present day.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Taseer's newfound time-management skills had a positive impact on his relationships. His parents were proud of his progress and his friends appreciated that he was more reliable. Taseer learnt that by prioritizing the important things in life, he was not only achieving more but also living a balanced and fulfilling life.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Patriotism gives people the strength and courage to safeguard the interests of the country and nation. For a patriot, the sovereignty, integrity and honour of the country are the supreme values on which no compromise can be made. Patriots make great sacrifices for the preservation and protection of these values.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “Daffodils”. OR Explain the following lines with reference to the context:\nFor oft, when on my couch I lie\nIn vacant or in pensive mood,\nThey flash upon that inward eye\nWhich is the bliss of solitude,\nAnd then my heart with pleasure fills\nAnd dances with the daffodils.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Advocate",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Sovereignty",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Native",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Spirit",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Devotion",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Embrace",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Supreme",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Instances",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your mother who is worried about your health.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “A Foolish Stag.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a dialogue between a teacher and a student about the value of time.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nOn a hot summer day, a fox felt very thirsty. He went about in search of water but could not find it. At last he reached a well and peeped into it. Unfortunately, he slipped and fell into the well. A goat happened to pass by the well and looked into it. “What are you doing here, uncle?” she asked. The cunning fox replied, “Dear niece! I am enjoying a swim down here. It is very pleasant; come down and enjoy yourself too.” The goat was also thirsty. She jumped into the well. The fox climbed on to her back, jumped out and ran away.\n(i) What happened to the thirsty fox?\n(ii) Who passed by the well just then?\n(iii) What did the goat say to the fox?\n(iv) What did the fox say in reply?\n(v) What did the goat do, and how did the fox escape?",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 4",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 5",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 6",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 7",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 8",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They are buying this house.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The door of the car was opened by the driver.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She was teaching the students.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She likes apples.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The boy is painting the wall.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "2nd Half Book (Units 7, 9 and 11)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ in the sun for an hour and is still there.",
+     "opts": [
+      "Will standing",
+      "Has been standing",
+      "Stands",
+      "Is stand"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "It ______ now.",
+     "opts": [
+      "Has raining",
+      "Rains every day",
+      "Is rains",
+      "Is raining"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I had left the house before it ______ raining.",
+     "opts": [
+      "Has started",
+      "Will start",
+      "Started",
+      "Start"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ her cat very much.",
+     "opts": [
+      "Is love",
+      "Loving",
+      "Loves",
+      "Love"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I ______ you my bike to ride if you like.",
+     "opts": [
+      "Gives",
+      "Will given",
+      "Has given",
+      "Will give"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Essential",
+      "Essensial",
+      "Essentail",
+      "Essenshal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Ostentasiously",
+      "Ostantatiously",
+      "Ostentatiously",
+      "Ostentaciously"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Dictioneries",
+      "Dictionnaries",
+      "Dictonaries",
+      "Dictionaries"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Ingrossed",
+      "Engrossed",
+      "Engrosed",
+      "Engrossid"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Choose the correct antonym of precocious.",
+     "opts": [
+      "Late-developing",
+      "Active",
+      "Advanced",
+      "Gifted"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word pedagogical means:",
+     "opts": [
+      "Social",
+      "Student-related",
+      "Teaching-related",
+      "Needful"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The path up the hill was steep. The antonym of the underlined word is:",
+     "opts": [
+      "Winding",
+      "Slippery",
+      "Flat",
+      "Rugged"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "“His parents were also perpetually worried.” The synonym of the underlined word is:",
+     "opts": [
+      "Loudly",
+      "Coherently",
+      "Eloquently",
+      "Constantly"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The word holistic means:",
+     "opts": [
+      "Partial",
+      "Overall",
+      "Narrow",
+      "Weak"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Why don't you go alone with your brother? The underlined word is a/an ______.",
+     "opts": [
+      "Adjective",
+      "Preposition",
+      "Adverb",
+      "Article"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "They followed her everywhere. The underlined word is an adverb of ______.",
+     "opts": [
+      "Manner",
+      "Place",
+      "Time",
+      "Frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Teach him to learn. This is a/an ______ sentence.",
+     "opts": [
+      "Negative",
+      "Imperative",
+      "Interrogative",
+      "Assertive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "You will hurt yourself. The underlined word is a/an ______ pronoun.",
+     "opts": [
+      "Indefinite",
+      "Possessive",
+      "Reflexive",
+      "Personal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Where are you going? The underlined word is a/an ______.",
+     "opts": [
+      "Intransitive verb",
+      "Regular verb",
+      "Irregular verb",
+      "Adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What quality does the poem “If” emphasize in handling doubt and self-trust?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How will you celebrate success in your life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How has quality education been defined in the text?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How does learning about diverse perspectives benefit students?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "Describe the role of education in reducing inequality and poverty.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "What do you think the room in the play looks like?",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "How does the setting of the play — a single confined living room — affect the way the characters interact with each other?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Education promotes understanding, tolerance and respect for diversity, fostering peaceful coexistence in diverse societies. It cultivates empathy, and people are more likely to seek peaceful solutions.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Education encourages critical thinking, allowing individuals to question and understand the root causes of conflicts and violence. Literate individuals are more likely to seek peaceful solutions. Education promotes understanding, tolerance and respect for diversity, fostering peaceful coexistence in diverse societies. It cultivates empathy and critical thinking, enabling individuals to engage constructively in democratic processes and resolve conflicts peacefully.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Quality education is essential for the sustainable development of our world. It helps individuals gain the knowledge, skills and values necessary for productive and fulfilling lives. It encompasses a holistic approach to education that equips learners to thrive in a rapidly changing world.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “If”. OR Explain the following lines with reference to the context:\nIf you can keep your head when all about you\nAre losing theirs and blaming it on you,\nIf you can trust yourself when all men doubt you,\nBut make allowance for their doubting too;",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Equip",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Essential",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Bedrock",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Holistic",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Inclusive",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Enhance",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Conflict",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Cohesion",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend thanking him for the books he lent to you.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “A Big Reward.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a dialogue between two students about quality education.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nA tailor ran a shop in a bazaar. An elephant used to go to the river through that bazaar. The tailor gave him a bun every day. One day the tailor pricked the elephant's trunk with a needle. The elephant became angry but went away. On his return he filled his trunk with muddy water. On reaching the shop of the tailor, he put his trunk into it and squirted the dirty water into the shop. All the fine and new dresses of his customers were spoiled. The tailor was very sorry for annoying the elephant, but there was no use crying over spilt milk.\n(i) Where did the elephant go every day?\n(ii) What did the tailor give him?\n(iii) What mistake did the tailor make one day?\n(iv) What did the elephant do on its return?\n(v) What is the moral of the story?",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 4",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 5",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 6",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 7",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 8",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They have not done their job.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "We did not hear a sound.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He will write a letter.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Nothing had been gained by them.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The mother loves the children.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Full Book (Units 1, 2, 3, 4, 6, 7, 9 and 11)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ take the examination next year.",
+     "opts": [
+      "Shall",
+      "Would",
+      "Has",
+      "Will"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "The teacher ______ the lesson well yesterday.",
+     "opts": [
+      "Has teaching",
+      "Teaching",
+      "Teach",
+      "Taught"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ for London tomorrow.",
+     "opts": [
+      "Was leaving",
+      "Left",
+      "Is leaving",
+      "Leave"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ here yesterday.",
+     "opts": [
+      "Came",
+      "Come",
+      "Will come",
+      "Has come"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ to school an hour ago.",
+     "opts": [
+      "Will go",
+      "Going",
+      "Is going",
+      "Went"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Procrastinashun",
+      "Procrastinasion",
+      "Procrastinattion",
+      "Procrastination"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Inequality",
+      "Unequality",
+      "Ineqality",
+      "Inequllity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Perpetualy",
+      "Perpetually",
+      "Perpetuallly",
+      "Perpettually"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Meditasion",
+      "Meditation",
+      "Meaditation",
+      "Maeditation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Choose the correct synonym of stoop.",
+     "opts": [
+      "Bend",
+      "Lend",
+      "Mend",
+      "Send"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "“And treats those two impostors just the same.” The synonym of the underlined word is:",
+     "opts": [
+      "Fenders",
+      "Lenders",
+      "Pretenders",
+      "Offenders"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Choose the correct synonym of bureau.",
+     "opts": [
+      "Office",
+      "Fable",
+      "Able",
+      "Noble"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "She remained steadfast and did not reveal the secret. The synonym of the underlined word is:",
+     "opts": [
+      "Prepared for the worst",
+      "Ready to face",
+      "Patient",
+      "Firm and resolute"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Choose the correct synonym of meditation.",
+     "opts": [
+      "Slumber",
+      "Deep thinking",
+      "Dozing",
+      "Daydream"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "The boy laughs loudly. The underlined word is a/an ______.",
+     "opts": [
+      "Intransitive verb",
+      "Regular verb",
+      "Irregular verb",
+      "Adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "My favourite hobby is painting. The underlined word is a/an ______.",
+     "opts": [
+      "Past participle",
+      "Present participle",
+      "Gerund",
+      "Infinitive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Crowd is a/an ______ noun.",
+     "opts": [
+      "Material",
+      "Abstract",
+      "Proper",
+      "Collective"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "He spoke very loud. The underlined word is an adverb of ______.",
+     "opts": [
+      "Frequency",
+      "Degree",
+      "Time",
+      "Manner"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "He is fond of cooking. The underlined word is a/an ______.",
+     "opts": [
+      "Past participle",
+      "Present participle",
+      "Gerund",
+      "Infinitive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What is the importance of the anecdote about Hammad and Caliph Walid bin Yazid?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "Why do you think the soldiers mentioned in the text are considered heroes? What qualities do they show?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "In what way did Hazrat Asma (R.A) handle the trust placed in her by her father and the Rasoolullah (PBUH)? How did her actions ensure the safety and success of the migration?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What are Taseer's positive qualities?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "In what way did poor time management affect Taseer's performance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "How does the theme of “The Dear Departed” remain relevant in modern society? Give a contemporary example where materialism impacts family relationships in a similar way.",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "How does the conflict over Mr. Merryweather's possessions drive the plot of the play? What does this conflict reveal about the characters' values and priorities?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Patriotism means love for the motherland and devotion to one's country. A patriot loves his country and is willing to sacrifice when the need arises. The word patriot comes from the Latin word patriota, which means countryman. It is considered a commendable quality.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. One day Taseer's teacher asked him to share his secret of managing his time so well. Taseer proudly told the story of the jar, rocks, pebbles and sand. His classmates listened intently, and many of them decided to try the same approach themselves.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Quality education emphasizes skill development, including literacy, numeracy, computer literacy and vocational skills. These skills are crucial for enhancing employability, securing better jobs and promoting economic independence, thereby reducing income inequality.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write down the summary of the poem “Daffodils”. OR Explain the following lines with reference to the context:\nI wandered lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host of golden daffodils;",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Formidable",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Speck",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Hearth",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Shabby",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Proclaim",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Dune",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Dilemma",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Chaos",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend condoling with him on the death of his mother.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story: “The Jester and the King.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a dialogue between a tailor and a customer.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nAbout sixty years ago, the question of choosing a profession was not taken up seriously. A son generally followed the trade of his father. But nowadays one can take up a trade one likes. The students who do not have any definite aim suffer a lot in the end, as they also have difficulty in finding employment. In choosing a profession, the teacher and the parents play a very important part. A right choice saves a student from disappointment and helps him succeed in life, whereas a wrong choice wastes his time and energy.\n(i) What were the conditions about the choice of a profession sixty years ago?\n(ii) Can a student of the present times choose his profession freely?\n(iii) What is the advantage of a right choice of a profession?\n(iv) How can a student choose a profession rightly?\n(v) What difficulty will a student who is reading without a definite aim face?",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 4",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 5",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 6",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 7",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 8",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The boy draws a picture.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She gave me five books.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "A letter will be written by him.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He took away my books.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They caught the thief.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "Full-Book Paper",
+   "syllabus": "Full Book (Units 1, 2, 3, 4, 6, 7, 9 and 11)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ for London tomorrow.",
+     "opts": [
+      "Will leave",
+      "Leave",
+      "Have left",
+      "Leaving"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I have already ______ three cups of coffee.",
+     "opts": [
+      "Take",
+      "Takes",
+      "Taken",
+      "Have taken"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ to school an hour ago.",
+     "opts": [
+      "Goes",
+      "Go",
+      "Went",
+      "Had gone"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "Good students always ______ hard.",
+     "opts": [
+      "Work",
+      "Works",
+      "Working",
+      "Is working"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I ______ the book when the bell rang.",
+     "opts": [
+      "Reading",
+      "Was reading",
+      "Is reading",
+      "Will reading"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Meditasion",
+      "Meditation",
+      "Meaditation",
+      "Maeditation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Bureau",
+      "Boreau",
+      "Boureau",
+      "Buureauu"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Pedagodgy",
+      "Pedagogy",
+      "Peadogogy",
+      "Pedagojy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Devottion",
+      "Devetion",
+      "Devosion",
+      "Devotion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Patriotism is a commendable quality. The synonym of the underlined word is:",
+     "opts": [
+      "Admirable",
+      "Rejected",
+      "Sensitive",
+      "Materialistic"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Nexus means:",
+     "opts": [
+      "Solitude",
+      "Commotion",
+      "Glamorous",
+      "Connection"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Taseer's story became a cherished tale. The synonym of the underlined word is:",
+     "opts": [
+      "Impoverished",
+      "Admired",
+      "Elucidate",
+      "Disliked"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "She has resolute faith in Allah Almighty. The synonym of the underlined word is:",
+     "opts": [
+      "Patient",
+      "Weak",
+      "Strong",
+      "Worried"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "The synonym of reliable is:",
+     "opts": [
+      "Trustworthy",
+      "Unreliable",
+      "Intrigued",
+      "Perpetual"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Some are born great. The underlined word is a/an ______ pronoun.",
+     "opts": [
+      "Possessive",
+      "Indefinite",
+      "Reflexive",
+      "Personal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "This is my book. The underlined adjective is a/an ______ adjective.",
+     "opts": [
+      "Possessive",
+      "Indefinite",
+      "Reflexive",
+      "Personal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "He is fond of cooking. The underlined word is a/an ______.",
+     "opts": [
+      "Gerund",
+      "Verb",
+      "Present participle",
+      "Adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "“How cold the night is!” Identify the type of sentence:",
+     "opts": [
+      "Assertive",
+      "Imperative",
+      "Interrogative",
+      "Exclamatory"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "We watched him go. The underlined word is an example of a/an ______.",
+     "opts": [
+      "Simile",
+      "Infinitive",
+      "Present participle",
+      "Gerund"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How might the geographical description of Makkah Mukarramah influence the reader's understanding of its historical and cultural importance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How can schools teach students about patriotism? Why is it important for students to learn about it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How does the memory of the daffodils affect the poet in the end?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How did Hazrat Asma's (R.A) actions during the migration demonstrate her resourcefulness and courage? Give specific examples from the text.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "In what way did poor time management affect Taseer's performance?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "What do the actions and words of Mrs. Slater and Mrs. Jordan reveal about their true motivation? How do these motivations influence their behaviour throughout the play?",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "How does the theme of “The Dear Departed” remain relevant in modern society? Give contemporary examples where materialism impacts family relationships in a similar way.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Arabia is the land of unparalleled charm and beauty, with its trackless deserts of sand dunes in the dazzling rays of the tropical sun. Its starry sky has excited the imagination of poets and travellers. It was in this land that the Rasoolullah (PBUH) was born in Makkah Mukarramah, which is about fifty miles from the Red Sea.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. During the perilous journey, it was very difficult for anyone to supply food to Hazrat Muhammad (PBUH). The situation was so delicate that even the slightest mistake could have endangered the life of the Rasoolullah (PBUH). This great task was undertaken by Hazrat Asma (R.A), the daughter of Hazrat Abu Bakr Siddique (R.A). Every night, with the pack of food, she ventured quietly towards the rugged mountains where the cave of Thawr was located.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Education is a powerful tool for progress, enabling individuals to realize their full potential and participate actively in social, economic and political spheres. It equips them with essential skills such as literacy, numeracy and computer literacy, laying the foundation for lifelong learning and socio-economic advancement.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write the summary of the poem “If” by Rudyard Kipling. OR Explain the following lines with reference to the context:\nIf you can dream — and not make dreams your master;\nIf you can think — and not make thoughts your aim;\nIf you can meet with Triumph and Disaster\nAnd treat those two impostors just the same;",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Unparalleled",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Spirit",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Jocund",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Furious",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Gratification",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Virtue",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Formidable",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Malicious",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your brother about the importance of the study of science subjects.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story with the moral: “Once a liar, always a liar.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a dialogue between a tailor and a customer.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nOne day, a girl found a coin. It rolled away before her broom when she was sweeping the yard, and fell with a little clatter against the wall. She ran and picked it up. Someone had dropped it while crossing the yard and perhaps had not even troubled to look for it. It was worth little. But it seemed a whole fortune to her, who had never had anything of her own before. She rubbed it clean on the sleeve of her blue cotton jacket and put it into her pocket.\n(i) What did the girl find?\n(ii) When did she find it?\n(iii) How had the coin been dropped there?\n(iv) What was the worth of the coin?\n(v) Why was it a whole fortune for her?",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 4",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 5",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 6",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 7",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 8",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.8 Translation into English (English-Medium Alternative)",
+     "q": "Q.8 NOTE: English-medium / foreign candidates will write TEN sentences about “A Picnic”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The mother loves the children.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She gave me five books.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He will write a letter.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He had told me to do it.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Why was such a letter written by her?",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "1st Term Test",
+   "syllabus": "1st Term (Units 1–4 and 6)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I ______ this bike only a month ago.",
+     "opts": [
+      "Will buy",
+      "Buy",
+      "Bought",
+      "Have bought"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ in this office for seven years and is still working here.",
+     "opts": [
+      "Works",
+      "Working",
+      "Work",
+      "Has been working"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ French at present.",
+     "opts": [
+      "Learn",
+      "Is learning",
+      "Has learn",
+      "Will be learn"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I ______ the house before it started raining.",
+     "opts": [
+      "Had left",
+      "Has leave",
+      "Will left",
+      "Leaves"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "The sun ______ in the west.",
+     "opts": [
+      "Set",
+      "Sets",
+      "Setting",
+      "Has been set"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Jocund",
+      "Jucond",
+      "Jacund",
+      "Jeecond"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Beaconn",
+      "Beacon",
+      "Baacon",
+      "Baecone"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Crucial",
+      "Cruciale",
+      "Krucial",
+      "Crooshal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Prearvation",
+      "Prosrvasion",
+      "Preezervation",
+      "Preservation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "It was such a delicate situation. The synonym of the underlined word is:",
+     "opts": [
+      "Dangerous",
+      "Easy",
+      "Sensitive",
+      "Happy"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Devotion means:",
+     "opts": [
+      "Loyalty",
+      "Commotion",
+      "Glamorous",
+      "Motion"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Whose woods are these? The synonym of the underlined word is:",
+     "opts": [
+      "Protect",
+      "Forests",
+      "Garden",
+      "Goods"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "She remains steadfast. The synonym of the underlined word is:",
+     "opts": [
+      "Patient",
+      "Resolute",
+      "Ready",
+      "Worried"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Her question infuriated Abu Jehl. The synonym of the underlined word is:",
+     "opts": [
+      "Pleased",
+      "Enraged",
+      "Helped",
+      "Attacked"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Alas! We have lost the match. The underlined word is a/an ______.",
+     "opts": [
+      "Modal",
+      "Interjection",
+      "Conjunction",
+      "Article"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Do your homework yourself. The underlined pronoun is a/an ______ pronoun.",
+     "opts": [
+      "Possessive",
+      "Indefinite",
+      "Reflexive",
+      "Personal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Swimming is my favourite hobby. The underlined word is a/an ______.",
+     "opts": [
+      "Gerund",
+      "Verb",
+      "Participle",
+      "Adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "When the bell rang, the students left the classroom. Identify the type of sentence:",
+     "opts": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "“I wandered lonely as a cloud” is an example of a ______.",
+     "opts": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What kind of competition was held at Ukaz?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "Who is awarded the Nishan-e-Haider in Pakistan?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What did Hazrat Asma (R.A) do when Abu Jehl demanded to know the whereabouts of her father?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "Where does the speaker encounter the daffodils, and how are they described?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "To whom did the pagan Arabs send a delegation in order to stop the Rasoolullah (PBUH) from preaching?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "What message does the poem “If” give about dreams and aspirations?",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "What is the central idea of the poem “Daffodils”?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. In the fifth and sixth centuries, mankind stood on the verge of chaos. It seemed that the civilization which had taken four thousand years to grow had started crumbling. At this point in time, Allah Almighty raised a Rasool among them to lift humanity from ignorance into the light of faith.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. The preparation for this journey was made at the house of Hazrat Abu Bakr Siddique (R.A). Hazrat Asma (R.A) rendered useful services in this regard. She prepared food for this journey. She tied the food on the camel's back with her own belt, as nothing else could be found. For this service, she was given the title of Zaat-un-Nitaqain by the Rasoolullah (PBUH).",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Patriotism means love for the motherland or devotion to one's country. A patriot loves his country and is willing to sacrifice when the need arises. The word “patriot” comes from the Latin word patriota, which means countryman. It is considered a commendable quality.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write the summary of the poem “Daffodils” by William Wordsworth. OR Explain the following lines with reference to the context:\nI wandered lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host of golden daffodils;\nBeside the lake, beneath the trees,\nFluttering and dancing in the breeze.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Eloquence",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Commendable",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Supreme",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Vacant",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Constant",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Render",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Embrace",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Bestow",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your brother about the importance of the study of science subjects.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story with the moral: “Be grateful for what you have.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a dialogue between a teacher and a student.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nOnce a stag was drinking at a stream. He happened to see his reflection in the water. He was pleased to see his beautiful horns, but when he saw his thin legs, he felt sad, as he thought they were ugly. Suddenly, he saw a pack of hounds at a distance. He ran as fast as his legs could carry him. Soon he left the hounds far behind. He had to pass through a thick forest of bushes. His horns got caught in a bush. He tried hard to pull his horns out of it, but all in vain. By now the hounds had come up. They fell upon him and tore him into pieces.\n(i) What was the stag doing?\n(ii) What did he see in the water?\n(iii) Why was he pleased?\n(iv) What made him sad?\n(v) Why did he run?",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 4",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 5",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 6",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 7",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 8",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.8 Translation into English (English-Medium Alternative)",
+     "q": "Q.8 Exclusively for candidates whose medium of examination is English (alternative to Urdu translation): Write TEN sentences about “Computer”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She loves her children.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She was teaching the students.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "We shall have killed the snake.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The picture is being made by the boy.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "They had not done their homework.",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "test": "2nd Term Test",
+   "syllabus": "2nd Term — Full Book (Units 1, 2, 3, 4, 6, 7, 9 and 11)",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "I ______ you next month.",
+     "opts": [
+      "Shall see",
+      "Saw",
+      "Have seen",
+      "Sees"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "He ______ his homework since morning.",
+     "opts": [
+      "Does",
+      "Doing",
+      "Was doing",
+      "Has been doing"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "She ______ Arabic at present.",
+     "opts": [
+      "Learn",
+      "Is learning",
+      "Has learn",
+      "Will learn"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "The patient ______ before the doctor came.",
+     "opts": [
+      "Is dying",
+      "Had died",
+      "Will die",
+      "Dies"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (A) Correct Form of Verb",
+     "q": "The earth ______ around the sun.",
+     "opts": [
+      "Revolves",
+      "Revolving",
+      "Revolve",
+      "Had been revolving"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Chaoss",
+      "Choas",
+      "Chaos",
+      "Cheos"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Martyrdom",
+      "Martyrrdom",
+      "Mertyrdom",
+      "Moartyrdom"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Peretualy",
+      "Perpettualy",
+      "Perpetuali",
+      "Perpetually"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (B) Correct Spelling",
+     "q": "Choose the correct spelling.",
+     "opts": [
+      "Pedagogical",
+      "Perdagogical",
+      "Pedagogicall",
+      "Peedagogical"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "It encompasses a holistic approach to education. The synonym of the underlined word is:",
+     "opts": [
+      "Overall",
+      "Easy",
+      "Sensitive",
+      "Materialistic"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Triumph means:",
+     "opts": [
+      "Failure",
+      "Commotion",
+      "Glamorous",
+      "Victory"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "Taseer's story became a cherished tale. The synonym of the underlined word is:",
+     "opts": [
+      "Impoverished",
+      "Admired",
+      "Elucidate",
+      "Disliked"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "She has resolute faith in Allah Almighty. The synonym of the underlined word is:",
+     "opts": [
+      "Patient",
+      "Weak",
+      "Strong",
+      "Worried"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (C) Meanings of Underlined Words",
+     "q": "I wandered lonely as a cloud. The synonym of the underlined word is:",
+     "opts": [
+      "Pleased",
+      "Walked aimlessly",
+      "Helped",
+      "Wondered"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Hurrah! We have won the match. The underlined word is a/an ______.",
+     "opts": [
+      "Modal",
+      "Interjection",
+      "Conjunction",
+      "Article"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "This book is mine. The underlined pronoun is a/an ______ pronoun.",
+     "opts": [
+      "Possessive",
+      "Indefinite",
+      "Reflexive",
+      "Personal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "Reading is my favourite hobby. The underlined word is a/an ______.",
+     "opts": [
+      "Gerund",
+      "Verb",
+      "Participle",
+      "Adverb"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "The rain had stopped when I reached school. Identify the type of sentence:",
+     "opts": [
+      "Simple",
+      "Compound",
+      "Complex",
+      "Compound-complex"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1 (D) Grammar",
+     "q": "The daffodils were “fluttering and dancing in the breeze”. This is an example of ______.",
+     "opts": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "What challenges did the Rasoolullah (PBUH) face in proclaiming the Oneness of Allah Almighty (Tauheed) and the unity of mankind?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "Why do you think Quaid-e-Azam Muhammad Ali Jinnah's efforts were crucial in securing a separate homeland for the Muslims?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "In what ways did Hazrat Asma (R.A) handle the trust placed in her by her father and the Rasoolullah (PBUH)? How did her actions ensure the safety and success of the migration?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "How had Taseer wasted his time before he visited his grandfather?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (A) Short Answers",
+     "q": "Why is STEM education important for driving innovation?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "How do Mrs. Slater and Mrs. Jordan behave towards their father in the play?",
+     "marks": 4
+    },
+    {
+     "type": "short",
+     "section": "Q.2 (B) Short Answer",
+     "q": "What is the main theme of the play “The Dear Departed”?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. When Hazrat Muhammad (PBUH) was thirty-eight years of age, he spent most of his time in solitude and meditation. In the cave of Hira, he (PBUH) used to retire with food and water and spend days and weeks in remembrance of Allah Almighty.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Taseer was well known for his cheerful nature and kind-heartedness. He was adored by all, but despite these admirable qualities, he had one flaw, and that was his time management. He was terribly weak in managing his time.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 Translation into Urdu",
+     "q": "Q.3 Translate the following paragraph into Urdu OR rewrite it in simple English. Quality education is essential for the sustainable development of our world. It helps individuals gain the knowledge, skills and values necessary for productive and fulfilling lives. It encompasses a holistic approach to education that equips learners with the knowledge, skills, values and attitudes necessary to thrive in a rapidly changing world.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.4 Summary of Poem",
+     "q": "Q.4 Write the summary of the poem “If” by Rudyard Kipling. OR Explain the following lines with reference to the context:\nIf you can keep your head when all about you\nAre losing theirs and blaming it on you,\nIf you can trust yourself when all men doubt you,\nBut make allowance for their doubting too;\nIf you can wait and not be tired by waiting,\nOr being lied about, don't deal in lies,\nOr being hated, don't give way to hating,\nAnd yet don't look too good, nor talk too wise.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Promulgation",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Integrity",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Solitude",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Perilous",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Reliable",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Virtue",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Essential",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.5 Words / Phrases / Idioms in Sentences",
+     "q": "Holistic",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a letter to your friend requesting him to spend his spring holidays with you.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a story with the moral: “A friend in need is a friend indeed.”",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.6 Letter / Story / Dialogue",
+     "q": "Q.6 Write a dialogue between two students regarding Salat.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "section": "Q.7 Comprehension",
+     "q": "Q.7 Read the following passage carefully and answer the questions given at the end.\nFor three years, the Rasoolullah (PBUH) and his relatives lived in this valley. Many of the Muslims also joined them. All supplies to the valley were cut off. The Makkans saw to it that no food or drink reached the Banu Hashim. The Banu Hashim had to live on the leaves and roots of trees and bushes. The condition of the children was particularly pitiable. At last, some kind-hearted Makkans took pity on the Banu Hashim. They tore to pieces the agreement hanging in the Kaaba. The hunger-stricken Banu Hashim were thus able to come back to their homes.\n(i) Who lived for three years in the valley?\n(ii) Who joined the Rasoolullah (PBUH) and his relatives?\n(iii) What did the Makkans do?\n(iv) How did the Banu Hashim live?\n(v) Who took pity on the Banu Hashim, and what did they do?",
+     "marks": 10
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 1",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 2",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 3",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 4",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 5",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 6",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 7",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.8 Translation into English",
+     "q": "(Urdu passage — see book) — Sentence 8",
+     "marks": 1
+    },
+    {
+     "type": "long",
+     "section": "Q.8 Translation into English (English-Medium Alternative)",
+     "q": "Q.8 Exclusively for candidates whose medium of examination is English (alternative to Urdu translation): Write TEN sentences about “Girl Guides”.",
+     "marks": 5
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "She likes apples.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "He praised the boy for his courage.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "We shall write a letter.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "The boy is painting the wall.",
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.9 Change of Voice",
+     "q": "Their homework has not been done by them.",
+     "marks": 1
+    }
+   ]
+  }
+ ]
+}

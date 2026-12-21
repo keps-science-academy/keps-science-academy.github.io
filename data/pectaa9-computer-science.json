@@ -1,0 +1,2784 @@
+{
+ "subject": "Computer Science",
+ "class": "9th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter # 01",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is NOT a common system objective?",
+     "marks": 1,
+     "opts": [
+      "Information processing",
+      "Supporting other systems",
+      "Entertainment creation",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of application software?",
+     "marks": 1,
+     "opts": [
+      "MS Word",
+      "BIOS",
+      "Disk Cleanup",
+      "Device Manager"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The program counter (PC) stores:",
+     "marks": 1,
+     "opts": [
+      "Data",
+      "Memory addresses",
+      "Control signals",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "One of the fundamental concepts of any system is:",
+     "marks": 1,
+     "opts": [
+      "Its size",
+      "Its purpose",
+      "Its age",
+      "Its price"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "How many bits are used in standard ASCII encoding?",
+     "marks": 1,
+     "opts": [
+      "7 bits",
+      "8 bits",
+      "16 bits",
+      "32 bits"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which software is used to enhance system performance and security?",
+     "marks": 1,
+     "opts": [
+      "Operating system",
+      "Utility software",
+      "Application software",
+      "Device drivers"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ASCII stands for:",
+     "marks": 1,
+     "opts": [
+      "American Standard Code for Information Interchange",
+      "Advanced Standard Code for Information Interchange",
+      "American Standard Communication for Information Interchange",
+      "Advanced Standard Communication for Information Interchange"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the ASCII code for the lowercase letter \"a\"?",
+     "marks": 1,
+     "opts": [
+      "97",
+      "65",
+      "101",
+      "112"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define a system. What are its basic components?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a key advantage of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the main components of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define system software and provide two examples.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary purpose of the ASCII encoding scheme?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Unicode.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define application software.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the Von Neumann Architecture of a computer",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the working of Von Neumann Architecture.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter # 03",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What device connects different networks and directs data packets between them?",
+     "marks": 1,
+     "opts": [
+      "Switch",
+      "Hub",
+      "Router",
+      "Access Point"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which protocol is used for transferring web pages over the internet?",
+     "marks": 1,
+     "opts": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "TCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which device is essential for connecting to a mobile network?",
+     "marks": 1,
+     "opts": [
+      "Hub",
+      "Firewall",
+      "DNS server",
+      "SIM card"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which mode is used in modern telephone conversations?",
+     "marks": 1,
+     "opts": [
+      "Simplex",
+      "Half-Duplex",
+      "Full-Duplex",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The Data Link Layer uses which addresses?",
+     "marks": 1,
+     "opts": [
+      "MAC",
+      "IP",
+      "DNS",
+      "DHCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What does DHCP simplify?",
+     "marks": 1,
+     "opts": [
+      "Network security",
+      "Data encryption",
+      "IP address assignment",
+      "File compression"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The main purpose of a firewall in network security is:",
+     "marks": 1,
+     "opts": [
+      "Convert data into a secure format",
+      "Monitor and control network traffic",
+      "Assign IP addresses",
+      "Translate domain names"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which sector uses telemedicine?",
+     "marks": 1,
+     "opts": [
+      "Education",
+      "Agriculture",
+      "Healthcare",
+      "None of these"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define data communication.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the role of routers in a computer network",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist key components of data communications.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of DHCP?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define star topology?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between TCP and UDP.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the main functions of the network layer in the OSI model?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "What is meant by protocols in data communication? Explain its different types.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "What is network topology? Explain any two with diagrams",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter # 04",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What term describes step-by-step instructions to solve a problem?",
+     "marks": 1,
+     "opts": [
+      "Flowchart",
+      "Pseudocode",
+      "Algorithm",
+      "Debugging"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which step comes after problem understanding?",
+     "marks": 1,
+     "opts": [
+      "Design",
+      "Dry run",
+      "Problem simplification",
+      "Debugging"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol represents input/output in a flowchart?",
+     "marks": 1,
+     "opts": [
+      "Rectangle",
+      "Parallelogram",
+      "Diamond",
+      "Oval"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which activity helps compare two sorting algorithms' efficiency?",
+     "marks": 1,
+     "opts": [
+      "Dry run",
+      "Simulation",
+      "Decomposition",
+      "Debugging"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the first step in dry-running a flowchart?",
+     "marks": 1,
+     "opts": [
+      "Start",
+      "Input data",
+      "Output result",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tool is used for dry-running a flowchart?",
+     "marks": 1,
+     "opts": [
+      "Pen and paper",
+      "Pseudocode",
+      "Computer",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is the first step in problem solving according to computational thinking?",
+     "marks": 1,
+     "opts": [
+      "Writing the solution",
+      "Understanding the problem",
+      "Designing a flowchart",
+      "Selecting a solution"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Pattern recognition involves:",
+     "marks": 1,
+     "opts": [
+      "Finding and using similarities within problems",
+      "Ignoring repetitive elements",
+      "Breaking problems into smaller pieces",
+      "Writing detailed algorithms"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define computational thinking.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is decomposition in computational thinking?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an algorithm?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do we use flowcharts?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of a dry run?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of pseudo code?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by simulation?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "What is meant by computational thinking? Also describe its components?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Define flow chart and explain its different symbols.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter # 05",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following tag is not a correct HTML tag?",
+     "marks": 1,
+     "opts": [
+      "<div>",
+      "<span>",
+      "<head>",
+      "<foot>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Full-stack developers handle which parts of a login system?",
+     "marks": 1,
+     "opts": [
+      "Only UI",
+      "Only databases",
+      "UI and back-end",
+      "Networking"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following tag is used to create a hyperlink in HTML?",
+     "marks": 1,
+     "opts": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<nav>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "In HTML, which markup is used for comments?",
+     "marks": 1,
+     "opts": [
+      "/**/",
+      "/--/",
+      "<--",
+      "<!-- -->"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tag contains meta-information about the HTML document?",
+     "marks": 1,
+     "opts": [
+      "<body>",
+      "<head>",
+      "<footer>",
+      "<meta>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tag defines a table header cell?",
+     "marks": 1,
+     "opts": [
+      "<th>",
+      "<tableh>",
+      "<tr>",
+      "<td>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which HTML tag is used to create an unordered list?",
+     "marks": 1,
+     "opts": [
+      "<ol>",
+      "<ul>",
+      "<li>",
+      "<list>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tag is used to display a horizontal line in HTML?",
+     "marks": 1,
+     "opts": [
+      "<br>",
+      "<hr>",
+      "<line>",
+      "<hline>"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of the <head> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the difference between an ordered list and an unordered list in HTML.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you add comments in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of a paired tag.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What does the alt attribute do in the <img> tag?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the use of the <table> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the syntax for creating a hyperlink in HTML",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "List and explain three reasons to learn web development mentioned.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Create an HTML page with headings <h1> to <h6> and describe their visual hierarchy.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter # 06",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which data type is collected from sensors in smart devices?",
+     "marks": 1,
+     "opts": [
+      "Qualitative",
+      "Ordinal",
+      "Quantitative",
+      "Nominal"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a characteristic of qualitative data?",
+     "marks": 1,
+     "opts": [
+      "Descriptive labels",
+      "Numerical values",
+      "Measurable quantities",
+      "Continuous range"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Nominal data is characterized by:",
+     "marks": 1,
+     "opts": [
+      "Non-numeric labels",
+      "Ordered categories",
+      "Measurable quantities",
+      "Continuous values"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tool is used for simple data organization?",
+     "marks": 1,
+     "opts": [
+      "Google Sheets",
+      "Microsoft Word",
+      "Adobe Photoshop",
+      "PowerPoint"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What tool is used to create a bar chart in the data visualization step?",
+     "marks": 1,
+     "opts": [
+      "SQL",
+      "MongoDB",
+      "Python's Matplotlib",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the first step in data preprocessing?",
+     "marks": 1,
+     "opts": [
+      "Data visualization",
+      "Data cleaning",
+      "Data collection",
+      "Data encryption"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tool is specifically designed to create detailed and interactive visualizations?",
+     "marks": 1,
+     "opts": [
+      "Google Sheets",
+      "Microsoft Excel",
+      "Tableau",
+      "Power point"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is data?",
+     "marks": 1,
+     "opts": [
+      "Processed information",
+      "Raw facts gathered about things",
+      "A collection of numbers only",
+      "A list of observed events"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What type of data is the number of students in your class?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write two differences between qualitative and quantitative data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is data visualization important?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can we use Python in Data Science?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is SQL?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How is data collected in a survey?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by data preprocessing?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between qualitative and quantitative data.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Discuss the importance and benefits of data visualization.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter # 07",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which domain uses AI for autonomous driving?",
+     "marks": 1,
+     "opts": [
+      "Healthcare",
+      "Agriculture",
+      "Transportation",
+      "Education"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is not a subfield of AI?",
+     "marks": 1,
+     "opts": [
+      "Machine learning",
+      "Natural Language Processing",
+      "Computer vision",
+      "DBMS"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the key difference between explainable (whitebox) and unexplainable (blackbox) AI models?",
+     "marks": 1,
+     "opts": [
+      "The complexity of the model",
+      "The ability to understand the decision-making process",
+      "The performance of the model",
+      "The training data used"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which subfield of AI helps computers recognize patterns in images?",
+     "marks": 1,
+     "opts": [
+      "Computer Vision",
+      "NLP",
+      "Linear Regression",
+      "Decision Tree"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an application of AI in healthcare?",
+     "marks": 1,
+     "opts": [
+      "Personalizing treatment plans",
+      "Diagnosing diseases",
+      "Predicting patient outcomes",
+      "All of the above"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which security practice protects IoT data from hackers?",
+     "marks": 1,
+     "opts": [
+      "Public Wi-Fi",
+      "Encryption",
+      "No updates",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an application of IoT in the transportation domain?",
+     "marks": 1,
+     "opts": [
+      "Traffic management",
+      "Connected vehicles",
+      "Real-time tracking systems",
+      "All of the above"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which IoT device tracks patient vital signs?",
+     "marks": 1,
+     "opts": [
+      "Smartwatch",
+      "Smart refrigerator",
+      "Traffic camera",
+      "None of these"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define Artificial Intelligence (AI)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Provide two examples of AI applications in healthcare.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the role of AI techniques in advancing machine learning models.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the key characteristic of whitebox algorithms?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Who coined the term \"Internet of Things\"?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of data analysis in IoT systems?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe applications of IoT in Transportation Domain.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Write notes on the sub-fields of AI.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Describe the components of an IoT system.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 08",
+   "syllabus": "Chapter # 08",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What should you do if you receive an email from an unknown sender requesting personal information?",
+     "marks": 1,
+     "opts": [
+      "Provide the requested information",
+      "Send the email to your friends",
+      "Ignore or delete the email",
+      "Open the email and click on any link"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Why is compatibility between hardware and software important?",
+     "marks": 1,
+     "opts": [
+      "To ensure they work together without issues",
+      "To reduce the cost of the computer",
+      "To make the computer lighter",
+      "To increase the number of ads displayed"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which is an example of hardware?",
+     "marks": 1,
+     "opts": [
+      "Microsoft Word",
+      "Google Chrome",
+      "CPU",
+      "Operating system"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What should you do if a website asks for your phone number to access free content?",
+     "marks": 1,
+     "opts": [
+      "Provide it immediately",
+      "Share the number publicly",
+      "Disable your antivirus",
+      "Ignore the request and exit the site"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is a strategy to avoid internet addiction?",
+     "marks": 1,
+     "opts": [
+      "Spending 10 hours daily on social media",
+      "Ignoring offline hobbies",
+      "Using weak passwords",
+      "Setting time limits for internet use"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What does Two-Factor Authentication (2FA) do?",
+     "marks": 1,
+     "opts": [
+      "It makes your password easier to guess",
+      "It adds an extra layer of security by requiring a second form of verification",
+      "It removes the need for a password",
+      "It reduces the need for software updates"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is the importance of using a computer safely and responsibly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of checking system requirements before installing software?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you protect yourself from harmful links and downloads?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is two-factor authentication (2FA)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it a good idea to avoid using public Wi-Fi for sensitive transactions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of privacy settings on social media?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe safe and responsible computer use?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Discuss the importance of responsible computer usage in today's digital world.",
+     "marks": 5
+    },
+    {
+     "type": "long",
+     "q": "Describe the steps you should take to ensure the safe operation of digital platforms and devices.",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter # 09",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of these is a key characteristic of entrepreneurs?",
+     "marks": 1,
+     "opts": [
+      "Avoiding risks",
+      "Job security",
+      "Risk-taking",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is NOT a technique for identifying market needs?",
+     "marks": 1,
+     "opts": [
+      "Surveys and Questionnaires",
+      "Market Research",
+      "Observation",
+      "Brainstorming"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which platform allows entrepreneurs to set up online stores?",
+     "marks": 1,
+     "opts": [
+      "Google Docs",
+      "Shopify",
+      "Canva",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The first step in the design thinking process is:",
+     "marks": 1,
+     "opts": [
+      "Prototyping",
+      "Testing",
+      "Empathizing",
+      "Defining"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What does \"ideation\" refer to?",
+     "marks": 1,
+     "opts": [
+      "Generating ideas",
+      "Selling products",
+      "Analyzing data",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which Sustainable Development Goal (SDG) focuses on affordable and clean energy?",
+     "marks": 1,
+     "opts": [
+      "SDG5",
+      "SDG7",
+      "SDG12",
+      "SDG17"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which ethical principle involves truthful business dealings?",
+     "marks": 1,
+     "opts": [
+      "Integrity",
+      "Honesty",
+      "Respect",
+      "Fairness"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is an example of digital technology used by modern entrepreneurs?",
+     "marks": 1,
+     "opts": [
+      "Newspaper advertisements",
+      "Television advertisements",
+      "Mobile apps",
+      "Door-to-door sales"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is the meaning of the word entrepreneur?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an e-commerce platform?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How do digital technologies help entrepreneurs reach a global audience?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which activity involves creating product prototypes for feedback?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which method involves observing how people use existing products?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main purpose of using design thinking in creative problem-solving?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the importance of market analysis in a business plan.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Why is Entrepreneurship Important?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain digital entrepreneurship? Also write the principles of ethics in Business.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter # 1,2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The fetch-decode-execute cycle is part of:",
+     "marks": 1,
+     "opts": [
+      "Input devices",
+      "CPU operations",
+      "Network protocols",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "An example of a simple system is:",
+     "marks": 1,
+     "opts": [
+      "A human body",
+      "A computer network",
+      "A thermostat regulating temperature",
+      "The Internet"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The basic components of a system are:",
+     "marks": 1,
+     "opts": [
+      "Users, hardware, software",
+      "Objectives, components, environment, communication",
+      "Inputs, outputs, processes",
+      "Sensors, actuators, controllers"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following describes the Von Neumann architecture's main characteristic?",
+     "marks": 1,
+     "opts": [
+      "Separate memory for data and instructions",
+      "Parallel execution of instructions",
+      "Single memory store for both program instructions and data",
+      "Multiple CPUs for different tasks"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The primary function of a system is:",
+     "marks": 1,
+     "opts": [
+      "To work independently",
+      "To achieve a common goal",
+      "To create new systems",
+      "To provide entertainment"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which software is used to enhance system performance and security?",
+     "marks": 1,
+     "opts": [
+      "Operating system",
+      "Utility software",
+      "Application software",
+      "Device drivers"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ASCII stands for:",
+     "marks": 1,
+     "opts": [
+      "American Standard Code for Information Interchange",
+      "Advanced Standard Code for Information Interchange",
+      "American Standard Communication for Information Interchange",
+      "Advanced Standard Communication for Information Interchange"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "One of the fundamental concepts of any system is:",
+     "marks": 1,
+     "opts": [
+      "Its size",
+      "Its objective",
+      "Its age",
+      "Its price"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define a system. What are its basic components?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a key advantage of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the main components of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define system software and provide two examples.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between system software and application software.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the four main steps in the Von Neumann architecture's instruction cycle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Unicode.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Describe the basic concept of a system.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the working of Von Neumann Architecture.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter # 3,4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which protocol is used for transferring web pages over the internet?",
+     "marks": 1,
+     "opts": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "TCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What does a home router typically include?",
+     "marks": 1,
+     "opts": [
+      "Switch and Access Point",
+      "Printer and Scanner",
+      "DNS and DHCP",
+      "Firewall and Antivirus"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The Data Link Layer uses which addresses?",
+     "marks": 1,
+     "opts": [
+      "MAC",
+      "IP",
+      "DNS",
+      "DHCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The main purpose of a firewall in network security is:",
+     "marks": 1,
+     "opts": [
+      "Convert data into a secure format",
+      "Monitor and control network traffic",
+      "Assign IP addresses",
+      "Translate domain names"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "An algorithm is similar to:",
+     "marks": 1,
+     "opts": [
+      "A syntax error",
+      "A recipe",
+      "A flowchart symbol",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol represents a decision in a flowchart?",
+     "marks": 1,
+     "opts": [
+      "Oval",
+      "Rectangle",
+      "Diamond",
+      "Parallelogram"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Flowcharts are used to:",
+     "marks": 1,
+     "opts": [
+      "Code a program",
+      "Represent algorithms graphically",
+      "Solve mathematical equations",
+      "Identify patterns"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which technology enables remote patient monitoring?",
+     "marks": 1,
+     "opts": [
+      "PAN",
+      "MAN",
+      "Telemedicine",
+      "DNS"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of DHCP?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define star topology?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between TCP and UDP.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the main functions of the network layer in the OSI model?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define computational thinking.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is decomposition in computational thinking?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an algorithm?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "What is the OSI network model? Explain any three of its layers.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain pattern recognition in the context of computational thinking. How does identifying patterns help in problem-solving?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapter # 5,6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does the <title> tag affect?",
+     "marks": 1,
+     "opts": [
+      "Browser tab name",
+      "Page content",
+      "Image size",
+      "Background color"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tag creates a numbered list?",
+     "marks": 1,
+     "opts": [
+      "<ul>",
+      "<li>",
+      "<ol>",
+      "<list>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tag is used to define a paragraph in HTML?",
+     "marks": 1,
+     "opts": [
+      "<p>",
+      "<h1>",
+      "<div>",
+      "<span>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is an example of \"sales data\"?",
+     "marks": 1,
+     "opts": [
+      "Temperature readings from a weather station",
+      "Records of product quantities sold in a store",
+      "Website visitor demographics",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of qualitative data?",
+     "marks": 1,
+     "opts": [
+      "Temperature readings in degrees Celsius",
+      "Number of students in a class",
+      "Favourite ice cream flavours",
+      "Test scores out of 100"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Organizing data into tables helps:",
+     "marks": 1,
+     "opts": [
+      "Increase data volume",
+      "Reduce errors and improve clarity",
+      "Convert unstructured data",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is the first step in data preprocessing?",
+     "marks": 1,
+     "opts": [
+      "Data visualization",
+      "Data cleaning",
+      "Data collection",
+      "Data encryption"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which field is NOT part of data science interdisciplinary nature?",
+     "marks": 1,
+     "opts": [
+      "Biology",
+      "Computer Science",
+      "Mathematics",
+      "None of these"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of the <title> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which tag creates a bulleted list?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of a paired tag.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "For which purpose do we use a line graph?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it important to organise data into tables or charts before analyzing it?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define \"data validation\".",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does data science help in education?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Create a table with three rows and two columns using HTML.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the role of tables and charts in data analysis. Also provide one example of each.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Chapter # 7,8,9",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does NLP help computers to do?",
+     "marks": 1,
+     "opts": [
+      "Understand and talk to us in our language",
+      "See and understand images",
+      "Build robots",
+      "Play games"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which AI subfield uses neural networks inspired by the human brain?",
+     "marks": 1,
+     "opts": [
+      "Machine Learning",
+      "Robotics",
+      "Deep Learning",
+      "NLP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Who coined the term \"Internet of Things\"?",
+     "marks": 1,
+     "opts": [
+      "John McCarthy",
+      "Kevin Ashton",
+      "Alan Turing",
+      "Herbert A. Simon"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which security practice protects IoT data from hackers?",
+     "marks": 1,
+     "opts": [
+      "Public Wi-Fi",
+      "Encryption",
+      "No updates",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What is a risk of entering personal information on unfamiliar websites?",
+     "marks": 1,
+     "opts": [
+      "Identity theft or data misuse",
+      "Faster research completion",
+      "Increased followers",
+      "Automatic software updates"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which country is mentioned for having one of the largest freelancing communities globally?",
+     "marks": 1,
+     "opts": [
+      "India",
+      "China",
+      "USA",
+      "Pakistan"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What does SEO stand for?",
+     "marks": 1,
+     "opts": [
+      "Search Engine Optimization",
+      "Email Outreach",
+      "System Efficiency Operation",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which SDG focuses on affordable and clean energy?",
+     "marks": 1,
+     "opts": [
+      "SDG5",
+      "SDG12",
+      "SDG7",
+      "SDG17"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What does NLP stand for in the context of AI?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define the Internet of Things (IoT).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the difference between hardware and software?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it important to be careful about what you share on social media?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What historical example is given about Walt Disney's entrepreneurial journey?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What technology allows businesses to store data over the Internet?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name one principle of ethical entrepreneurship.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Discuss the various applications of AI in the field of education.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Write the components of a business plan.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "1st Half Chapter # 1 to 5",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is NOT a common system objective?",
+     "marks": 1,
+     "opts": [
+      "Information processing",
+      "Supporting other systems",
+      "Entertainment creation",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "One of the fundamental concepts of any system is:",
+     "marks": 1,
+     "opts": [
+      "Its size",
+      "Its purpose",
+      "Its age",
+      "Its price"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What device connects different networks and directs data packets between them?",
+     "marks": 1,
+     "opts": [
+      "Switch",
+      "Hub",
+      "Router",
+      "Access Point"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which protocol is used for transferring web pages over the internet?",
+     "marks": 1,
+     "opts": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "TCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "The Data Link Layer uses which addresses?",
+     "marks": 1,
+     "opts": [
+      "MAC",
+      "IP",
+      "DNS",
+      "DHCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol represents input/output in a flowchart?",
+     "marks": 1,
+     "opts": [
+      "Rectangle",
+      "Parallelogram",
+      "Diamond",
+      "Oval"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which step comes after problem understanding?",
+     "marks": 1,
+     "opts": [
+      "Design",
+      "Dry run",
+      "Problem simplification",
+      "Debugging"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is a principle of computational thinking?",
+     "marks": 1,
+     "opts": [
+      "Ignoring problem understanding",
+      "Problem simplification",
+      "Avoiding solution design",
+      "Implementing random solutions"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following tag is used to create a hyperlink in HTML?",
+     "marks": 1,
+     "opts": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<nav>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tag is used to display a horizontal line in HTML?",
+     "marks": 1,
+     "opts": [
+      "<br>",
+      "<hr>",
+      "<line>",
+      "<hline>"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Define a system. What are its basic components?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a key advantage of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the main components of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define system software and provide two examples.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the primary purpose of the ASCII encoding scheme?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Unicode.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define computational thinking.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is decomposition in computational thinking?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an algorithm?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do we use flowcharts?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of a dry run?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of pseudo code?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define data communication.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist key components of data communications.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What are the main functions of the network layer in the OSI model?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you add comments in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the use of the <table> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of the <head> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the Von Neumann Architecture of a computer",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "What is meant by protocols in data communication? Explain its different types.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "What is network topology? Explain any two with diagrams",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "2nd Half Chapter # 6 to 9",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which data type is collected from sensors in smart devices?",
+     "marks": 1,
+     "opts": [
+      "Qualitative",
+      "Ordinal",
+      "Quantitative",
+      "Nominal"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a characteristic of qualitative data?",
+     "marks": 1,
+     "opts": [
+      "Descriptive labels",
+      "Numerical values",
+      "Measurable quantities",
+      "Continuous range"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tool is used for simple data organization?",
+     "marks": 1,
+     "opts": [
+      "Google Sheets",
+      "Microsoft Word",
+      "Adobe Photoshop",
+      "PowerPoint"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of a blackbox AI model?",
+     "marks": 1,
+     "opts": [
+      "Decision tree",
+      "Neural network",
+      "Linear regression",
+      "Rule-based system"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which subfield of AI helps computers recognize patterns in images?",
+     "marks": 1,
+     "opts": [
+      "Computer Vision",
+      "NLP",
+      "Linear Regression",
+      "Decision Tree"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which security practice protects IoT data from hackers?",
+     "marks": 1,
+     "opts": [
+      "Public Wi-Fi",
+      "Encryption",
+      "No updates",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which is an example of hardware?",
+     "marks": 1,
+     "opts": [
+      "Microsoft Word",
+      "Google Chrome",
+      "CPU",
+      "Operating system"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What should you do if a website asks for your phone number to access free content?",
+     "marks": 1,
+     "opts": [
+      "Provide it immediately",
+      "Share the number publicly",
+      "Disable your antivirus",
+      "Ignore the request and exit the site"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is a key characteristic of entrepreneurs?",
+     "marks": 1,
+     "opts": [
+      "Avoiding risks",
+      "Job security",
+      "Risk-taking",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which platform allows entrepreneurs to set up online stores?",
+     "marks": 1,
+     "opts": [
+      "Google Docs",
+      "Shopify",
+      "Canva",
+      "None of these"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Write two differences between qualitative and quantitative data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is data visualization important?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by data preprocessing?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Artificial Intelligence (AI)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Provide two examples of AI applications in healthcare.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Who coined the term \"Internet of Things\"?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of data analysis in IoT systems?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe applications of IoT in Transportation Domain.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the importance of using a computer safely and responsibly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of checking system requirements before installing software?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you protect yourself from harmful links and downloads?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is two-factor authentication (2FA)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is it a good idea to avoid using public Wi-Fi for sensitive transactions?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of privacy settings on social media?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Describe safe and responsible computer use?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the meaning of the word entrepreneur?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an e-commerce platform?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the importance of market analysis in a business plan.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between qualitative and quantitative data.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Discuss the importance and benefits of data visualization.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Why is entrepreneurship important?",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Full Book Test",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "One of the fundamental concepts of any system is:",
+     "marks": 1,
+     "opts": [
+      "Its size",
+      "Its purpose",
+      "Its age",
+      "Its price"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which protocol is used for transferring web pages over the internet?",
+     "marks": 1,
+     "opts": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "TCP"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which symbol represents input/output in a flowchart?",
+     "marks": 1,
+     "opts": [
+      "Rectangle",
+      "Parallelogram",
+      "Diamond",
+      "Oval"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Full-stack developers handle which parts of a login system?",
+     "marks": 1,
+     "opts": [
+      "Only UI",
+      "Only databases",
+      "UI and back-end",
+      "Networking"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which Sustainable Development Goal (SDG) focuses on affordable and clean energy?",
+     "marks": 1,
+     "opts": [
+      "SDG5",
+      "SDG7",
+      "SDG12",
+      "SDG17"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which tool is used for simple data organization?",
+     "marks": 1,
+     "opts": [
+      "Google Sheets",
+      "Microsoft Word",
+      "Adobe Photoshop",
+      "PowerPoint"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following tag is used to create a hyperlink in HTML?",
+     "marks": 1,
+     "opts": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<nav>"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which security practice protects IoT data from hackers?",
+     "marks": 1,
+     "opts": [
+      "Public Wi-Fi",
+      "Encryption",
+      "No updates",
+      "None of these"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Which is an example of hardware?",
+     "marks": 1,
+     "opts": [
+      "Microsoft Word",
+      "Google Chrome",
+      "CPU",
+      "Operating system"
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "What does Two-Factor Authentication (2FA) do?",
+     "marks": 1,
+     "opts": [
+      "It makes your password easier to guess",
+      "It adds an extra layer of security by requiring a second form of verification",
+      "It removes the need for a password",
+      "It reduces the need for software updates"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "What is a key advantage of the Von Neumann architecture?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define application software.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define computational thinking.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is an algorithm?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why do we use flowcharts?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of pseudo code?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist key components of data communications.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the use of the <table> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the syntax for creating a hyperlink in HTML",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Artificial Intelligence (AI)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the key characteristic of whitebox algorithms?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Who coined the term \"Internet of Things\"?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Write two differences between qualitative and quantitative data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is SQL?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the importance of using a computer safely and responsibly?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How can you protect yourself from harmful links and downloads?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is two-factor authentication (2FA)?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the meaning of the word entrepreneur?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Explain the Von Neumann Architecture of a computer",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "What is network topology? Explain any two with diagrams",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between qualitative and quantitative data.",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "1st Term Assessment",
+   "syllabus": "Chapter No. 1, 2, 3, 4, 5 (50% Syllabus)",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The branch of science that focuses on the study of the natural world is called...?",
+     "opts": [
+      "System Science",
+      "Natural Science",
+      "Design Science",
+      "Computer Science"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of application software?",
+     "opts": [
+      "Operating system",
+      "Device driver",
+      "Microsoft Word",
+      "Utility software"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "An example of a simple system is:",
+     "opts": [
+      "A human body",
+      "A computer network",
+      "A thermostat regulating temperature",
+      "The Internet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The basic components of a system are:",
+     "opts": [
+      "Users, hardware, software",
+      "Objectives, components, environment, communication",
+      "Inputs, outputs, processes",
+      "Sensors, actuators, controllers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following describes the Von Neumann architecture's main characteristic?",
+     "opts": [
+      "Separate memory for data and instructions",
+      "Parallel execution of instructions",
+      "Single memory store for both program instructions and data",
+      "Multiple CPUs for different tasks"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which software is used to enhance system performance and security?",
+     "opts": [
+      "Operating system",
+      "Utility software",
+      "Application software",
+      "Device drivers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "ASCII stands for:",
+     "opts": [
+      "American Standard Code for Information Interchange",
+      "Advanced Standard Code for Information Interchange",
+      "American Standard Communication for Information Interchange",
+      "Advanced Standard Communication for Information Interchange"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The primary function of a system is:",
+     "opts": [
+      "To work independently",
+      "To achieve a common goal",
+      "To create new systems",
+      "To provide entertainment"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "One of the fundamental concepts of any system is:",
+     "opts": [
+      "Its size",
+      "Its objective",
+      "Its age",
+      "Its price"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following best describes the difference between system software and application software?",
+     "opts": [
+      "System software manages computer resources; application software performs specific user tasks",
+      "System software performs user tasks; application software manages resources",
+      "Both perform the same functions",
+      "System software is for entertainment; application software is for work"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "How does the central processing unit work?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by natural science?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the main purpose of the ASCII encoding scheme?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "How does Unicode handle characters from different languages?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is ASCII?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Enlist the four main steps in the Von Neumann architecture's instruction cycle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give three examples of systems in daily life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Name the components of Von Neumann architecture.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is 7-bit ASCII?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Unicode.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is ASCII?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Differentiate between system software and application software.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define application software?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is an antivirus system important?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by operating system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define system software and give two examples.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is ASCII?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define the von Neumann model? Also describe its components in detail?",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "What is meant by protocols in data communication? Explain its different types.",
+     "marks": 8
+    },
+    {
+     "type": "long",
+     "q": "Create a basic HTML page that includes a header, a paragraph, an image, and a hyperlink.",
+     "marks": 8
+    }
+   ]
+  },
+  {
+   "test": "2nd Term Assessment",
+   "syllabus": "Chapter No. 1 - 8 (75% Syllabus)",
+   "marks": 50,
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which of the following describes the main feature of the von Neumann model?",
+     "opts": [
+      "Separate memory for data and instructions",
+      "Running parallel to instructions",
+      "Single memory store for data",
+      "Using multiple CPUs"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following is an example of application software?",
+     "opts": [
+      "Operating system",
+      "Device driver",
+      "Microsoft Word",
+      "Utility software"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "An example of a simple system is:",
+     "opts": [
+      "A human body",
+      "A computer network",
+      "A thermostat regulating temperature",
+      "The Internet"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "The basic components of a system are:",
+     "opts": [
+      "Users, hardware, software",
+      "Objectives, components, environment, communication",
+      "Inputs, outputs, processes",
+      "Sensors, actuators, controllers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following describes the Von Neumann architecture's main characteristic?",
+     "opts": [
+      "Separate memory for data and instructions",
+      "Parallel execution of instructions",
+      "Single memory store for both program instructions and data",
+      "Multiple CPUs for different tasks"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "What does Two-Factor Authentication (2FA) do?",
+     "opts": [
+      "It makes your password easier to guess",
+      "It adds an extra layer of security by requiring a second form of verification",
+      "It removes the need for a password",
+      "It reduces the need for software updates"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which layer of the OSI model is responsible for data transfer from node to node and error detection?",
+     "opts": [
+      "Physical layer",
+      "Data Link Layer",
+      "Network layer",
+      "Transport layer"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "______is spread throughout a city.",
+     "opts": [
+      "LAN",
+      "MAN",
+      "PAN",
+      "WAN"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "_____ Symbol indicates the direction of flow?",
+     "opts": [
+      "Rectangle",
+      "Flow lines",
+      "Diamond",
+      "Terminal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "q": "Which of the following tags is not a valid HTML tag?",
+     "opts": [
+      "<div>",
+      "<span>",
+      "<head>",
+      "<foot>"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "q": "What are the main advantages of the von Neumann model?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is ASCII?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is 7-bit ASCII?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define Unicode.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is a system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give three examples of systems in daily life?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define application software?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Why is antivirus important for the system?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define protocol?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What do networking devices do?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Define nodes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by network?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain computational thinking.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is meant by dry run?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Explain the purpose of pseudocode.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Which element describes the Web Page content?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "Give an example of a paired tag.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "q": "What is the purpose of the <head> tag in HTML?",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "q": "Define the von Neumann model? Also describe its components in detail?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the working of the von Neumann model?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "What is meant by network topologies? Describe any two network topologies.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the transmission modes in detail?",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "q": "Explain the difference between qualitative and quantitative data.",
+     "marks": 8
+    }
+   ]
+  }
+ ]
+}

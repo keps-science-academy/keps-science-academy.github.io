@@ -1,0 +1,3681 @@
+{
+ "subject": "Mathematics",
+ "class": "9th",
+ "tests": [
+  {
+   "test": "Test 01",
+   "syllabus": "Chapter # 01",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "√7 is:",
+     "opts": [
+      "Integer",
+      "Rational number",
+      "Irrational number",
+      "Natural number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "π and e are:",
+     "opts": [
+      "Natural numbers",
+      "integers",
+      "Rational numbers",
+      "Irrational numbers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "2ˣ × 8ˣ = 64 then x =",
+     "opts": [
+      "3/2",
+      "3/4",
+      "5/6",
+      "2/3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "√75 + √27 =",
+     "opts": [
+      "√102",
+      "9√3",
+      "5√3",
+      "8√3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The product of (3 + √5) (3 - √5) is:",
+     "opts": [
+      "Prime Number",
+      "Odd numbers",
+      "irrational number",
+      "Rational numbers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "√3 + √5 =",
+     "opts": [
+      "Irrational number",
+      "Rational number",
+      "Integer",
+      "Whole number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the recurring decimal as p/q, where p and q are integers and q ≠ 0.0.3̅7̅.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Insert two rational numbers between 3 and 4.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "If x = 3 + √8 then find the value of x + 1/x.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Rationalize the denominator of the following expression: 3/(√5 - √3).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Simplify the following: ³√(27)²ˣ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Represent the following number on a number line: √3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Simplify ⁴√(16x³y³).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the recurring decimal as p/q, where p and q are integers and q ≠ 0.0.9̅3̅.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Is 0 a rational number? Explain your answer.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Simplify the following: √[((216)²⁄³ × (25)¹⁄²) / (0.04)⁻³⁄²]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "If x = 3 + √8 then find the value of: (x - 1/x)²",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 02",
+   "syllabus": "Chapter # 02",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Write 5.2 × 10⁶ in ordinary decimal notation.",
+     "opts": [
+      "52,000,000",
+      "5,200,000",
+      "520,000",
+      "52,000"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Scientific notation of 0.00034 is:",
+     "opts": [
+      "3.4 × 10⁻³",
+      "3.4 × 10⁴",
+      "3.4 × 10⁻⁴",
+      "3.4 × 10³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If log 2 = 0.3010, then log 200 is:",
+     "opts": [
+      "1.3010",
+      "0.6010",
+      "2.3010",
+      "2.6010"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "log 10,000 =",
+     "opts": [
+      "5",
+      "4",
+      "3",
+      "2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The base of common logarithm is:",
+     "opts": [
+      "2",
+      "10",
+      "5",
+      "e"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "log (0) = _____.",
+     "opts": [
+      "positive",
+      "negative",
+      "zero",
+      "undefined"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write in exponential form: log₂(1/8) = -3",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the logarithm of the following number: 0.0876",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find x if log₉ x = 0.5.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following number in Scientific notation: 0.33 × 10³.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following in exponential form: log₉ 729 = 3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write aᵇ = c in logarithmic form, where a > 0 and a ≠ 1.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following number in Scientific notation: 0.000567",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define natural logarithm.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "The circumference of the Earth at the equator is about 40075000 meters. Express this number in Scientific notation.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Find the value of x: log x = 1.5726",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 03",
+   "syllabus": "Chapter # 03",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which set-builder rule gives {1, 1/3, 1/5, 1/7,...}?",
+     "opts": [
+      "x = 2n + 1, n ∈ W",
+      "x = 1/(n + 1), n ∈ W",
+      "x = 1/(2n + 1), n ∈ W",
+      "x = 1/n, n ∈ N"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If A = ∅, what is P(A)?",
+     "opts": [
+      "∅",
+      "{∅}",
+      "{1}",
+      "{0}"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "For two finite sets A and B, which expression equals n(A - B)?",
+     "opts": [
+      "n(A) - n(A ∩ B)",
+      "n(A)",
+      "n(B)",
+      "2n(A)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which formula always gives n(B - A) for finite sets with A ⊆ B?",
+     "opts": [
+      "0",
+      "n(B)",
+      "n(A)",
+      "n(B) - n(A)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "A set has 3 elements. How many elements does its power set have?",
+     "opts": [
+      "6",
+      "3",
+      "9",
+      "8"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, what is n(A ∩ B)?",
+     "opts": [
+      "40",
+      "9",
+      "15",
+      "23"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write {2, 4, 8, 16, 32, 64, 128} in set-builder notation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write {x ∈ N: x is a multiple of 3 and x ≤ 35} in tabular form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "If U = {1, 2, 3,..., 20} and A = {1, 3, 5,..., 19} then verify: A ∩ U = A.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write {x ∈ Q: x = -x} in tabular form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "If P = {5m: m ∈ N} and Q = {2m: m ∈ N}, find P ∩ Q.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write {5, 10, 15,..., 100} in set-builder notation.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Explain the difference between {a, b} and {{a, b}}.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Name a set that has no proper subset.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Let U = {1, 2,..., 150} and G = {x ∈ U: x = 2ᵐ, m is a whole number}. Let H = {x ∈ U: x is a perfect square}. Find G ∩ H.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Let U = {2, 4, 6,..., 30}. Let A and B be the sets of multiples of 6 and 8 in U, respectively. Draw the Venn diagram.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 04",
+   "syllabus": "Chapter # 04",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The factorization of 12x + 36 is:",
+     "opts": [
+      "x(12 + 36x)",
+      "12(3x + 1)",
+      "12(3x)",
+      "12(x + 3)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The HCF of a³ b³ and ab² is:",
+     "opts": [
+      "a² b",
+      "a⁴ b⁵",
+      "ab²",
+      "a³ b³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "A cubic polynomial has degree:",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Factorization of x³ + 3x² + 3x + 1",
+     "opts": [
+      "(x - 1)³",
+      "(x + 1)³",
+      "(x + 1)(x² + x + 1)",
+      "(x - 1)(x² - x + 1)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The LCM of (a - b)² and (a - b)⁴ is:",
+     "opts": [
+      "(a - b)⁶",
+      "(a - b)⁴",
+      "(a - b)³",
+      "(a - b)²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "One of the factors of x³ - 27 is:",
+     "opts": [
+      "(x - 3)(x - 3)",
+      "(x + 3)(x + 3)",
+      "x² + 3x + 9",
+      "(x - 3)(x + 3)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize by identifying common factors: 6x + 12.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize: x² + 4x + 4.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize: x⁴ + x² + 25.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize: x⁴ - y⁴.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the HCF by factorization: x³ - 1, x² + x + 1.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define LCM",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the LCM and HCF by prime factorization method: x³ - 9x, x² - 4x + 3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize the following: x³ y³ - 8.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the LCM and HCF by prime factorization method: x² + 8x + 16, x² + 1.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Factorize the following expression: (x + 3)(x + 4)(x + 5)(x + 6) - 360",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Find the LCM of the following expressions by prime factorization: x⁴ + 16, x³ + 4x.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 05",
+   "syllabus": "Chapter # 05",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "A vertical line divides the plane into:",
+     "opts": [
+      "Left half plane",
+      "Right half plane",
+      "Full plane",
+      "Two half planes"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What specific term is used for the equation obtained by replacing a linear inequality’s inequality sign with an equals sign?",
+     "opts": [
+      "Linear equation",
+      "Associated equation",
+      "Quadratic equation",
+      "None of these"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "How is 3x + 4 < 0 classified?",
+     "opts": [
+      "Equation",
+      "Inequality",
+      "Not inequality",
+      "Identity"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "(0,0) is solution of inequality:",
+     "opts": [
+      "x+y < 4",
+      "3x + y > 6",
+      "-2x + 3y < 0",
+      "4x + 5y > 8"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the solution of 5x - 10 = 10?",
+     "opts": [
+      "0",
+      "50",
+      "4",
+      "-4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which of the following is a linear equation?",
+     "opts": [
+      "5x > 7",
+      "4x - 2 < 1",
+      "2x + 1 = 1",
+      "4=1+3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve x/2 - 3x/4 = 1/12. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Shade the region satisfying 3y - 4 ≤ 0 in the xy-plane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Shade the region satisfying x + 2y < 6.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve 12x + 30 = -6. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve 2 = 7(2x + 4) + 12. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve (x + 5)/3 = 1 - x. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve 3x - 5 = 7. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve 2x - 5 < 7. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Shade the region 5x + 7y ≤ 35. State whether the origin belongs to it and justify your answer.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "Solve the following inequality and represent the solution on a real line: (1/4)x - 1/2 ≤ -1 + (1/2)x",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 06",
+   "syllabus": "Chapter # 06",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the value of sec² θ - tan² θ?",
+     "opts": [
+      "cot² θ",
+      "cos² θ",
+      "1",
+      "Sin² θ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If sin θ = 3/5 and θ is acute, find cos² θ.",
+     "opts": [
+      "4/25",
+      "16/25",
+      "24/25",
+      "7/25"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "cos² 100π + sin² 100π =?",
+     "opts": [
+      "4",
+      "3",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Convert π/4 rad to degrees.",
+     "opts": [
+      "52.5°",
+      "37.5°",
+      "45°",
+      "30°"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which of the following is a valid trigonometric identity?",
+     "opts": [
+      "cos(π/2 - θ) = csc θ",
+      "cos(π/2 - θ) = sec θ",
+      "cos(π/2 - θ) = cos θ",
+      "cos(π/2 - θ) = sin θ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "sin 60° =?",
+     "opts": [
+      "1",
+      "1/2",
+      "√(3)²",
+      "√3/2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "State the quadrant in which -40° lies. Write one positive coterminal angle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Convert 11π/5 rad to degrees.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Prove that (sin θ + cos θ)² = 1 + 2 sin θ cos θ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve the following triangle when m∠B = 90°: a = 12 cm, c = 6 cm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the value without using a calculator: cos(π/4).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the value without using a calculator: cot 60°.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Convert to radians: 15°",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Convert to degrees: 7π/6 rad.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Prove the following identity: sin θ/(1 - cos θ) = (1 + cos θ)/sin θ",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "Solve triangle ABC, when a = √2 cm, c = 1 cm, m∠B = 90°.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 07",
+   "syllabus": "Chapter # 07",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If the product of the gradients of two lines is -1, then the lines are:",
+     "opts": [
+      "Coincident",
+      "Collinear",
+      "Perpendicular",
+      "Parallel"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the equation of the line through (1, 2) and (4, 5)?",
+     "opts": [
+      "y=x+2",
+      "y=3x-2",
+      "y=2x+3",
+      "y=x+1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The equation of a line in point-slope form is:",
+     "opts": [
+      "ax+by+c=0",
+      "y=c+mx",
+      "y - y₁ = m(x - x₁)",
+      "y=m(x+c)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The equation of a line in normal form is:",
+     "opts": [
+      "x cos α + y sin α = p",
+      "(x - x₁)/cos α = (y - y₁)/sin α",
+      "x/a + y/a = 1",
+      "y=mx + c"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the distance between P(1, 2) and Q(4, 6)?",
+     "opts": [
+      "4",
+      "√13",
+      "6",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "2x +3y-6=0 in the slope intercept form is:",
+     "opts": [
+      "y = -(2/3)x - 2",
+      "y = (2/3)x + 1",
+      "y = (2/3)x - 2",
+      "y = -(2/3)x + 2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the midpoint of the segment joining (4, -2) and (-6, 3).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Show that the triangle with vertices A(1, 1), B(4, 5) and C(12, -1) is a right triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the midpoint of the line segment joining (3, 9) and (9, 13).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write 5x - 12y + 39 = 0 in two-point form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the midpoint of the line segment joining the points A(2,3) and B(8,7)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define origin.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the midpoint of the line segment joining (-8, 3) and (2, -1).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Describe the set of points P(x, y) for which y > 2.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Convert the following equation into slope-intercept form, two-intercept form and normal form: 15y - 8x + 3 = 0.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "Show that A(0, 2), B(3, 2) and C(0, -2) are the vertices of a right triangle.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 09",
+   "syllabus": "Chapter # 09",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The ratio of corresponding lengths of two similar figures is 3:4. What is the ratio of their areas?",
+     "opts": [
+      "9:16",
+      "3:4",
+      "16:9",
+      "27:64"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The areas of two similar triangles are 16 cm² and 25 cm². What is the ratio of corresponding sides?",
+     "opts": [
+      "16:25",
+      "4:5",
+      "5:4",
+      "25:16"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The corresponding lengths of two similar solids are in the ratio 2:3. What is the ratio of their volumes?",
+     "opts": [
+      "4:9",
+      "2:3",
+      "27:8",
+      "8:27"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Two similar parallelograms have corresponding bases of 6 cm and 8 cm. What is the ratio of their areas?",
+     "opts": [
+      "9:16",
+      "3:4",
+      "16:9",
+      "27:64"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Two similar cylinders have corresponding radii of 4 cm and 5 cm. What is the ratio of their heights?",
+     "opts": [
+      "5:4",
+      "16:25",
+      "4:5",
+      "64:125"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If the volumes of two similar solids are 125 cm³ and 27 cm³ the ratio of their corresponding heights is:",
+     "opts": [
+      "9:25",
+      "25:9",
+      "5:3",
+      "3:5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define similar polygons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the ratio of the areas of two similar figures if their corresponding lengths are in the ratio 2:7.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the ratio of the areas of two similar figures if their corresponding lengths are in the ratio 8:9.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The areas of two similar triangles are 16 cm² and 25 cm². What is the ratio of a pair of corresponding sides.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The corresponding sides of two similar polygons are in the ratio 3:5. The smaller polygon has area 54 cm². Find the area of the larger polygon.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "When are two solids similar?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define isosceles triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Two similar triangles have areas 144 cm² and 81 cm². The larger triangle has a base of 30 cm. Find the corresponding base of the smaller triangle.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "In △ABC, D lies on AB and E lies on AC, with DE ∥ BC. If △ABC = 36 cm², AB = 6 cm and BD = 4 cm, find the area of △ADE.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Three similar drinking glasses have heights of 8 cm, 12 cm, and 10.5 cm. The tallest holds 343 mL. Find the capacities of the other two.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 10",
+   "syllabus": "Chapter # 10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Slope of the line y=5x+3 is.",
+     "opts": [
+      "3",
+      "-3",
+      "5",
+      "-5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The y-intercept of y=-2x-1 is.",
+     "opts": [
+      "-2",
+      "2",
+      "-1",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Reciprocal function is:",
+     "opts": [
+      "Y = 7ˣ",
+      "Y = 2/x",
+      "Y = 2x²",
+      "Y = 5x²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "y = -3x³ + 7 is ____________ function.",
+     "opts": [
+      "Cubic",
+      "Exponential",
+      "Linear",
+      "Reciprocal"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "At which value of x does the graph of y = x³ cross the x-axis?",
+     "opts": [
+      "x=0",
+      "x=1",
+      "x = -1",
+      "x=2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The graph of y= x² - 9 opens.",
+     "opts": [
+      "Upward",
+      "Downward",
+      "Left side",
+      "Right side"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "For y = 2ˣ, state what happens to y as x takes increasingly negative values.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of the following function: y = 4ˣ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of the following function: y = x⁻⁵.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is a cubic function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of the following cubic function for -3 ≤ x ≤ 3: y = -x³.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of y = 2/x for x ≠ 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is a reciprocal function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of the following function: y = 1/x²",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Plot the graph of the quadratic function y = x² + x - 2.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "What is the formula for the slope of the line through (x₁, y₁) and (x₂, y₂)?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 11",
+   "syllabus": "Chapter # 11",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "In a triangle, the sum of the lengths of any two sides is ____ the length of the third side.",
+     "opts": [
+      "Greater than",
+      "Equal",
+      "Less than or equal to",
+      "Less than"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The sum of two angles of a triangle is less than 90°. What type of triangle is it?",
+     "opts": [
+      "Right angled",
+      "Obtuse angled",
+      "Acute angled",
+      "Equilateral"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which statement is true for every equilateral triangle?",
+     "opts": [
+      "All three sides have equal lengths",
+      "Only two sides have equal lengths",
+      "One angle is a right angle",
+      "All three sides have different lengths"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the segment joining the midpoint of a side of a triangle to the opposite vertex called?",
+     "opts": [
+      "Median",
+      "Angle bisector",
+      "Perpendicular bisector",
+      "Altitude"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which lines meet at the circumcentre of a triangle?",
+     "opts": [
+      "Medians",
+      "Angle bisectors",
+      "Altitudes",
+      "Perpendicular bisectors of the sides"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the point where the three medians of a triangle meet called?",
+     "opts": [
+      "Centroid",
+      "Incentre",
+      "Circumcentre",
+      "Orthocentre"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define an acute-angled triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is a perpendicular bisector?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the circumcentre of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the centroid of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the incentre of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is the ambiguous case in triangle construction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "How is the centroid of a triangle located?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define parallel lines.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define a median of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Construct △ABC with AB = 5 cm, BC = 6 cm and AC = 7 cm. Verify that the perpendicular bisectors of its sides are concurrent.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Construct △LMN with LM = 4.9 cm, ∠L = 60°, and ∠M = 75°. Verify that its medians are concurrent.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 12",
+   "syllabus": "Chapter # 12",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the number of times a value occurs in a data set called?",
+     "opts": [
+      "Class boundaries",
+      "Class limit",
+      "Relative frequency",
+      "Frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "On which graph can you join the midpoints of the tops of the bars to draw a frequency polygon?",
+     "opts": [
+      "Class limit",
+      "Class boundaries",
+      "Bar graph",
+      "Histogram"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the difference between the greatest and least values in a data set called?",
+     "opts": [
+      "Range",
+      "Relative frequency",
+      "Mid point",
+      "Class limit"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Measure of central tendency is used to find out the ___ of a data set:",
+     "opts": [
+      "Frequency",
+      "Middle value",
+      "Cumulative frequency",
+      "Class boundaries"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Find the mode of the given data: 2, 7, 8, 9, 0, 1, 3, 7, and 10",
+     "opts": [
+      "No mode",
+      "0",
+      "7",
+      "6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the value that occurs most often in a data set called?",
+     "opts": [
+      "Range",
+      "Median",
+      "Mode",
+      "Mean"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The arithmetic mean of 20 numbers is 13. Find their sum.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The five numbers are 1, 4, 0, 7, 9. Find their arithmetic mean, median and mode, if any.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the arithmetic mean of the following: 12, 18, 19, 0, -19, -18, -12.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the arithmetic mean of the following: 8, 10, 12, 14, 16, 20, 22.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The heights of 12 students, in inches, are 55, 53, 54, 58, 60, 61, 62, 56, 57, 52, 51, 63. Find the median height.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the arithmetic mean of the following: 4, 6, 10, 12, 15, 20, 25, 28, 30.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is continuous data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The arithmetic mean of 45 numbers is 80. Find their sum.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Weekly wages (Rs.) are 4250, 4350, 4400, 4250, 4350, 4410, 4500, 4300, 4500, 4390. Find the arithmetic mean by the short method, the median, and all modes.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Using 12.5 as the assumed mean, find the arithmetic mean of 18.5, 14.5, 16, 22.3, 20, 18, 26.6, 26.1, 20.9, and 8.3.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 13",
+   "syllabus": "Chapter # 13",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Each element of the sample space is called:",
+     "opts": [
+      "Favourable event",
+      "Sample point",
+      "Experiment",
+      "Events"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which measure estimates the probability of an event from repeated observations?",
+     "opts": [
+      "Theoretical probability",
+      "Class boundaries",
+      "Trial count",
+      "Relative frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "How many outcomes are in the sample space when four dice are rolled?",
+     "opts": [
+      "6²",
+      "6³",
+      "6⁴",
+      "6⁶"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "An event which will probably occur; it has greater chance to occur is called:",
+     "opts": [
+      "Certain events",
+      "Unlikely events",
+      "Likely events",
+      "Equally likely events"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Two fair dice are rolled. What is the probability that both show 2?",
+     "opts": [
+      "1/36",
+      "5/6",
+      "1/3",
+      "1/6"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "One card is drawn at random from a standard deck of 52 cards. Find the probability that it is neither a jack nor a king.",
+     "opts": [
+      "11/52",
+      "2/52",
+      "11/13",
+      "2/13"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Shazia rolls two fair dice. Find the probability that the product of the two numbers is greater than 5 and less than 10.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "One of the ten letters in “MATHEMATIC” is selected at random. Count repeated letters separately. Find the probability of selecting a consonant.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Tabish tosses a fair coin and rolls a fair die once. Find the probability of getting a head and a 6.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is a favorable outcome?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is the complement of an event?",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Zeeshan rolls two fair dice. Find the probability that the first die shows an even number and the second shows 3.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Make a possibility diagram for two tosses of a fair coin. Find the probability that the results differ.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "A spinner landed on red 12 times in 40 trials. Find the relative frequencies of red and of the other results.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "One card is drawn at random from a standard deck of 52 cards. Find the probability of drawing a queen.",
+     "marks": 3
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Arshad rolls a fair die labelled L, M, N, O, P, Q. Find the probability that the upper face shows a consonant.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "test": "Test 14",
+   "syllabus": "Chapter # 1,2",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "√75 + √27 =",
+     "opts": [
+      "√102",
+      "9√3",
+      "5√3",
+      "8√3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The product of (3 + √5) (3 - √5) is:",
+     "opts": [
+      "Prime Number",
+      "Odd numbers",
+      "irrational number",
+      "Rational numbers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "√3 + √5 =",
+     "opts": [
+      "Irrational numbers",
+      "Rational numbers",
+      "integers",
+      "Whole number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Scientific notation of 0.00034 is:",
+     "opts": [
+      "3.4 × 10⁻³",
+      "3.4 × 10⁴",
+      "3.4 × 10⁻⁴",
+      "3.4 × 10³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If log 2 = 0.3010, then log 200 is:",
+     "opts": [
+      "1.3010",
+      "0.6010",
+      "2.3010",
+      "2.6010"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "log 10,000 =",
+     "opts": [
+      "5",
+      "4",
+      "3",
+      "2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Identify the property used: 16 + 0 = 16",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Identify the property used: If ac < bc and c > 0, then a < b.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Rationalize the denominator of the following expression: 3/(√5 - √3).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following in exponential form: 5 = log₁₀ 100000",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write the general form of logarithm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the characteristic of the following number: 0.000049",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Simplify the following: ³√(27)²ˣ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following number in scientific notation: 0.0000567",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following in exponential form: log₉ 729 = 3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Represent the following number on a number line: √3.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Simplify the following: (3/4)⁻² × (4/9)³ × 16/27",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Find the value of x if log x = -1.5726",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 15",
+   "syllabus": "Chapter # 3,4",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the LCM of (a - b)² and (a - b)⁴?",
+     "opts": [
+      "(a - b)⁶",
+      "(a - b)²",
+      "(a - b)⁴",
+      "a - b"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If A = ∅, what is P(A)?",
+     "opts": [
+      "∅",
+      "{∅}",
+      "{{∅}}",
+      "{0}"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, what is n(A ∩ B)?",
+     "opts": [
+      "40",
+      "9",
+      "15",
+      "23"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The HCF of a³ b³ and ab² is:",
+     "opts": [
+      "a² b",
+      "a⁴ b⁵",
+      "ab²",
+      "a³ b³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "A cubic polynomial has degree:",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Factorization of x³ + 3x² + 3x + 1",
+     "opts": [
+      "(x - 1)³",
+      "(x + 1)³",
+      "(x + 1)(x² + x + 1)",
+      "(x - 1)(x² - x + 1)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the union of two sets.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "If A = {2, 4, 6} and B = {4, 6, 8}, find A ∩ B.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize by identifying common factors: -12x² - 3x.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize and represent pictorially: x² + 4x + 3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize: x² - 6x + 8.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize: 8x³ - 125y³ + 150xy² - 60x² y",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Factorize x⁴ + y⁴ over the real numbers.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the HCF by factorization: x³ - 1, x² + x + 1.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (a)",
+     "q": "Factorize the following expression: x⁴ - 20x² y² - 9y⁴",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (b)",
+     "q": "Let U = {1, 2,..., 150}. In U, let G be the set of powers of 2 and H the set of multiples of 15. Find G ∩ H.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 16",
+   "syllabus": "Chapter # 5,6",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which inequality is satisfied by (0, 0)?",
+     "opts": [
+      "x+y > 4",
+      "3x + y > 6",
+      "-2x + 3y ≤ 0",
+      "4x + 5y > 8"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which of the following is a linear equation in x?",
+     "opts": [
+      "5x > 7",
+      "x² = 7",
+      "5x = 7",
+      "x³ + x = 7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "3x + 4 < 0 is:",
+     "opts": [
+      "Equation",
+      "Inequality",
+      "Identity",
+      "Expression"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the value of sec² θ - tan² θ?",
+     "opts": [
+      "cot² θ",
+      "cos² θ",
+      "1",
+      "Sin² θ"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If sin θ = 3/5 and θ is an acute angle, cos² θ =.............",
+     "opts": [
+      "4/25",
+      "16/25",
+      "24/25",
+      "7/25"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "cos² 2π + sin² 2π =?",
+     "opts": [
+      "4",
+      "3",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve the linear inequality in the xy-plane: 2x ≥ -3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Convert the following into degrees: 7π/6 rad.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define a right angle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the arc length of a sector with radius r = 10 cm and central angle θ = 60°.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the value of sin 60° without using a calculator.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve the triangle when ∠B = 90°, ∠C = 60° and c = 3√3.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve (x + 5)/3 = 1 - x. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Solve 3x - 5 = 7. Show the solution on a number line.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Solve the following inequality and represent the solution on a real line: (1/4)x - 1/2 ≤ -1 + (1/2)x",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "Prove the following identity: sin θ/(1 - cos θ) = (1 + cos θ)/sin θ",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 17",
+   "syllabus": "Chapters 7 and 13",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The equation of a line in point-slope form is:",
+     "opts": [
+      "ax+by+c=0",
+      "y=c+mx",
+      "y - y₁ = m(x - x₁)",
+      "y=m(x+c)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The equation of a line in normal form is:",
+     "opts": [
+      "x cos α + y sin α = p",
+      "(x - x₁)/cos α = (y - y₁)/sin α",
+      "x/a + y/a = 1",
+      "y=mx + c"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the distance between P(1, 2) and Q(4, 6)?",
+     "opts": [
+      "4",
+      "√13",
+      "6",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which term describes an event whose probability is greater than 1/2 but less than 1?",
+     "opts": [
+      "Certain",
+      "Likely",
+      "Unlikely",
+      "Impossible"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Two fair dice are rolled. What is the probability that both show 2?",
+     "opts": [
+      "1/36",
+      "1/18",
+      "1/6",
+      "1/12"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "One card is drawn at random from a standard deck of 52 playing cards. What is the probability that it is neither a jack nor a king?",
+     "opts": [
+      "2/13",
+      "9/13",
+      "11/13",
+      "12/13"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Describe the set of points P(x, y) for which y > 2.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the distance between the points: L(0,3), M(-2, -3)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define coordinate axis.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Transform the equation 5x - 12y + 39 = 0 into two intercept form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Tabish tosses a fair coin and rolls a fair die once. Find the probability of getting a head and a 6.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "A coin landed heads 23 times in 50 tosses. Find the relative frequencies of heads and tails.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "One card is drawn at random from a standard deck of 52 cards. Find the probability of drawing a queen.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Arshad rolls a fair die labelled L, M, N, O, P, Q. Find the probability that the upper face shows a consonant.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Find the distance between the points: C(-4, -2), D (0, 9).",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "One of the ten letters in “MATHEMATIC” is selected at random. Count repeated letters separately. Find the probability of selecting a consonant.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 18",
+   "syllabus": "Chapter # 9,10",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The ratio of corresponding lengths of two similar figures is 3:4. What is the ratio of their areas?",
+     "opts": [
+      "9:16",
+      "3:4",
+      "16:9",
+      "27:64"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Two similar solids have volumes 125 cm³ and 27 cm³. What is the ratio of their corresponding heights?",
+     "opts": [
+      "9:25",
+      "25:9",
+      "5:3",
+      "3:5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which of the following is a reciprocal function?",
+     "opts": [
+      "y = 7ˣ",
+      "y = x²",
+      "y = 7/x",
+      "y = 7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What type of function is y = -3x³ + 7?",
+     "opts": [
+      "Cubic",
+      "Quadratic",
+      "Linear",
+      "Constant"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Where does the graph of y = x³ cross the x-axis?",
+     "opts": [
+      "x = 0",
+      "x = 1",
+      "x = -1",
+      "x = 3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "In which direction does the parabola y = x² - 9 open?",
+     "opts": [
+      "Upward",
+      "Downward",
+      "Left",
+      "Right"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the ratio of the areas of similar figures if the ratio of their corresponding lengths is 8:9.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The corresponding sides of two similar figures are in the ratio 4:7. Find the ratio of their areas.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Sketch the graph of the following linear function: y = 3x - 5.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "How do you determine the x-intercept of a function?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of the following function: y = 4ˣ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graph of the following function: y = 2x⁻².",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Plot the graphs of: y = x² and y = -x².",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "When are two solids similar?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define isosceles triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Two similar triangles have areas 144 cm² and 81 cm². The larger triangle has a base of 30 cm. Find the corresponding base of the smaller triangle.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "In △ABC, D lies on AB and E lies on AC, with DE ∥ BC. If [△ABC] = 36 cm², AB = 6 cm and BD = 4 cm, find the area of △ADE.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "What is the gradient formula between two points (x₁, y₁) and (x₂, y₂)?",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 19",
+   "syllabus": "Chapter # 11,12,13",
+   "marks": 30,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "In a triangle, the sum of the lengths of any two sides is ____ the length of the third side.",
+     "opts": [
+      "Twice",
+      "Less than",
+      "Equal to",
+      "Greater than"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The sum of two angles of a triangle is less than 90°. What type of triangle is it?",
+     "opts": [
+      "Right-angled",
+      "Acute-angled",
+      "Obtuse-angled",
+      "Equilateral"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which statement is true for every equilateral triangle?",
+     "opts": [
+      "Has three equal sides",
+      "Has exactly two equal sides",
+      "Has a right angle",
+      "Has three unequal sides"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the segment joining the midpoint of one side of a triangle to the opposite vertex called?",
+     "opts": [
+      "Altitude",
+      "Median",
+      "Angle bisector",
+      "Perpendicular bisector"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which one tells us how often a specific event occurs relative to the total number of trials?",
+     "opts": [
+      "Relative frequency",
+      "Theoretical probability",
+      "Class boundaries",
+      "Frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which measure estimates the probability of an event from repeated observations?",
+     "opts": [
+      "Relative frequency",
+      "Sample space",
+      "Class boundaries",
+      "Number of trials"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define an acute-angled triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is a perpendicular bisector?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the circumcentre of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the centroid of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the incentre of a triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "The heights (in inches) of 12 students are: 55, 53, 54, 58, 60, 61, 62, 56, 57, 52, 51, 63. Find the median height.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the arithmetic mean of the following: 4, 6, 10, 12, 15, 20, 25, 28, 30.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is continuous data?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the median of 1, 4, 0, 7, 9.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (i)",
+     "q": "Construct △ABC with AB = 5 cm, BC = 6 cm and AC = 7 cm. Verify that the perpendicular bisectors of its sides are concurrent.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.3 (ii)",
+     "q": "Construct △DEF with DE = 4.8 cm, EF = 4 cm, and ∠E = 45°. Draw its altitudes and locate the orthocentre.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 20",
+   "syllabus": "1st Half Chapter # 1 to 6",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If 2ˣ × 8ˣ = 64 then x =",
+     "opts": [
+      "3/2",
+      "3/4",
+      "5/6",
+      "2/3"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "π and e are:",
+     "opts": [
+      "Irrational numbers",
+      "Rational numbers",
+      "Integers",
+      "Natural numbers"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "√3 + √5 =?",
+     "opts": [
+      "Irrational number",
+      "Rational number",
+      "Integer",
+      "Whole number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The product (3 + √5)(3 - √5) is:",
+     "opts": [
+      "Rational number",
+      "Irrational number",
+      "Odd number",
+      "Prime number"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Write 0.0034 in scientific notation.",
+     "opts": [
+      "3.4 × 10⁻³",
+      "3.4 × 10⁴",
+      "3.4 × 10⁻⁴",
+      "3.4 × 10³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "log 100 = _____",
+     "opts": [
+      "1",
+      "10",
+      "3",
+      "2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "log 10,000 = _____",
+     "opts": [
+      "5",
+      "4",
+      "3",
+      "2"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If A = ∅, what is P(A)?",
+     "opts": [
+      "∅",
+      "{∅}",
+      "{1}",
+      "{0}"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which expression always gives n(A - B) for two finite sets A and B?",
+     "opts": [
+      "n(A) - n(A ∩ B)",
+      "n(A)",
+      "n(B)",
+      "2n(A)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which formula always gives n(B - A) for finite sets with A ⊆ B?",
+     "opts": [
+      "0",
+      "n(B)",
+      "n(A)",
+      "n(B) - n(A)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Product of LCM and HCF = __________ of two polynomials:",
+     "opts": [
+      "Quotient",
+      "Product",
+      "Difference",
+      "Sum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which is the factorization of x² - 5x + 6?",
+     "opts": [
+      "(x + 2)(x + 3)",
+      "(x - 2)(x - 3)",
+      "(x - 1)(x - 6)",
+      "(x + 2)(x - 3)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which of the following is a linear equation in x?",
+     "opts": [
+      "4=1+3",
+      "2x+1=1",
+      "4x-2<1",
+      "5x>7"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The value of tan⁻¹ (1) in radians:",
+     "opts": [
+      "0.4636",
+      "0.4636π",
+      "3π/2",
+      "π/4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "cos² 200 + sin² 200 = _____",
+     "opts": [
+      "4",
+      "3",
+      "2",
+      "1"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Identify the following as a rational or irrational number: 15/4.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Simplify ⁴√(16x⁴y⁸) for x ≥ 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following number in scientific notation 0.65 × 10²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following in exponential form: log₄(1/16) = -2.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find x if log₂ x = 6.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define the common logarithm.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following number in scientific notation: 0.33 × 10³",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "How many elements are in the power set of {0, 1}?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write down the power set of the following set: {+, -,×,÷}",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "What is a Venn diagram?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Factorize x⁶ - 27",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Write {x: x = 2n, n ∈ N} in descriptive form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Use a Venn diagram to verify that A - B = A ∩ Bᶜ.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Consider the set P = {x|x = 5m, m ∈ N} and Q = {x|x = 2m, m ∈ N}. Find P ∩ Q?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Find the LCM of the following expression by prime factorization: a² - 4a + 4, a² - 2a",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Shade the solution region for the following linear inequalities in xy-plane: 5x - 4y ≤ 20",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Solve and show the solution on a number line: (x - 2)/5 - (x - 4)/2 = 2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Define an acute angle and an obtuse angle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Convert 109.42° to degrees, minutes and seconds:",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Convert to degrees: 1.2 rad.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Solve and show the solution on a number line: x/2 - 3x/4 = 1/12",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Shade the solution region for the following linear inequalities in xy-plane: 3y - 4 ≤ 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Solve and represent their solutions on real line: 3x + 7 < 16",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Factorize the following: x³ y³ - 8",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "What is the tabular form of a set?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Factorize by identifying common factors: 6x + 12",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Find the LCM and HCF by prime factorization method: x³ - 9x, x² - x - 6",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.5 (a)",
+     "q": "Simplify the following: (54 × ³√(27)²ˣ) / (9ˣ⁺¹ + 216(3²ˣ⁻¹))",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.5 (b)",
+     "q": "Factorize: 2y² - 5y +2",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.6 (a)",
+     "q": "Factorize the following expression: (x + 2)(x - 7)(x - 4)(x - 1) + 17",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.6 (b)",
+     "q": "Find the LCM of the following expressions by prime factorization: x⁴ - 16, x³ - 4x.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.7 (a)",
+     "q": "Prove the following trigonometric identity: (sec θ - tan θ)² = (1 - sin θ)/(1 + sin θ)",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.7 (b)",
+     "q": "Evaluate: cos 60°cos 30° - sin 60°sin 30°",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 21",
+   "syllabus": "2nd Half Chapter # 7 to 13",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The equation of a straight line in the slope-intercept form is written as:",
+     "opts": [
+      "ax+by+c=0",
+      "y=c+mx",
+      "y - y₁ = m(x - x₁)",
+      "y=m(x+c)"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If the product of the gradients of two lines is -1, then the lines are:",
+     "opts": [
+      "Coincident",
+      "Collinear",
+      "Perpendicular",
+      "Parallel"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Distance between two points P(1, 2) and Q(4, 6) is:",
+     "opts": [
+      "4",
+      "√13",
+      "6",
+      "5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The ratio of the areas of two similar polygons is:",
+     "opts": [
+      "Equal to the ratio of their perimeters.",
+      "Equal to the square of the ratio of their corresponding sides.",
+      "Equal to the cube of the ratio of their corresponding sides.",
+      "Equal to the sum of their corresponding sides."
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Y = -3x³ + 7 is ________ function.",
+     "opts": [
+      "Reciprocal",
+      "Linear",
+      "Cubic",
+      "Exponential"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If the volume of two similar solids is 125 cm³ and 27 cm³, the ratio of their corresponding heights is:",
+     "opts": [
+      "9:25",
+      "25:9",
+      "5:3",
+      "3:5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the locus of points at a fixed positive distance from a given point?",
+     "opts": [
+      "Parallel lines",
+      "Angle Bisector",
+      "Perpendicular Bisector",
+      "Circle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The number of times a value occurs in a data is called:",
+     "opts": [
+      "Class boundaries",
+      "Class limit",
+      "Relative frequency",
+      "Frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Which measure estimates the probability of an event from repeated observations?",
+     "opts": [
+      "Theoretical probability",
+      "Class boundaries",
+      "Trial count",
+      "Relative frequency"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "How many ordered outcomes are possible when four six-sided dice are rolled?",
+     "opts": [
+      "6⁵",
+      "6⁴",
+      "6³",
+      "6²"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Find the median of the given data: 110, 125, 122, 130, 124 and 120.",
+     "opts": [
+      "127",
+      "125",
+      "120",
+      "123"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the value that occurs most often in a data set called?",
+     "opts": [
+      "Range",
+      "Median",
+      "Mode",
+      "Mean"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Measure of central tendency is used to find out the ------- of a data set:",
+     "opts": [
+      "Frequency",
+      "Middle or central value",
+      "Cumulative frequency",
+      "Class boundaries"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The difference between the greatest value and the smallest value is called:",
+     "opts": [
+      "Range",
+      "Relative frequency",
+      "Mid points",
+      "Class limit"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the probability of a certain event?",
+     "opts": [
+      "0",
+      "1",
+      "1/2",
+      "1/4"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the slope and inclination of the line joining the points(2,4);(5, 11)",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the equation of the line through (-5, -3) and (9, -1).",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Transform the equation 5x - 12y + 30 = 0 into symmetric form.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the distance between two points A(2,3) and B(7,8) on a coordinate plane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Write the formula for the distance between two points in the coordinate plane.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Define similar polygons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Two similar triangles have areas 144 cm² and 81 cm². The larger triangle has a base of 30 cm. Find the corresponding base of the smaller triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "When are two solids similar?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Sketch the graph of the following linear function: y = 0.5x - 1",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "For y = ax² + bx + c, how does the graph open when a > 0 and when a < 0?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Plot the graph of y = x² and y = -x².",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Plot the graph of the following function: y = 2/x, x ≠ 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Define an acute-angled triangle.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "What is a triangle?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Plot the graph y = 3x for x from -2 to 4.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "What is the ambiguous case in triangle construction?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "The heights (in inches) of 12 students are 55, 53, 54, 58, 60, 61, 62, 56, 57, 52, 51, and 63. Find the median height.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Distinguish between discrete and continuous data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "The arithmetic mean of 45 numbers is 80. Find their sum.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Write the formula for the mode of grouped data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "A card is drawn at random from cards numbered 1 to 30. What is the probability that its number is neither 27 nor 29?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "The radii of two spheres are in the ratio 3:4. What is the ratio of their volumes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "State the relationship between the volumes and corresponding lengths of two similar solids.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Find the ratio of the areas of two similar figures if their corresponding lengths are in the ratio 8:9.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.5 (a)",
+     "q": "Find the equation of the line through (-4, -6) perpendicular to a line of gradient -3/2. Give the answer in slope-intercept form.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.5 (b)",
+     "q": "Define parallel lines.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.6 (a)",
+     "q": "Triangles ABC and DEF are similar. Each side of DEF is three times its corresponding side of ABC. If the area of ABC is 50 cm², find the area of DEF.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.6 (b)",
+     "q": "Sketch the graph of y = x³ + 2x² - 5x - 6; -3.5 ≤ x ≤ 2.5.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.7 (a)",
+     "q": "A card is chosen at random from a pack of 52 playing cards. Find the probability of getting no diamond.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.7 (b)",
+     "q": "Construct △FGH with FG = 5.2 cm, GH = 4.1 cm and ∠FGH = 120°. Draw the bisector of ∠FGH.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "test": "Test 22",
+   "syllabus": "Full Book Test",
+   "marks": 75,
+   "questions": [
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the scientific notation of 0.00034?",
+     "opts": [
+      "3.4 × 10⁻³",
+      "3.4 × 10⁴",
+      "3.4 × 10⁻⁴",
+      "3.4 × 10³"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If log 2 =0.3010,then log 200 is:",
+     "opts": [
+      "2.6010",
+      "2.3010",
+      "0.6010",
+      "1.3010"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Log (0) = ------------",
+     "opts": [
+      "Undefined",
+      "zero",
+      "Negative",
+      "positive"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, then n(A ∩ B) = ___.",
+     "opts": [
+      "40",
+      "9",
+      "15",
+      "23"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Product of LCM and HCF is = ___ of two polynomials",
+     "opts": [
+      "Quotients",
+      "Product",
+      "Difference",
+      "Sum"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Solution of 5x - 10 = 10 is:",
+     "opts": [
+      "-4",
+      "4",
+      "50",
+      "0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "3x + 4 < 0 is:",
+     "opts": [
+      "Identity",
+      "Not inequality",
+      "Inequality",
+      "Equation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "At which value of x does the graph of y = x³ cross the x-axis?",
+     "opts": [
+      "x = 2",
+      "x = -1",
+      "x = 1",
+      "x = 0"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "If the volume of two similar solids is 125 cm³ and 27 cm³, the ratio of their corresponding heights is:",
+     "opts": [
+      "9:25",
+      "25:9",
+      "5:3",
+      "3:5"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "Where does the graph of y = 3ˣ cross the x- axis?",
+     "opts": [
+      "x = 0",
+      "x = 1",
+      "x = 3",
+      "Never"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the equation obtained by replacing the inequality sign in a linear inequality with an equals sign called?",
+     "opts": [
+      "Exponential equation",
+      "Quadratic equation",
+      "Associated equation",
+      "cubic equation"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What type of function is y = 5ˣ?",
+     "opts": [
+      "Exponential",
+      "Cubic",
+      "Quadratic",
+      "Linear"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "What is the locus of points at a fixed positive perpendicular distance from a given line?",
+     "opts": [
+      "Two parallel lines",
+      "Angle Bisector",
+      "Perpendicular Bisector",
+      "Circle"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "The mean of 5, 7, 8, 9, and x is 7.5. Find x.",
+     "opts": [
+      "5.8",
+      "8.5",
+      "8",
+      "10"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "mcq",
+     "section": "Q.1",
+     "q": "A card is drawn at random from 52 standard playing cards. What is the probability that it is neither a jack nor a king?",
+     "opts": [
+      "11/52",
+      "2/52",
+      "11/13",
+      "2/13"
+     ],
+     "marks": 1
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Identify the property used: √2 + √3 = √3 + √2",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Express the following number in scientific notation: 200000000.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the value of x: log x = 1.192",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find x if log₃ x = 4.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is the difference between {a,b} and {{a,b}}",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Who was Georg Cantor?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "What is the tabular form of a set?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "How many elements are in the power set of {0, 1}?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.2",
+     "q": "Find the LCM and HCF by prime factorization method: x² - x - 6, x³ - 9x.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Shade the solution region for the following linear inequalities in xy-plane: 5x - 4y ≤ 20",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Solve triangle ABC, when m∠A = 60°, b = 5 cm, m∠B = 90°.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Describe the location of all points P(x, y) for which y = 0.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Prove the following identity: (sin θ + cos θ)² = 1 + 2 sin θ cos θ",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Write the formula for the mode of grouped data.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "The radii of two spheres are in the ratio 3:4, what is the ratio of their volumes?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "Define polygons.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.3",
+     "q": "The areas of two similar triangles are 16 cm² and 25 cm². What is the ratio of their corresponding side lengths?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Plot y = 3ˣ for -2 ≤ x ≤ 4.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Plot the graph of the following function: y = 1/x²",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "What is a perpendicular bisector?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "How is the centroid of a triangle located?",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "The arithmetic mean of 45 numbers is 80. Find their sum.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "The marks of Mathematics of Jamal in eight monthly tests were: 75, 76, 80, 80, 82, 82, 82, 85. Find the mode of the marks.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "A fair die is labelled L, M, N, O, P, Q. Find the probability that the upper face shows a consonant.",
+     "marks": 2
+    },
+    {
+     "type": "short",
+     "section": "Q.4",
+     "q": "Define a circle.",
+     "marks": 2
+    },
+    {
+     "type": "long",
+     "section": "Q.5 (a)",
+     "q": "Simplify the following: √[((216)²⁄³ × (25)¹⁄²) / (0.04)⁻³⁄²]",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.5 (b)",
+     "q": "Find the LCM of the following expressions by prime factorization: x⁴ - 16, x³ - 4x.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.6 (a)",
+     "q": "Show that A(0, 2), B(3, 2) and C(0, -2) are the vertices of a right triangle.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.6 (b)",
+     "q": "In △ABC, D lies on AB and E lies on AC, with DE ∥ BC. If [△ABC] = 36 cm², AB = 6 cm and BD = 4 cm, find the area of △ADE.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.7 (a)",
+     "q": "Construct triangle GHI with GH = 5.7 cm, ∠G = 68° and ∠H = 50°. Prove that its altitudes are concurrent.",
+     "marks": 4
+    },
+    {
+     "type": "long",
+     "section": "Q.7 (b)",
+     "q": "Using 12.5 as the assumed mean, find the arithmetic mean of 18.5, 14.5, 16, 22.3, 20, 18, 26.6, 26.1, 20.9, and 8.3.",
+     "marks": 4
+    }
+   ]
+  }
+ ]
+}
